@@ -33,8 +33,12 @@ import xml.etree.ElementTree as ET
 
 BASE_URL = "https://www.librairiebd16.fr"
 ANILIST_URL = "https://graphql.anilist.co"
-BD16_YOUTUBE_CHANNEL_ID = "UCXm1d9rPA6pSyOcTJ4TjiNQ"
-YOUTUBE_RSS_URL = f"https://www.youtube.com/feeds/videos.xml?channel_id={BD16_YOUTUBE_CHANNEL_ID}"
+
+# Liste des chaînes YouTube analysées automatiquement chaque nuit.
+# Tu peux ajouter d'autres chaînes BD / Manga / Comics ici : ("Nom affiché", "Channel ID UC...")
+YOUTUBE_CHANNELS = [
+    ("Librairie BD 16", "UCXm1d9rPA6pSyOcTJ4TjiNQ"),
+]
 USER_AGENT = "MaBedethequeCommunitySync/2.0 (+https://github.com/Ratm781/mabedetheque-catalog)"
 
 # Menus sur Librairie BD 16 :
@@ -219,47 +223,11 @@ def fetch_anilist_popular_mangas(ssl_ctx: ssl.SSLContext, pages: int = 6) -> lis
     return discovered
 
 
-def fetch_bd16_range_for_menu(
-    opener: urllib.request.OpenerDirector,
-    menu_id: str,
-    media_type: str,
-    start_fr: str,
-    end_fr: str,
-) -> list[dict]:
-    req_form = urllib.request.Request(f"{BASE_URL}/search_advanced", headers={"User-Agent": USER_AGENT})
-    with opener.open(req_form, timeout=20) as resp:
-        form_html = resp.read().decode("utf-8", errors="replace")
-
-    tok_match = re.search(r'id="search_advanced__token"[^>]*value="([^"]+)"', form_html)
-    if not tok_match:
-        return []
-    token = tok_match.group(1)
-
-    data = urllib.parse.urlencode(
-        {
-            "search_advanced[menu]": menu_id,
-            "search_advanced[start_date]": start_fr,
-            "search_advanced[end_date]": end_fr,
-            "search_advanced[_token]": token,
-        }
-    ).encode("utf-8")
-
-    req_post = urllib.request.Request(
-        f"{BASE_URL}/transformadvancedsearch",
-        data=data,
-        headers={
-            "User-Agent": USER_AGENT,
-            "Content-Type": "application/x-www-form-urlencoded",
-        },
-        method="POST",
-    )
-    with opener.open(req_post, timeout=25) as resp:
-        result_html = resp.read().decode("utf-8", errors="replace")
-
+def parse_bd16_listing_page(result_html: str, media_type: str) -> list[dict]:
     chunks = result_html.split('<div class="single-products">')[1:]
     items: list[dict] = []
 
-    for chunk in chunks[:24]:
+    for chunk in chunks:
         link_m = re.search(r'href="(/product/show/(\d+)/[^"]+)"', chunk)
         if not link_m:
             continue
@@ -298,6 +266,12 @@ def fetch_bd16_range_for_menu(
         if is_reedition(title, publisher):
             continue
 
+        # Exact release date directly from the search card ("Disponible le DD/MM/YYYY")!
+        rel_date = ""
+        date_m = re.search(r"Disponible\s+le\s+(\d{2})/(\d{2})/(\d{4})", chunk, re.I)
+        if date_m:
+            rel_date = f"{date_m.group(3)}-{date_m.group(2)}-{date_m.group(1)}"
+
         vol_num = extract_volume_number(title)
         series_name = extract_series_name(title)
         items.append(
@@ -309,7 +283,7 @@ def fetch_bd16_range_for_menu(
                 "authors": author,
                 "publisher": publisher,
                 "mediaType": media_type,
-                "releaseDate": "",
+                "releaseDate": rel_date,
                 "isbn": isbn,
                 "coverUrl": cover_url,
                 "bd16Url": BASE_URL + rel_path,
@@ -317,6 +291,80 @@ def fetch_bd16_range_for_menu(
         )
 
     return items
+
+
+def detect_total_pages(result_html: str) -> int:
+    # Check dropdown <select id="page_number_page"> options first (exact max page!)
+    select_m = re.search(r'<select[^>]*id="page_number_page"[^>]*>(.*?)</select>', result_html, re.I | re.S)
+    if select_m:
+        nums = [int(v) for v in re.findall(r'value="(\d+)"', select_m.group(1))]
+        if nums:
+            return max(nums)
+    # Fallback: scan pagination links /product/search/{hash}/{page}
+    nums = [int(v) for v in re.findall(r'/product/search/[a-f0-9]+/(\d+)"', result_html, re.I)]
+    return max(nums) if nums else 1
+
+
+def fetch_bd16_range_for_menu(
+    opener: urllib.request.OpenerDirector,
+    menu_id: str,
+    media_type: str,
+    start_fr: str,
+    end_fr: str,
+    max_pages: int = 25,
+) -> list[dict]:
+    req_form = urllib.request.Request(f"{BASE_URL}/search_advanced", headers={"User-Agent": USER_AGENT})
+    with opener.open(req_form, timeout=20) as resp:
+        form_html = resp.read().decode("utf-8", errors="replace")
+
+    tok_match = re.search(r'id="search_advanced__token"[^>]*value="([^"]+)"', form_html)
+    if not tok_match:
+        return []
+    token = tok_match.group(1)
+
+    data = urllib.parse.urlencode(
+        {
+            "search_advanced[menu]": menu_id,
+            "search_advanced[start_date]": start_fr,
+            "search_advanced[end_date]": end_fr,
+            "search_advanced[_token]": token,
+        }
+    ).encode("utf-8")
+
+    req_post = urllib.request.Request(
+        f"{BASE_URL}/transformadvancedsearch",
+        data=data,
+        headers={
+            "User-Agent": USER_AGENT,
+            "Content-Type": "application/x-www-form-urlencoded",
+        },
+        method="POST",
+    )
+    with opener.open(req_post, timeout=25) as resp:
+        search_base_url = resp.geturl().rstrip("/")
+        page1_html = resp.read().decode("utf-8", errors="replace")
+
+    all_items = parse_bd16_listing_page(page1_html, media_type)
+    total_pages = min(detect_total_pages(page1_html), max_pages)
+
+    if total_pages > 1 and "/product/search/" in search_base_url:
+        for page_num in range(2, total_pages + 1):
+            try:
+                time.sleep(0.35)
+                page_url = f"{search_base_url}/{page_num}"
+                req_page = urllib.request.Request(page_url, headers={"User-Agent": USER_AGENT})
+                with opener.open(req_page, timeout=20) as resp:
+                    page_html = resp.read().decode("utf-8", errors="replace")
+                page_items = parse_bd16_listing_page(page_html, media_type)
+                if not page_items:
+                    break
+                all_items.extend(page_items)
+            except Exception as exc:
+                print(f"[WARN] Page {page_num}/{total_pages} menu {menu_id}: {exc}")
+                break
+
+    print(f"[BD16] Menu {menu_id} ({media_type}) {start_fr}->{end_fr}: {total_pages} page(s), {len(all_items)} titres")
+    return all_items
 
 
 def fetch_exact_release_date(opener: urllib.request.OpenerDirector, product_url: str) -> str:
@@ -339,111 +387,134 @@ def fetch_exact_release_date(opener: urllib.request.OpenerDirector, product_url:
 
 def fetch_youtube_description_reviews(ssl_ctx: ssl.SSLContext) -> list[dict]:
     """
-    Reads the official YouTube RSS feed for Librairie BD 16 (free, no API key)
-    and extracts every direct `librairiebd16.fr/product/show/{ISBN}` review link
-    mentioned in recent video descriptions.
+    Reads the official YouTube RSS feeds for all configured channels in YOUTUBE_CHANNELS
+    (free, no API key) and extracts every direct `librairiebd16.fr/product/show/{ISBN}`
+    review link mentioned in recent video descriptions.
+    Supports multiple videos & multiple channels per album!
     """
     reviews: list[dict] = []
-    try:
-        req = urllib.request.Request(YOUTUBE_RSS_URL, headers={"User-Agent": USER_AGENT})
-        with urllib.request.urlopen(req, timeout=20, context=ssl_ctx) as resp:
-            xml_bytes = resp.read()
-        root = ET.fromstring(xml_bytes)
-        ns = {
-            "atom": "http://www.w3.org/2005/Atom",
-            "yt": "http://www.youtube.com/xml/schemas/2015",
-            "media": "http://search.yahoo.com/mrss/",
-        }
-        link_pat = re.compile(
-            r"(?im)^([^\n:]{2,100}?)\s*:\s*https?://(?:www\.)?librairiebd16\.fr/product/show/(\d{10,13})/([^\s]+)"
-        )
-        fallback_link_pat = re.compile(
-            r"https?://(?:www\.)?librairiebd16\.fr/product/show/(\d{10,13})/([a-z0-9\-]+)",
-            re.I,
-        )
+    ns = {
+        "atom": "http://www.w3.org/2005/Atom",
+        "yt": "http://www.youtube.com/xml/schemas/2015",
+        "media": "http://search.yahoo.com/mrss/",
+    }
+    link_pat = re.compile(
+        r"(?im)^([^\n:]{2,100}?)\s*:\s*https?://(?:www\.)?librairiebd16\.fr/product/show/(\d{10,13})/([^\s]+)"
+    )
+    fallback_link_pat = re.compile(
+        r"https?://(?:www\.)?librairiebd16\.fr/product/show/(\d{10,13})/([a-z0-9\-]+)",
+        re.I,
+    )
 
-        for entry in root.findall("atom:entry", ns)[:15]:
-            vid_el = entry.find("yt:videoId", ns)
-            title_el = entry.find("atom:title", ns)
-            pub_el = entry.find("atom:published", ns)
-            desc_el = entry.find("media:group/media:description", ns)
-            if vid_el is None or desc_el is None or not desc_el.text:
-                continue
+    for channel_name, channel_id in YOUTUBE_CHANNELS:
+        rss_url = f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
+        try:
+            req = urllib.request.Request(rss_url, headers={"User-Agent": USER_AGENT})
+            with urllib.request.urlopen(req, timeout=20, context=ssl_ctx) as resp:
+                xml_bytes = resp.read()
+            root = ET.fromstring(xml_bytes)
 
-            video_id = (vid_el.text or "").strip()
-            video_title = (title_el.text or "").strip() if title_el is not None else ""
-            video_date = (pub_el.text or "")[:10] if pub_el is not None else ""
-            desc = desc_el.text or ""
-
-            matched_isbns: set[str] = set()
-            for m in link_pat.finditer(desc):
-                raw_label, isbn, _slug = m.group(1).strip(" -•*"), m.group(2), m.group(3)
-                if raw_label.lower().startswith(("http", "notre site", "tous nos")):
+            channel_count = 0
+            for entry in root.findall("atom:entry", ns)[:15]:
+                vid_el = entry.find("yt:videoId", ns)
+                title_el = entry.find("atom:title", ns)
+                pub_el = entry.find("atom:published", ns)
+                desc_el = entry.find("media:group/media:description", ns)
+                if vid_el is None or desc_el is None or not desc_el.text:
                     continue
-                matched_isbns.add(isbn)
-                series_name = extract_series_name(raw_label)
-                reviews.append(
-                    {
-                        "videoId": video_id,
-                        "videoTitle": video_title,
-                        "videoDate": video_date,
-                        "timestampSeconds": 0,
-                        "timestampLabel": "",
-                        "isbn": isbn,
-                        "seriesKey": normalize_series_key(series_name),
-                        "bookTitle": raw_label,
-                        "context": "Chronique Librairie BD 16",
-                    }
-                )
 
-            for m in fallback_link_pat.finditer(desc):
-                isbn, slug = m.group(1), m.group(2)
-                if isbn in matched_isbns:
-                    continue
-                guessed_title = slug.replace("-", " ").strip().capitalize()
-                series_name = extract_series_name(guessed_title)
-                reviews.append(
-                    {
-                        "videoId": video_id,
-                        "videoTitle": video_title,
-                        "videoDate": video_date,
-                        "timestampSeconds": 0,
-                        "timestampLabel": "",
-                        "isbn": isbn,
-                        "seriesKey": normalize_series_key(series_name),
-                        "bookTitle": guessed_title,
-                        "context": "Chronique Librairie BD 16",
-                    }
-                )
-        print(f"[YouTube RSS] {len(reviews)} liens chroniques BD 16 extraits des descriptions.")
-    except Exception as exc:
-        print(f"[WARN] YouTube RSS: {exc}")
+                video_id = (vid_el.text or "").strip()
+                video_title = (title_el.text or "").strip() if title_el is not None else ""
+                video_date = (pub_el.text or "")[:10] if pub_el is not None else ""
+                desc = desc_el.text or ""
+
+                matched_isbns: set[str] = set()
+                for m in link_pat.finditer(desc):
+                    raw_label, isbn, _slug = m.group(1).strip(" -•*"), m.group(2), m.group(3)
+                    if raw_label.lower().startswith(("http", "notre site", "tous nos")):
+                        continue
+                    matched_isbns.add(isbn)
+                    series_name = extract_series_name(raw_label)
+                    reviews.append(
+                        {
+                            "channelName": channel_name,
+                            "videoId": video_id,
+                            "videoTitle": video_title,
+                            "videoDate": video_date,
+                            "timestampSeconds": 0,
+                            "timestampLabel": "",
+                            "isbn": isbn,
+                            "seriesKey": normalize_series_key(series_name),
+                            "bookTitle": raw_label,
+                            "context": f"Chronique {channel_name}",
+                        }
+                    )
+                    channel_count += 1
+
+                for m in fallback_link_pat.finditer(desc):
+                    isbn, slug = m.group(1), m.group(2)
+                    if isbn in matched_isbns:
+                        continue
+                    guessed_title = slug.replace("-", " ").strip().capitalize()
+                    series_name = extract_series_name(guessed_title)
+                    reviews.append(
+                        {
+                            "channelName": channel_name,
+                            "videoId": video_id,
+                            "videoTitle": video_title,
+                            "videoDate": video_date,
+                            "timestampSeconds": 0,
+                            "timestampLabel": "",
+                            "isbn": isbn,
+                            "seriesKey": normalize_series_key(series_name),
+                            "bookTitle": guessed_title,
+                            "context": f"Chronique {channel_name}",
+                        }
+                    )
+                    channel_count += 1
+            print(f"[YouTube RSS] {channel_name}: {channel_count} liens chroniques extraits.")
+        except Exception as exc:
+            print(f"[WARN] YouTube RSS ({channel_name}): {exc}")
     return reviews
 
 
 def merge_video_reviews(existing_list: list[dict], incoming_list: list[dict]) -> list[dict]:
-    by_key: dict[tuple[str, str], dict] = {}
+    """
+    Keeps EVERY distinct video (and distinct timestamp within a video) for each album/series,
+    while avoiding duplicate generic timestamp=0 entries when a precise timestamp already exists.
+    """
+    precise_pairs: set[tuple[str, str]] = set()
     for item in existing_list + incoming_list:
         vid = (item.get("videoId") or "").strip()
         ident = (item.get("isbn") or "").strip() or (item.get("seriesKey") or "").strip()
+        if vid and ident and int(item.get("timestampSeconds", 0)) > 0:
+            precise_pairs.add((vid, ident))
+
+    by_key: dict[tuple[str, str, int], dict] = {}
+    for item in existing_list + incoming_list:
+        vid = (item.get("videoId") or "").strip()
+        ident = (item.get("isbn") or "").strip() or (item.get("seriesKey") or "").strip()
+        ts = int(item.get("timestampSeconds", 0))
         if not vid or not ident:
             continue
-        k = (vid, ident)
-        prev = by_key.get(k)
-        # Prefer entries that have an exact timestampSeconds > 0
-        if prev is None or (int(item.get("timestampSeconds", 0)) > int(prev.get("timestampSeconds", 0))):
-            by_key[k] = {
-                "videoId": vid,
-                "videoTitle": (item.get("videoTitle") or "").strip(),
-                "videoDate": (item.get("videoDate") or "").strip(),
-                "timestampSeconds": int(item.get("timestampSeconds", 0)),
-                "timestampLabel": (item.get("timestampLabel") or "").strip(),
-                "isbn": (item.get("isbn") or "").strip(),
-                "seriesKey": (item.get("seriesKey") or normalize_series_key(item.get("bookTitle", ""))).strip(),
-                "bookTitle": (item.get("bookTitle") or "").strip(),
-                "context": (item.get("context") or "Chronique Librairie BD 16").strip(),
-            }
-    return sorted(by_key.values(), key=lambda x: (x["videoDate"], -x["timestampSeconds"]), reverse=True)
+        # Skip generic t=0 entry if we already have at least one precise timestamp for (vid, ident)
+        if ts == 0 and (vid, ident) in precise_pairs:
+            continue
+
+        k = (vid, ident, ts)
+        by_key[k] = {
+            "channelName": (item.get("channelName") or "Librairie BD 16").strip(),
+            "videoId": vid,
+            "videoTitle": (item.get("videoTitle") or "").strip(),
+            "videoDate": (item.get("videoDate") or "").strip(),
+            "timestampSeconds": ts,
+            "timestampLabel": (item.get("timestampLabel") or "").strip(),
+            "isbn": (item.get("isbn") or "").strip(),
+            "seriesKey": (item.get("seriesKey") or normalize_series_key(item.get("bookTitle", ""))).strip(),
+            "bookTitle": (item.get("bookTitle") or "").strip(),
+            "context": (item.get("context") or "Chronique Librairie BD 16").strip(),
+        }
+    return sorted(by_key.values(), key=lambda x: (x["videoDate"], x["videoId"], -x["timestampSeconds"]), reverse=True)
 
 
 def main() -> None:
@@ -519,12 +590,12 @@ def main() -> None:
     today = dt.date.today()
     today_iso = today.isoformat()
 
-    # 4A. Auto-discover recently published French BD/Manga/Comics (last 60 days)
-    recent_start_fr = (today - dt.timedelta(days=60)).strftime("%d/%m/%Y")
+    # 4A. Auto-discover recently published French BD/Manga/Comics (last 45 days, up to 5 pages/menu)
+    recent_start_fr = (today - dt.timedelta(days=45)).strftime("%d/%m/%Y")
     today_fr = today.strftime("%d/%m/%Y")
     for menu_id, media_type in BD16_MENUS:
         try:
-            recent = fetch_bd16_range_for_menu(opener, menu_id, media_type, recent_start_fr, today_fr)
+            recent = fetch_bd16_range_for_menu(opener, menu_id, media_type, recent_start_fr, today_fr, max_pages=5)
             for item in recent:
                 vol = item.get("volumeNumber")
                 if vol and vol >= 1:
@@ -534,33 +605,38 @@ def main() -> None:
                         media_type=media_type,
                         published_volumes=vol,
                     )
-            time.sleep(0.7)
+            time.sleep(0.5)
         except Exception as exc:
             print(f"[WARN] Sorties récentes {media_type}: {exc}")
 
-    # 4B. Auto-discover upcoming French releases ("À paraître" - next 90 days)
+    # 4B. Auto-discover ALL upcoming French releases ("À paraître" - next 90 days, paginated!)
     end_fr = (today + dt.timedelta(days=90)).strftime("%d/%m/%Y")
     upcoming_candidates: list[dict] = []
     seen_isbns: set[str] = set()
 
     for menu_id, media_type in BD16_MENUS:
         try:
-            fetched = fetch_bd16_range_for_menu(opener, menu_id, media_type, today_fr, end_fr)
-            print(f"[BD16] À paraître {media_type} (menu {menu_id}): {len(fetched)} candidats")
+            fetched = fetch_bd16_range_for_menu(opener, menu_id, media_type, today_fr, end_fr, max_pages=25)
             for item in fetched:
                 dedup = item["isbn"] or item["title"].lower()
                 if dedup in seen_isbns:
                     continue
                 seen_isbns.add(dedup)
                 upcoming_candidates.append(item)
-            time.sleep(0.8)
+            time.sleep(0.6)
         except Exception as exc:
             print(f"[WARN] À paraître {media_type}: {exc}")
 
-    # Enrich exact release date politely (up to 48 upcoming entries)
+    # Process ALL upcoming candidates (releaseDate is already extracted directly from each card!)
     enriched_upcoming: list[dict] = []
-    for item in upcoming_candidates[:48]:
-        rel_date = fetch_exact_release_date(opener, item["bd16Url"])
+    fallback_date_checks = 0
+    for item in upcoming_candidates:
+        rel_date = item.get("releaseDate") or ""
+        if not rel_date and fallback_date_checks < 25:
+            rel_date = fetch_exact_release_date(opener, item["bd16Url"])
+            fallback_date_checks += 1
+            time.sleep(0.25)
+
         item["releaseDate"] = rel_date or (today + dt.timedelta(days=14)).isoformat()
         vol = item.get("volumeNumber")
 
@@ -582,7 +658,6 @@ def main() -> None:
                 media_type=item["mediaType"],
                 published_volumes=vol,
             )
-        time.sleep(0.3)
 
     enriched_upcoming.sort(key=lambda x: (x["releaseDate"], x["seriesName"].lower()))
 
