@@ -1,13 +1,19 @@
 #!/usr/bin/env python3
 """
-Ma Bédéthèque — Synchronisation nocturne du catalogue communautaire (0 € / GitHub Actions)
+Ma Bédéthèque — Synchronisation nocturne 100 % autonome (0 € / GitHub Actions)
 
-Ce script tourne 1 fois par nuit sur GitHub Actions :
-1. Récupère poliment (avec délai entre requêtes) les prochaines sorties françaises « À paraître »
-   sur https://www.librairiebd16.fr/ (BD franco-belges, Mangas, Comics) pour les 90 prochains jours.
-2. Écarte automatiquement les rééditions, éditions collector/spéciales, coffrets, intégrales et occasions.
-3. Combine les totaux de tomes parus en France depuis `series_watchlist.json` + les sorties détectées.
-4. Écrit `docs/releases.json` qui est servi gratuitement par GitHub Pages à tous les téléphones !
+Ce script tourne 1 fois par nuit sur GitHub Actions sans aucune intervention manuelle :
+1. Charge l'historique existant de `docs/releases.json` afin de ne jamais perdre une série
+   déjà découverte par le passé.
+2. Charge `series_watchlist.json` comme socle complémentaire (utile pour les BD classiques).
+3. Importe automatiquement les totaux officiels de ~300 séries Manga populaires via AniList
+   (gratuit, sans clé API).
+4. Interroge poliment Librairie BD 16 sur les sorties récentes (60 derniers jours) et
+   « À paraître » (90 prochains jours) pour BD franco-belges, BD jeunesse, Mangas et Comics :
+   - Écarte automatiquement rééditions, éditions collector/spéciales, coffrets, intégrales et occasions.
+   - Découvre et enregistre AUTOMATIQUEMENT toute nouvelle série rencontrée !
+   - Met à jour le nombre de tomes déjà parus (`publishedVolumes`) et le calendrier `upcoming`.
+5. Écrit `docs/releases.json` servi gratuitement par GitHub Pages à tous les téléphones !
 """
 
 from __future__ import annotations
@@ -25,11 +31,14 @@ import urllib.parse
 import urllib.request
 
 BASE_URL = "https://www.librairiebd16.fr"
-USER_AGENT = "MaBedethequeCommunitySync/1.0 (+https://github.com/mabedetheque)"
+ANILIST_URL = "https://graphql.anilist.co"
+USER_AGENT = "MaBedethequeCommunitySync/2.0 (+https://github.com/Ratm781/mabedetheque-catalog)"
 
-# Menus sur Librairie BD 16 : 8 = BD franco-belges, 9 = Mangas, 13 = Comics
+# Menus sur Librairie BD 16 :
+# 8 = BD franco-belges, 42 = BD jeunesse, 9 = Mangas, 13 = Comics
 BD16_MENUS = [
     ("8", "BD"),
+    ("42", "BD"),
     ("9", "MANGA"),
     ("13", "COMICS"),
 ]
@@ -46,7 +55,7 @@ REEDITION_PATTERNS = [
     re.compile(r"\boccasion\b"),
     re.compile(r"\b(?:hors[\s-]?serie|h\.?s\.?)\b"),
     re.compile(r"\b(?:noir\s+et\s+blanc|n\s*&\s*b|n&b|netb)\b"),
-    re.compile(r"\b(?:artbook|databook|guide\s+officiel|calendrier|agenda|poster|ex[\s-]?libris|figurine|coloriage|quizz?)\b"),
+    re.compile(r"\b(?:artbook|databook|guide\s+officiel|calendrier|agenda|poster|ex[\s-]?libris|figurine|coloriage|quizz?|magazine)\b"),
 ]
 
 
@@ -74,7 +83,9 @@ def extract_volume_number(title: str) -> int | None:
     ):
         m = re.search(pat, title)
         if m:
-            return int(m.group(1))
+            val = int(m.group(1))
+            if 1 <= val <= 300:
+                return val
     return None
 
 
@@ -115,7 +126,102 @@ def format_name_nicely(raw: str) -> str:
     return trimmed
 
 
-def fetch_upcoming_for_menu(opener: urllib.request.OpenerDirector, menu_id: str, media_type: str, start_fr: str, end_fr: str) -> list[dict]:
+def merge_series_entry(
+    series_map: dict[str, dict],
+    series_name: str,
+    media_type: str,
+    published_volumes: int,
+    is_completed: bool = False,
+    prefer_name: bool = False,
+) -> None:
+    clean_name = series_name.strip()
+    key = normalize_series_key(clean_name)
+    if len(key) < 2 or published_volumes <= 0:
+        return
+
+    existing = series_map.get(key)
+    if existing is None:
+        series_map[key] = {
+            "seriesKey": key,
+            "seriesName": clean_name,
+            "mediaType": media_type,
+            "publishedVolumes": published_volumes,
+            "isCompleted": is_completed,
+        }
+    else:
+        if prefer_name:
+            existing["seriesName"] = clean_name
+            existing["mediaType"] = media_type
+        if published_volumes > existing["publishedVolumes"]:
+            existing["publishedVolumes"] = published_volumes
+        if is_completed:
+            existing["isCompleted"] = True
+
+
+def fetch_anilist_popular_mangas(ssl_ctx: ssl.SSLContext, pages: int = 6) -> list[dict]:
+    """
+    Fetches top popular manga series from AniList (free GraphQL API, no key)
+    that have an official volume count (`volumes > 0`).
+    6 pages * 50 items = up to 300 manga series automatically populated!
+    """
+    query = """
+    query ($page: Int) {
+      Page(page: $page, perPage: 50) {
+        media(type: MANGA, sort: POPULARITY_DESC, format: MANGA) {
+          title { romaji english }
+          volumes
+          status
+        }
+      }
+    }
+    """
+    discovered: list[dict] = []
+    for page in range(1, pages + 1):
+        try:
+            payload = json.dumps({"query": query, "variables": {"page": page}}).encode("utf-8")
+            req = urllib.request.Request(
+                ANILIST_URL,
+                data=payload,
+                headers={
+                    "User-Agent": USER_AGENT,
+                    "Content-Type": "application/json",
+                    "Accept": "application/json",
+                },
+                method="POST",
+            )
+            with urllib.request.urlopen(req, timeout=20, context=ssl_ctx) as resp:
+                data = json.loads(resp.read().decode("utf-8", errors="replace"))
+            media_list = data.get("data", {}).get("Page", {}).get("media", [])
+            for m in media_list:
+                volumes = m.get("volumes")
+                if not volumes or not isinstance(volumes, int) or volumes <= 0:
+                    continue
+                titles = m.get("title") or {}
+                english = (titles.get("english") or "").strip()
+                romaji = (titles.get("romaji") or "").strip()
+                is_finished = m.get("status") == "FINISHED"
+
+                # Register both English and Romaji keys if different so searches match either title
+                primary = english or romaji
+                if primary:
+                    discovered.append({"name": primary, "volumes": volumes, "completed": is_finished})
+                if romaji and english and normalize_series_key(romaji) != normalize_series_key(english):
+                    discovered.append({"name": romaji, "volumes": volumes, "completed": is_finished})
+            time.sleep(0.5)
+        except Exception as exc:
+            print(f"[WARN] AniList page {page}: {exc}")
+            break
+    print(f"[AniList] {len(discovered)} entrées manga avec nombre de tomes récupérées.")
+    return discovered
+
+
+def fetch_bd16_range_for_menu(
+    opener: urllib.request.OpenerDirector,
+    menu_id: str,
+    media_type: str,
+    start_fr: str,
+    end_fr: str,
+) -> list[dict]:
     req_form = urllib.request.Request(f"{BASE_URL}/search_advanced", headers={"User-Agent": USER_AGENT})
     with opener.open(req_form, timeout=20) as resp:
         form_html = resp.read().decode("utf-8", errors="replace")
@@ -233,75 +339,134 @@ def main() -> None:
     out_path = root / "docs" / "releases.json"
     out_path.parent.mkdir(parents=True, exist_ok=True)
 
-    watchlist_data = json.loads(watchlist_path.read_text(encoding="utf-8"))
     series_map: dict[str, dict] = {}
-    for entry in watchlist_data.get("series", []):
-        name = entry["seriesName"].strip()
-        key = normalize_series_key(name)
-        series_map[key] = {
-            "seriesKey": key,
-            "seriesName": name,
-            "mediaType": entry.get("mediaType", "BD"),
-            "publishedVolumes": int(entry.get("publishedVolumes", 0)),
-            "isCompleted": bool(entry.get("isCompleted", False)),
-        }
 
-    cj = http.cookiejar.CookieJar()
+    # 1. Preserve all previously auto-discovered series from existing docs/releases.json
+    if out_path.exists():
+        try:
+            prev = json.loads(out_path.read_text(encoding="utf-8"))
+            for entry in prev.get("series", []):
+                merge_series_entry(
+                    series_map,
+                    series_name=entry.get("seriesName", ""),
+                    media_type=entry.get("mediaType", "BD"),
+                    published_volumes=int(entry.get("publishedVolumes", 0)),
+                    is_completed=bool(entry.get("isCompleted", False)),
+                )
+            print(f"[Cache] {len(series_map)} séries conservées depuis l'historique.")
+        except Exception as exc:
+            print(f"[WARN] Impossible de lire l'historique existant: {exc}")
+
+    # 2. Load optional watchlist overrides (curated French BD/Manga totals)
+    if watchlist_path.exists():
+        watchlist_data = json.loads(watchlist_path.read_text(encoding="utf-8"))
+        for entry in watchlist_data.get("series", []):
+            merge_series_entry(
+                series_map,
+                series_name=entry["seriesName"],
+                media_type=entry.get("mediaType", "BD"),
+                published_volumes=int(entry.get("publishedVolumes", 0)),
+                is_completed=bool(entry.get("isCompleted", False)),
+                prefer_name=True,
+            )
+
     try:
         import certifi
         ssl_ctx = ssl.create_default_context(cafile=certifi.where())
     except Exception:
         ssl_ctx = ssl.create_default_context()
+
+    # 3. Auto-import ~300 popular manga series volume counts from AniList
+    for manga in fetch_anilist_popular_mangas(ssl_ctx, pages=6):
+        merge_series_entry(
+            series_map,
+            series_name=manga["name"],
+            media_type="MANGA",
+            published_volumes=manga["volumes"],
+            is_completed=manga["completed"],
+            prefer_name=False,
+        )
+
+    cj = http.cookiejar.CookieJar()
     opener = urllib.request.build_opener(
         urllib.request.HTTPCookieProcessor(cj),
         urllib.request.HTTPSHandler(context=ssl_ctx),
     )
 
     today = dt.date.today()
-    end_date = today + dt.timedelta(days=90)
-    start_fr = today.strftime("%d/%m/%Y")
-    end_fr = end_date.strftime("%d/%m/%Y")
+    today_iso = today.isoformat()
 
-    upcoming_all: list[dict] = []
+    # 4A. Auto-discover recently published French BD/Manga/Comics (last 60 days)
+    recent_start_fr = (today - dt.timedelta(days=60)).strftime("%d/%m/%Y")
+    today_fr = today.strftime("%d/%m/%Y")
+    for menu_id, media_type in BD16_MENUS:
+        try:
+            recent = fetch_bd16_range_for_menu(opener, menu_id, media_type, recent_start_fr, today_fr)
+            for item in recent:
+                vol = item.get("volumeNumber")
+                if vol and vol >= 1:
+                    merge_series_entry(
+                        series_map,
+                        series_name=item["seriesName"],
+                        media_type=media_type,
+                        published_volumes=vol,
+                    )
+            time.sleep(0.7)
+        except Exception as exc:
+            print(f"[WARN] Sorties récentes {media_type}: {exc}")
+
+    # 4B. Auto-discover upcoming French releases ("À paraître" - next 90 days)
+    end_fr = (today + dt.timedelta(days=90)).strftime("%d/%m/%Y")
+    upcoming_candidates: list[dict] = []
     seen_isbns: set[str] = set()
 
     for menu_id, media_type in BD16_MENUS:
         try:
-            fetched = fetch_upcoming_for_menu(opener, menu_id, media_type, start_fr, end_fr)
-            print(f"[BD16] Menu {media_type}: {len(fetched)} sorties candidates")
+            fetched = fetch_bd16_range_for_menu(opener, menu_id, media_type, today_fr, end_fr)
+            print(f"[BD16] À paraître {media_type} (menu {menu_id}): {len(fetched)} candidats")
             for item in fetched:
                 dedup = item["isbn"] or item["title"].lower()
                 if dedup in seen_isbns:
                     continue
                 seen_isbns.add(dedup)
-                upcoming_all.append(item)
+                upcoming_candidates.append(item)
             time.sleep(0.8)
         except Exception as exc:
-            print(f"[WARN] Menu {media_type} erreur: {exc}")
+            print(f"[WARN] À paraître {media_type}: {exc}")
 
-    # Enrich release date politely on up to 36 upcoming entries
-    today_iso = today.isoformat()
+    # Enrich exact release date politely (up to 48 upcoming entries)
     enriched_upcoming: list[dict] = []
-    for item in upcoming_all[:36]:
+    for item in upcoming_candidates[:48]:
         rel_date = fetch_exact_release_date(opener, item["bd16Url"])
         item["releaseDate"] = rel_date or (today + dt.timedelta(days=14)).isoformat()
-        # Keep items with releaseDate >= today
+        vol = item.get("volumeNumber")
+
         if item["releaseDate"] >= today_iso:
             enriched_upcoming.append(item)
-            # If this upcoming volume is N for a known series, publishedVolumes is at least N - 1
-            vol = item.get("volumeNumber")
-            skey = item["seriesKey"]
-            if vol and vol > 1 and skey in series_map:
-                if series_map[skey]["publishedVolumes"] < vol - 1:
-                    series_map[skey]["publishedVolumes"] = vol - 1
-        time.sleep(0.35)
+            # Auto-discover series from upcoming volume N -> at least N-1 volumes already published!
+            if vol and vol > 1:
+                merge_series_entry(
+                    series_map,
+                    series_name=item["seriesName"],
+                    media_type=item["mediaType"],
+                    published_volumes=vol - 1,
+                )
+        elif vol and vol >= 1:
+            # Already released! Update publishedVolumes to vol
+            merge_series_entry(
+                series_map,
+                series_name=item["seriesName"],
+                media_type=item["mediaType"],
+                published_volumes=vol,
+            )
+        time.sleep(0.3)
 
     enriched_upcoming.sort(key=lambda x: (x["releaseDate"], x["seriesName"].lower()))
 
     payload = {
         "schemaVersion": 1,
         "generatedAt": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "sourceLabel": "Catalogue communautaire Ma Bédéthèque (Librairie BD 16)",
+        "sourceLabel": "Catalogue auto Ma Bédéthèque (BD 16 + AniList)",
         "series": sorted(series_map.values(), key=lambda x: x["seriesName"].lower()),
         "upcoming": enriched_upcoming,
     }
