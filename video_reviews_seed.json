@@ -1,0 +1,181 @@
+{
+  "description": "Chroniques YouTube Librairie BD 16 vérifiées avec timecodes exacts (complétées automatiquement chaque nuit par update_catalog.py).",
+  "videoReviews": [
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 105,
+      "timestampLabel": "01:45",
+      "isbn": "9782413094128",
+      "seriesKey": "alim le tanneur",
+      "bookTitle": "Alim le tanneur",
+      "context": "Coup de cœur Hugo"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 246,
+      "timestampLabel": "04:06",
+      "isbn": "9782203296602",
+      "seriesKey": "l ete de berenice",
+      "bookTitle": "L'Été de Bérénice",
+      "context": "Coup de cœur Hugo"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 314,
+      "timestampLabel": "05:14",
+      "isbn": "9782352121596",
+      "seriesKey": "et si l amour c etait aimer",
+      "bookTitle": "Et si l'amour c'était aimer ?",
+      "context": "Coup de cœur Hugo"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 370,
+      "timestampLabel": "06:10",
+      "isbn": "9782205215250",
+      "seriesKey": "mauviette",
+      "bookTitle": "Mauviette",
+      "context": "Coup de cœur Hugo"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 509,
+      "timestampLabel": "08:29",
+      "isbn": "9791033504337",
+      "seriesKey": "un homme de gout",
+      "bookTitle": "Un homme de goût",
+      "context": "Coup de cœur Thomas"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 617,
+      "timestampLabel": "10:17",
+      "isbn": "",
+      "seriesKey": "les enfants perdus",
+      "bookTitle": "Les Enfants perdus",
+      "context": "Top 5 de l'année 2026"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 684,
+      "timestampLabel": "11:24",
+      "isbn": "",
+      "seriesKey": "sunday",
+      "bookTitle": "Sunday",
+      "context": "Top 5 de l'année 2026"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 727,
+      "timestampLabel": "12:07",
+      "isbn": "",
+      "seriesKey": "les dissidents",
+      "bookTitle": "Les Dissidents",
+      "context": "Top 5 de l'année 2026"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 757,
+      "timestampLabel": "12:37",
+      "isbn": "",
+      "seriesKey": "la seconde vie de sander",
+      "bookTitle": "La Seconde Vie de Sander",
+      "context": "Top 1 de l'année 2026"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 783,
+      "timestampLabel": "13:03",
+      "isbn": "",
+      "seriesKey": "rivage lointain",
+      "bookTitle": "Rivage lointain",
+      "context": "Top 5 de l'année 2026"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 809,
+      "timestampLabel": "13:29",
+      "isbn": "",
+      "seriesKey": "frankenstein",
+      "bookTitle": "Frankenstein (David Sala)",
+      "context": "Top 5 de l'année 2026"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 827,
+      "timestampLabel": "13:47",
+      "isbn": "",
+      "seriesKey": "dead train",
+      "bookTitle": "Dead Train",
+      "context": "Top 5 de l'année 2026"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 858,
+      "timestampLabel": "14:18",
+      "isbn": "",
+      "seriesKey": "terre ou lune",
+      "bookTitle": "Terre ou Lune",
+      "context": "Top 1 de l'année 2026"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 994,
+      "timestampLabel": "16:34",
+      "isbn": "",
+      "seriesKey": "pour seul cortege",
+      "bookTitle": "Pour seul cortège",
+      "context": "Top 5 de l'année 2026"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 1169,
+      "timestampLabel": "19:29",
+      "isbn": "",
+      "seriesKey": "la langue des viperes",
+      "bookTitle": "La Langue des vipères",
+      "context": "Chronique ambassadeur"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 1612,
+      "timestampLabel": "26:52",
+      "isbn": "",
+      "seriesKey": "fool night",
+      "bookTitle": "Fool Night",
+      "context": "Chronique Manga (Communauté)"
+    }
+  ]
+}

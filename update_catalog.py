@@ -29,9 +29,12 @@ import time
 import unicodedata
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
 
 BASE_URL = "https://www.librairiebd16.fr"
 ANILIST_URL = "https://graphql.anilist.co"
+BD16_YOUTUBE_CHANNEL_ID = "UCXm1d9rPA6pSyOcTJ4TjiNQ"
+YOUTUBE_RSS_URL = f"https://www.youtube.com/feeds/videos.xml?channel_id={BD16_YOUTUBE_CHANNEL_ID}"
 USER_AGENT = "MaBedethequeCommunitySync/2.0 (+https://github.com/Ratm781/mabedetheque-catalog)"
 
 # Menus sur Librairie BD 16 :
@@ -80,6 +83,7 @@ def extract_volume_number(title: str) -> int | None:
         r"(?i)\bvol(?:ume)?\.?\s*0*(\d{1,3})\b",
         r"(?i)\bt\.?\s*0*(\d{1,3})\b",
         r"#0*(\d{1,3})\b",
+        r"(?<!\d)-\s*0*(\d{1,3})\s*-(?!\d)",
     ):
         m = re.search(pat, title)
         if m:
@@ -333,18 +337,130 @@ def fetch_exact_release_date(opener: urllib.request.OpenerDirector, product_url:
     return ""
 
 
+def fetch_youtube_description_reviews(ssl_ctx: ssl.SSLContext) -> list[dict]:
+    """
+    Reads the official YouTube RSS feed for Librairie BD 16 (free, no API key)
+    and extracts every direct `librairiebd16.fr/product/show/{ISBN}` review link
+    mentioned in recent video descriptions.
+    """
+    reviews: list[dict] = []
+    try:
+        req = urllib.request.Request(YOUTUBE_RSS_URL, headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(req, timeout=20, context=ssl_ctx) as resp:
+            xml_bytes = resp.read()
+        root = ET.fromstring(xml_bytes)
+        ns = {
+            "atom": "http://www.w3.org/2005/Atom",
+            "yt": "http://www.youtube.com/xml/schemas/2015",
+            "media": "http://search.yahoo.com/mrss/",
+        }
+        link_pat = re.compile(
+            r"(?im)^([^\n:]{2,100}?)\s*:\s*https?://(?:www\.)?librairiebd16\.fr/product/show/(\d{10,13})/([^\s]+)"
+        )
+        fallback_link_pat = re.compile(
+            r"https?://(?:www\.)?librairiebd16\.fr/product/show/(\d{10,13})/([a-z0-9\-]+)",
+            re.I,
+        )
+
+        for entry in root.findall("atom:entry", ns)[:15]:
+            vid_el = entry.find("yt:videoId", ns)
+            title_el = entry.find("atom:title", ns)
+            pub_el = entry.find("atom:published", ns)
+            desc_el = entry.find("media:group/media:description", ns)
+            if vid_el is None or desc_el is None or not desc_el.text:
+                continue
+
+            video_id = (vid_el.text or "").strip()
+            video_title = (title_el.text or "").strip() if title_el is not None else ""
+            video_date = (pub_el.text or "")[:10] if pub_el is not None else ""
+            desc = desc_el.text or ""
+
+            matched_isbns: set[str] = set()
+            for m in link_pat.finditer(desc):
+                raw_label, isbn, _slug = m.group(1).strip(" -•*"), m.group(2), m.group(3)
+                if raw_label.lower().startswith(("http", "notre site", "tous nos")):
+                    continue
+                matched_isbns.add(isbn)
+                series_name = extract_series_name(raw_label)
+                reviews.append(
+                    {
+                        "videoId": video_id,
+                        "videoTitle": video_title,
+                        "videoDate": video_date,
+                        "timestampSeconds": 0,
+                        "timestampLabel": "",
+                        "isbn": isbn,
+                        "seriesKey": normalize_series_key(series_name),
+                        "bookTitle": raw_label,
+                        "context": "Chronique Librairie BD 16",
+                    }
+                )
+
+            for m in fallback_link_pat.finditer(desc):
+                isbn, slug = m.group(1), m.group(2)
+                if isbn in matched_isbns:
+                    continue
+                guessed_title = slug.replace("-", " ").strip().capitalize()
+                series_name = extract_series_name(guessed_title)
+                reviews.append(
+                    {
+                        "videoId": video_id,
+                        "videoTitle": video_title,
+                        "videoDate": video_date,
+                        "timestampSeconds": 0,
+                        "timestampLabel": "",
+                        "isbn": isbn,
+                        "seriesKey": normalize_series_key(series_name),
+                        "bookTitle": guessed_title,
+                        "context": "Chronique Librairie BD 16",
+                    }
+                )
+        print(f"[YouTube RSS] {len(reviews)} liens chroniques BD 16 extraits des descriptions.")
+    except Exception as exc:
+        print(f"[WARN] YouTube RSS: {exc}")
+    return reviews
+
+
+def merge_video_reviews(existing_list: list[dict], incoming_list: list[dict]) -> list[dict]:
+    by_key: dict[tuple[str, str], dict] = {}
+    for item in existing_list + incoming_list:
+        vid = (item.get("videoId") or "").strip()
+        ident = (item.get("isbn") or "").strip() or (item.get("seriesKey") or "").strip()
+        if not vid or not ident:
+            continue
+        k = (vid, ident)
+        prev = by_key.get(k)
+        # Prefer entries that have an exact timestampSeconds > 0
+        if prev is None or (int(item.get("timestampSeconds", 0)) > int(prev.get("timestampSeconds", 0))):
+            by_key[k] = {
+                "videoId": vid,
+                "videoTitle": (item.get("videoTitle") or "").strip(),
+                "videoDate": (item.get("videoDate") or "").strip(),
+                "timestampSeconds": int(item.get("timestampSeconds", 0)),
+                "timestampLabel": (item.get("timestampLabel") or "").strip(),
+                "isbn": (item.get("isbn") or "").strip(),
+                "seriesKey": (item.get("seriesKey") or normalize_series_key(item.get("bookTitle", ""))).strip(),
+                "bookTitle": (item.get("bookTitle") or "").strip(),
+                "context": (item.get("context") or "Chronique Librairie BD 16").strip(),
+            }
+    return sorted(by_key.values(), key=lambda x: (x["videoDate"], -x["timestampSeconds"]), reverse=True)
+
+
 def main() -> None:
     root = pathlib.Path(__file__).resolve().parent
     watchlist_path = root / "series_watchlist.json"
+    reviews_seed_path = root / "video_reviews_seed.json"
     out_path = root / "docs" / "releases.json"
     out_path.parent.mkdir(parents=True, exist_ok=True)
 
     series_map: dict[str, dict] = {}
+    existing_reviews: list[dict] = []
 
-    # 1. Preserve all previously auto-discovered series from existing docs/releases.json
+    # 1. Preserve all previously auto-discovered series & video reviews from existing docs/releases.json
     if out_path.exists():
         try:
             prev = json.loads(out_path.read_text(encoding="utf-8"))
+            existing_reviews = prev.get("videoReviews", [])
             for entry in prev.get("series", []):
                 merge_series_entry(
                     series_map,
@@ -353,9 +469,16 @@ def main() -> None:
                     published_volumes=int(entry.get("publishedVolumes", 0)),
                     is_completed=bool(entry.get("isCompleted", False)),
                 )
-            print(f"[Cache] {len(series_map)} séries conservées depuis l'historique.")
+            print(f"[Cache] {len(series_map)} séries et {len(existing_reviews)} chroniques conservées.")
         except Exception as exc:
             print(f"[WARN] Impossible de lire l'historique existant: {exc}")
+
+    if reviews_seed_path.exists():
+        try:
+            seed_reviews = json.loads(reviews_seed_path.read_text(encoding="utf-8")).get("videoReviews", [])
+            existing_reviews = merge_video_reviews(existing_reviews, seed_reviews)
+        except Exception as exc:
+            print(f"[WARN] Impossible de lire video_reviews_seed.json: {exc}")
 
     # 2. Load optional watchlist overrides (curated French BD/Manga totals)
     if watchlist_path.exists():
@@ -463,16 +586,21 @@ def main() -> None:
 
     enriched_upcoming.sort(key=lambda x: (x["releaseDate"], x["seriesName"].lower()))
 
+    # 5. Extract new video reviews from Librairie BD 16 YouTube RSS feed
+    rss_reviews = fetch_youtube_description_reviews(ssl_ctx)
+    all_reviews = merge_video_reviews(existing_reviews, rss_reviews)
+
     payload = {
         "schemaVersion": 1,
         "generatedAt": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "sourceLabel": "Catalogue auto Ma Bédéthèque (BD 16 + AniList)",
+        "sourceLabel": "Catalogue auto Ma Bédéthèque (BD 16 + AniList + YouTube)",
         "series": sorted(series_map.values(), key=lambda x: x["seriesName"].lower()),
         "upcoming": enriched_upcoming,
+        "videoReviews": all_reviews,
     }
 
     out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"[OK] {out_path} généré : {len(payload['series'])} séries, {len(payload['upcoming'])} à paraître.")
+    print(f"[OK] {out_path} généré : {len(payload['series'])} séries, {len(payload['upcoming'])} à paraître, {len(payload['videoReviews'])} chroniques YouTube.")
 
 
 if __name__ == "__main__":
