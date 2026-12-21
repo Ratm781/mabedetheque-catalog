@@ -1,0 +1,38 @@
+name: Mise à jour nocturne du catalogue BD & Manga
+
+on:
+  schedule:
+    # Tous les jours à 04h00 UTC (05h/06h heure de Paris)
+    - cron: '0 4 * * *'
+  # Permet aussi de lancer la mise à jour à la main en 1 clic depuis l'onglet Actions
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Configurer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Générer docs/releases.json
+        run: python update_catalog.py
+
+      - name: Publier la mise à jour si des sorties ont changé
+        run: |
+          git config user.name "Ma Bedetheque Bot"
+          git config user.email "bot@mabedetheque.local"
+          git add docs/releases.json
+          if git diff --staged --quiet; then
+            echo "Aucun changement aujourd'hui."
+          else
+            git commit -m "chore: mise à jour automatique du catalogue et des sorties à paraître"
+            git push
+          fi
