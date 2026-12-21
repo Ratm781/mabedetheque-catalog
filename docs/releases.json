@@ -1,13 +1,300 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T19:30:17Z",
-  "sourceLabel": "Catalogue communautaire Ma Bédéthèque (Librairie BD 16)",
+  "generatedAt": "2026-12-21T21:02:26Z",
+  "sourceLabel": "Catalogue auto Ma Bédéthèque (BD 16 + AniList + YouTube)",
   "series": [
+    {
+      "seriesKey": "20 seiki shounen",
+      "seriesName": "20 Seiki Shounen",
+      "mediaType": "MANGA",
+      "publishedVolumes": 22,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "20th century boys",
+      "seriesName": "20th Century Boys",
+      "mediaType": "MANGA",
+      "publishedVolumes": 22,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "21 seiki shounen",
+      "seriesName": "21 Seiki Shounen",
+      "mediaType": "MANGA",
+      "publishedVolumes": 2,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "21st century boys",
+      "seriesName": "21st Century Boys",
+      "mediaType": "MANGA",
+      "publishedVolumes": 2,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "8 class mabeopsaui hoegwi",
+      "seriesName": "8 Class Mabeopsaui Hoegwi",
+      "mediaType": "MANGA",
+      "publishedVolumes": 5,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "oshi no ko",
+      "seriesName": "[Oshi no Ko]",
+      "mediaType": "MANGA",
+      "publishedVolumes": 16,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "a girl on the shore",
+      "seriesName": "A Girl on the Shore",
+      "mediaType": "MANGA",
+      "publishedVolumes": 2,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "a silent voice",
+      "seriesName": "A Silent Voice",
+      "mediaType": "MANGA",
+      "publishedVolumes": 7,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "act age",
+      "seriesName": "ACT-AGE",
+      "mediaType": "MANGA",
+      "publishedVolumes": 12,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "ajin",
+      "seriesName": "Ajin",
+      "mediaType": "MANGA",
+      "publishedVolumes": 17,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "ajin demi human",
+      "seriesName": "Ajin: Demi-Human",
+      "mediaType": "MANGA",
+      "publishedVolumes": 17,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "akame ga kill",
+      "seriesName": "Akame ga KILL!",
+      "mediaType": "MANGA",
+      "publishedVolumes": 15,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "akatsuki no yona",
+      "seriesName": "Akatsuki no Yona",
+      "mediaType": "MANGA",
+      "publishedVolumes": 48,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "akira",
+      "seriesName": "Akira",
+      "mediaType": "MANGA",
+      "publishedVolumes": 6,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "aku no hana",
+      "seriesName": "Aku no Hana",
+      "mediaType": "MANGA",
+      "publishedVolumes": 11,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "alice au dela des etoiles",
+      "seriesName": "Alice au-dela des etoiles",
+      "mediaType": "MANGA",
+      "publishedVolumes": 3,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "alice in borderland",
+      "seriesName": "Alice in Borderland",
+      "mediaType": "MANGA",
+      "publishedVolumes": 18,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "alix origines 6 les vents d armorique",
+      "seriesName": "Alix origines -6- les vents d'armorique",
+      "mediaType": "BD",
+      "publishedVolumes": 5,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "all you need is kill",
+      "seriesName": "All You Need Is Kill",
+      "mediaType": "MANGA",
+      "publishedVolumes": 2,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "all guy s mixer",
+      "seriesName": "All-guy's mixer",
+      "mediaType": "MANGA",
+      "publishedVolumes": 7,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "animal crossing new horizons",
+      "seriesName": "Animal crossing : new horizons",
+      "mediaType": "MANGA",
+      "publishedVolumes": 12,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "ansatsu kyoushitsu",
+      "seriesName": "Ansatsu Kyoushitsu",
+      "mediaType": "MANGA",
+      "publishedVolumes": 21,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "ao haru ride",
+      "seriesName": "Ao Haru Ride",
+      "mediaType": "MANGA",
+      "publishedVolumes": 13,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "ao no flag",
+      "seriesName": "Ao no Flag",
+      "mediaType": "MANGA",
+      "publishedVolumes": 8,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "ao no hako",
+      "seriesName": "Ao no Hako",
+      "mediaType": "MANGA",
+      "publishedVolumes": 28,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "aoashi",
+      "seriesName": "Aoashi",
+      "mediaType": "MANGA",
+      "publishedVolumes": 40,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "ase to sekken",
+      "seriesName": "Ase to Sekken",
+      "mediaType": "MANGA",
+      "publishedVolumes": 11,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "ashita no joe",
+      "seriesName": "Ashita no Joe",
+      "mediaType": "MANGA",
+      "publishedVolumes": 20,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "ashita no joe fighting for tomorrow",
+      "seriesName": "Ashita no Joe: Fighting for Tomorrow",
+      "mediaType": "MANGA",
+      "publishedVolumes": 20,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "assassination classroom",
+      "seriesName": "Assassination Classroom",
+      "mediaType": "MANGA",
+      "publishedVolumes": 21,
+      "isCompleted": true
+    },
     {
       "seriesKey": "asterix",
       "seriesName": "Astérix",
       "mediaType": "BD",
       "publishedVolumes": 41,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "attack on titan",
+      "seriesName": "Attack on Titan",
+      "mediaType": "MANGA",
+      "publishedVolumes": 34,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "bad space",
+      "seriesName": "Bad space",
+      "mediaType": "COMICS",
+      "publishedVolumes": 1,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "bakuman",
+      "seriesName": "Bakuman。",
+      "mediaType": "MANGA",
+      "publishedVolumes": 20,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "banana fish",
+      "seriesName": "Banana Fish",
+      "mediaType": "MANGA",
+      "publishedVolumes": 19,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "baptism",
+      "seriesName": "Baptism",
+      "mediaType": "MANGA",
+      "publishedVolumes": 2,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "bastard",
+      "seriesName": "Bastard",
+      "mediaType": "MANGA",
+      "publishedVolumes": 5,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "batman chronicles",
+      "seriesName": "Batman chronicles",
+      "mediaType": "COMICS",
+      "publishedVolumes": 3,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "battle angel alita",
+      "seriesName": "Battle Angel Alita",
+      "mediaType": "MANGA",
+      "publishedVolumes": 9,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "beastars",
+      "seriesName": "BEASTARS",
+      "mediaType": "MANGA",
+      "publishedVolumes": 22,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "beck",
+      "seriesName": "BECK",
+      "mediaType": "MANGA",
+      "publishedVolumes": 34,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "bellatrix",
+      "seriesName": "Bellatrix",
+      "mediaType": "BD",
+      "publishedVolumes": 4,
       "isCompleted": false
     },
     {
@@ -18,11 +305,46 @@
       "isCompleted": false
     },
     {
+      "seriesKey": "berserk prestige",
+      "seriesName": "Berserk prestige",
+      "mediaType": "MANGA",
+      "publishedVolumes": 7,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "beryl de paysan a maitre d armes",
+      "seriesName": "Beryl : de paysan a maitre d'armes",
+      "mediaType": "MANGA",
+      "publishedVolumes": 6,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "billy bat",
+      "seriesName": "Billy Bat",
+      "mediaType": "MANGA",
+      "publishedVolumes": 20,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "black clover",
+      "seriesName": "Black Clover",
+      "mediaType": "MANGA",
+      "publishedVolumes": 38,
+      "isCompleted": true
+    },
+    {
       "seriesKey": "blacksad",
       "seriesName": "Blacksad",
       "mediaType": "BD",
       "publishedVolumes": 7,
       "isCompleted": false
+    },
+    {
+      "seriesKey": "blade of the immortal",
+      "seriesName": "Blade of the Immortal",
+      "mediaType": "MANGA",
+      "publishedVolumes": 30,
+      "isCompleted": true
     },
     {
       "seriesKey": "blake et mortimer",
@@ -32,6 +354,48 @@
       "isCompleted": false
     },
     {
+      "seriesKey": "blame",
+      "seriesName": "BLAME!",
+      "mediaType": "MANGA",
+      "publishedVolumes": 10,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "bleach",
+      "seriesName": "Bleach",
+      "mediaType": "MANGA",
+      "publishedVolumes": 74,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "blood on the tracks",
+      "seriesName": "Blood on the Tracks",
+      "mediaType": "MANGA",
+      "publishedVolumes": 17,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "bloom into you",
+      "seriesName": "Bloom Into You",
+      "mediaType": "MANGA",
+      "publishedVolumes": 8,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "blue box",
+      "seriesName": "Blue Box",
+      "mediaType": "MANGA",
+      "publishedVolumes": 28,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "blue flag",
+      "seriesName": "Blue Flag",
+      "mediaType": "MANGA",
+      "publishedVolumes": 8,
+      "isCompleted": true
+    },
+    {
       "seriesKey": "blue lock",
       "seriesName": "Blue Lock",
       "mediaType": "MANGA",
@@ -39,10 +403,108 @@
       "isCompleted": false
     },
     {
+      "seriesKey": "boarding school juliet",
+      "seriesName": "Boarding School Juliet",
+      "mediaType": "MANGA",
+      "publishedVolumes": 16,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "boku dake ga inai machi",
+      "seriesName": "Boku dake ga Inai Machi",
+      "mediaType": "MANGA",
+      "publishedVolumes": 9,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "boku no hero academia",
+      "seriesName": "Boku no Hero Academia",
+      "mediaType": "MANGA",
+      "publishedVolumes": 42,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "boku no kokoro no yabai yatsu",
+      "seriesName": "Boku no Kokoro no Yabai Yatsu",
+      "mediaType": "MANGA",
+      "publishedVolumes": 14,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "boku wa mari no naka",
+      "seriesName": "Boku wa Mari no Naka",
+      "mediaType": "MANGA",
+      "publishedVolumes": 9,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "bokutachi wa benkyou ga dekinai",
+      "seriesName": "Bokutachi wa Benkyou ga Dekinai",
+      "mediaType": "MANGA",
+      "publishedVolumes": 21,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "boruto naruto next generations",
+      "seriesName": "Boruto: Naruto Next Generations",
+      "mediaType": "MANGA",
+      "publishedVolumes": 20,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "boy s abyss",
+      "seriesName": "Boy's Abyss",
+      "mediaType": "MANGA",
+      "publishedVolumes": 18,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "call of the night",
+      "seriesName": "Call of the Night",
+      "mediaType": "MANGA",
+      "publishedVolumes": 20,
+      "isCompleted": true
+    },
+    {
       "seriesKey": "chainsaw man",
       "seriesName": "Chainsaw Man",
       "mediaType": "MANGA",
-      "publishedVolumes": 20,
+      "publishedVolumes": 24,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "cheeky brat",
+      "seriesName": "Cheeky Brat",
+      "mediaType": "MANGA",
+      "publishedVolumes": 23,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "chi no wadachi",
+      "seriesName": "Chi no Wadachi",
+      "mediaType": "MANGA",
+      "publishedVolumes": 17,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "citrus",
+      "seriesName": "Citrus",
+      "mediaType": "MANGA",
+      "publishedVolumes": 10,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "claymore",
+      "seriesName": "Claymore",
+      "mediaType": "MANGA",
+      "publishedVolumes": 27,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "dahliya artisane magicienne",
+      "seriesName": "Dahliya, artisane magicienne",
+      "mediaType": "MANGA",
+      "publishedVolumes": 8,
       "isCompleted": false
     },
     {
@@ -53,10 +515,52 @@
       "isCompleted": false
     },
     {
+      "seriesKey": "dans l ombre de la reine",
+      "seriesName": "Dans l'ombre de la reine",
+      "mediaType": "MANGA",
+      "publishedVolumes": 4,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "dead dead demon s dededede destruction",
+      "seriesName": "Dead Dead Demon's Dededede Destruction",
+      "mediaType": "MANGA",
+      "publishedVolumes": 12,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "dead dead demon s dededededestruction",
+      "seriesName": "Dead Dead Demon's Dededededestruction",
+      "mediaType": "MANGA",
+      "publishedVolumes": 12,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "deadman wonderland",
+      "seriesName": "Deadman Wonderland",
+      "mediaType": "MANGA",
+      "publishedVolumes": 13,
+      "isCompleted": true
+    },
+    {
       "seriesKey": "death note",
       "seriesName": "Death Note",
       "mediaType": "MANGA",
       "publishedVolumes": 12,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "deicidium",
+      "seriesName": "Deicidium",
+      "mediaType": "COMICS",
+      "publishedVolumes": 1,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "delicious in dungeon",
+      "seriesName": "Delicious in Dungeon",
+      "mediaType": "MANGA",
+      "publishedVolumes": 14,
       "isCompleted": true
     },
     {
@@ -67,10 +571,157 @@
       "isCompleted": true
     },
     {
+      "seriesKey": "demon slayer kimetsu no yaiba",
+      "seriesName": "Demon Slayer: Kimetsu no Yaiba",
+      "mediaType": "MANGA",
+      "publishedVolumes": 23,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "devilman",
+      "seriesName": "Devilman",
+      "mediaType": "MANGA",
+      "publishedVolumes": 5,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "domestic girlfriend",
+      "seriesName": "Domestic Girlfriend",
+      "mediaType": "MANGA",
+      "publishedVolumes": 28,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "domestic na kanojo",
+      "seriesName": "Domestic na Kanojo",
+      "mediaType": "MANGA",
+      "publishedVolumes": 28,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "don t toy with me miss nagatoro",
+      "seriesName": "Don't Toy With Me, Miss Nagatoro",
+      "mediaType": "MANGA",
+      "publishedVolumes": 20,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "dorohedoro",
+      "seriesName": "Dorohedoro",
+      "mediaType": "MANGA",
+      "publishedVolumes": 23,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "dr stone",
+      "seriesName": "Dr. STONE",
+      "mediaType": "MANGA",
+      "publishedVolumes": 27,
+      "isCompleted": true
+    },
+    {
       "seriesKey": "dragon ball",
       "seriesName": "Dragon Ball",
       "mediaType": "MANGA",
       "publishedVolumes": 42,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "dune messiah",
+      "seriesName": "Dune messiah",
+      "mediaType": "COMICS",
+      "publishedVolumes": 1,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "dungeon meshi",
+      "seriesName": "Dungeon Meshi",
+      "mediaType": "MANGA",
+      "publishedVolumes": 14,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "eizoken pas touche a nos animes",
+      "seriesName": "Eizoken !! pas touche a nos animes !",
+      "mediaType": "MANGA",
+      "publishedVolumes": 8,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "elle n est rien qu a moi",
+      "seriesName": "Elle n'est rien qu'a moi !",
+      "mediaType": "MANGA",
+      "publishedVolumes": 8,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "ender geister",
+      "seriesName": "Ender geister",
+      "mediaType": "MANGA",
+      "publishedVolumes": 18,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "enen no shouboutai",
+      "seriesName": "Enen no Shouboutai",
+      "mediaType": "MANGA",
+      "publishedVolumes": 34,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "eoneu nal gongjuga doeeobeoryeotda",
+      "seriesName": "Eoneu Nal Gongjuga Doeeobeoryeotda",
+      "mediaType": "MANGA",
+      "publishedVolumes": 9,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "erased",
+      "seriesName": "Erased",
+      "mediaType": "MANGA",
+      "publishedVolumes": 9,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "fairy tail",
+      "seriesName": "Fairy Tail",
+      "mediaType": "MANGA",
+      "publishedVolumes": 63,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "fans des sylvanian families",
+      "seriesName": "Fans des sylvanian families",
+      "mediaType": "MANGA",
+      "publishedVolumes": 3,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "fire force",
+      "seriesName": "Fire Force",
+      "mediaType": "MANGA",
+      "publishedVolumes": 34,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "fire punch",
+      "seriesName": "Fire Punch",
+      "mediaType": "MANGA",
+      "publishedVolumes": 8,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "fleurs et dragons",
+      "seriesName": "Fleurs et dragons",
+      "mediaType": "MANGA",
+      "publishedVolumes": 3,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "food wars shokugeki no soma",
+      "seriesName": "Food Wars!: Shokugeki no Soma",
+      "mediaType": "MANGA",
+      "publishedVolumes": 36,
       "isCompleted": true
     },
     {
@@ -81,6 +732,13 @@
       "isCompleted": false
     },
     {
+      "seriesKey": "fruits basket",
+      "seriesName": "Fruits Basket",
+      "mediaType": "MANGA",
+      "publishedVolumes": 23,
+      "isCompleted": true
+    },
+    {
       "seriesKey": "fullmetal alchemist",
       "seriesName": "Fullmetal Alchemist",
       "mediaType": "MANGA",
@@ -88,10 +746,199 @@
       "isCompleted": true
     },
     {
+      "seriesKey": "fumetsu no anata e",
+      "seriesName": "Fumetsu no Anata e",
+      "mediaType": "MANGA",
+      "publishedVolumes": 25,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "gantz",
+      "seriesName": "Gantz",
+      "mediaType": "MANGA",
+      "publishedVolumes": 37,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "garfield",
+      "seriesName": "Garfield",
+      "mediaType": "BD",
+      "publishedVolumes": 82,
+      "isCompleted": false
+    },
+    {
       "seriesKey": "gaston",
       "seriesName": "Gaston",
       "mediaType": "BD",
       "publishedVolumes": 22,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "geunyeoga gongjakjeoro gaya haetdeon sajeong",
+      "seriesName": "Geunyeoga Gongjakjeoro Gaya Haetdeon Sajeong",
+      "mediaType": "MANGA",
+      "publishedVolumes": 9,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "giji harem",
+      "seriesName": "Giji Harem",
+      "mediaType": "MANGA",
+      "publishedVolumes": 6,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "gin tama",
+      "seriesName": "Gin Tama",
+      "mediaType": "MANGA",
+      "publishedVolumes": 77,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "gintama",
+      "seriesName": "Gintama",
+      "mediaType": "MANGA",
+      "publishedVolumes": 77,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "girls last tour",
+      "seriesName": "Girls' Last Tour",
+      "mediaType": "MANGA",
+      "publishedVolumes": 6,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "given",
+      "seriesName": "Given",
+      "mediaType": "MANGA",
+      "publishedVolumes": 9,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "go toubun no hanayome",
+      "seriesName": "Go-toubun no Hanayome",
+      "mediaType": "MANGA",
+      "publishedVolumes": 14,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "golden kamuy",
+      "seriesName": "Golden Kamuy",
+      "mediaType": "MANGA",
+      "publishedVolumes": 31,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "goodnight punpun",
+      "seriesName": "Goodnight Punpun",
+      "mediaType": "MANGA",
+      "publishedVolumes": 13,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "gto",
+      "seriesName": "GTO",
+      "mediaType": "MANGA",
+      "publishedVolumes": 25,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "gto great teacher onizuka",
+      "seriesName": "GTO: Great Teacher Onizuka",
+      "mediaType": "MANGA",
+      "publishedVolumes": 25,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "gunnm",
+      "seriesName": "GUNNM",
+      "mediaType": "MANGA",
+      "publishedVolumes": 9,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "hagane no renkinjutsushi",
+      "seriesName": "Hagane no Renkinjutsushi",
+      "mediaType": "MANGA",
+      "publishedVolumes": 27,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "haikyu",
+      "seriesName": "Haikyu!!",
+      "mediaType": "MANGA",
+      "publishedVolumes": 45,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "haikyuu",
+      "seriesName": "Haikyuu!!",
+      "mediaType": "MANGA",
+      "publishedVolumes": 45,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "happiness",
+      "seriesName": "Happiness",
+      "mediaType": "MANGA",
+      "publishedVolumes": 10,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "hellsing",
+      "seriesName": "HELLSING",
+      "mediaType": "MANGA",
+      "publishedVolumes": 10,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "hell s paradise jigokuraku",
+      "seriesName": "Hell’s Paradise: Jigokuraku",
+      "mediaType": "MANGA",
+      "publishedVolumes": 13,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "hikaru ga shinda natsu",
+      "seriesName": "Hikaru ga Shinda Natsu",
+      "mediaType": "MANGA",
+      "publishedVolumes": 10,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "holyland",
+      "seriesName": "Holyland",
+      "mediaType": "MANGA",
+      "publishedVolumes": 18,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "homunculus",
+      "seriesName": "Homunculus",
+      "mediaType": "MANGA",
+      "publishedVolumes": 15,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "horimiya",
+      "seriesName": "Horimiya",
+      "mediaType": "MANGA",
+      "publishedVolumes": 17,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "houseki no kuni",
+      "seriesName": "Houseki no Kuni",
+      "mediaType": "MANGA",
+      "publishedVolumes": 13,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "human nature",
+      "seriesName": "Human nature",
+      "mediaType": "COMICS",
+      "publishedVolumes": 1,
       "isCompleted": false
     },
     {
@@ -102,10 +949,199 @@
       "isCompleted": false
     },
     {
+      "seriesKey": "hurejasik",
+      "seriesName": "Hurejasik",
+      "mediaType": "MANGA",
+      "publishedVolumes": 5,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "i am a hero",
+      "seriesName": "I Am a Hero",
+      "mediaType": "MANGA",
+      "publishedVolumes": 22,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "ijiranaide nagatoro san",
+      "seriesName": "Ijiranaide, Nagatoro-san",
+      "mediaType": "MANGA",
+      "publishedVolumes": 20,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "imawa no kuni no alice",
+      "seriesName": "Imawa no Kuni no Alice",
+      "mediaType": "MANGA",
+      "publishedVolumes": 18,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "innocent",
+      "seriesName": "Innocent",
+      "mediaType": "MANGA",
+      "publishedVolumes": 9,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "inside mari",
+      "seriesName": "Inside Mari",
+      "mediaType": "MANGA",
+      "publishedVolumes": 9,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "insomniacs after school",
+      "seriesName": "Insomniacs After School",
+      "mediaType": "MANGA",
+      "publishedVolumes": 14,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "inuyashiki",
+      "seriesName": "Inuyashiki",
+      "mediaType": "MANGA",
+      "publishedVolumes": 10,
+      "isCompleted": true
+    },
+    {
       "seriesKey": "invincible",
       "seriesName": "Invincible",
       "mediaType": "COMICS",
       "publishedVolumes": 25,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "jagaaaaaan",
+      "seriesName": "Jagaaaaaan",
+      "mediaType": "MANGA",
+      "publishedVolumes": 14,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "jagaaan",
+      "seriesName": "Jagaaan",
+      "mediaType": "MANGA",
+      "publishedVolumes": 14,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "jigokuraku",
+      "seriesName": "Jigokuraku",
+      "mediaType": "MANGA",
+      "publishedVolumes": 13,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "jojo no kimyou na bouken diamond wa kudakenai",
+      "seriesName": "JoJo no Kimyou na Bouken: Diamond wa Kudakenai",
+      "mediaType": "MANGA",
+      "publishedVolumes": 18,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "jojo no kimyou na bouken jojolion",
+      "seriesName": "JoJo no Kimyou na Bouken: JoJolion",
+      "mediaType": "MANGA",
+      "publishedVolumes": 27,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "jojo no kimyou na bouken ougon no kaze",
+      "seriesName": "JoJo no Kimyou na Bouken: Ougon no Kaze",
+      "mediaType": "MANGA",
+      "publishedVolumes": 17,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "jojo no kimyou na bouken phantom blood",
+      "seriesName": "JoJo no Kimyou na Bouken: Phantom Blood",
+      "mediaType": "MANGA",
+      "publishedVolumes": 5,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "jojo no kimyou na bouken sentou chouryuu",
+      "seriesName": "JoJo no Kimyou na Bouken: Sentou Chouryuu",
+      "mediaType": "MANGA",
+      "publishedVolumes": 7,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "jojo no kimyou na bouken stardust crusaders",
+      "seriesName": "JoJo no Kimyou na Bouken: Stardust Crusaders",
+      "mediaType": "MANGA",
+      "publishedVolumes": 16,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "jojo no kimyou na bouken steel ball run",
+      "seriesName": "JoJo no Kimyou na Bouken: Steel Ball Run",
+      "mediaType": "MANGA",
+      "publishedVolumes": 24,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "jojo no kimyou na bouken stone ocean",
+      "seriesName": "JoJo no Kimyou na Bouken: Stone Ocean",
+      "mediaType": "MANGA",
+      "publishedVolumes": 17,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "jojo s bizarre adventure part 1 phantom blood",
+      "seriesName": "JoJo's Bizarre Adventure Part 1: Phantom Blood",
+      "mediaType": "MANGA",
+      "publishedVolumes": 5,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "jojo s bizarre adventure part 2 battle tendency",
+      "seriesName": "JoJo's Bizarre Adventure Part 2: Battle Tendency",
+      "mediaType": "MANGA",
+      "publishedVolumes": 7,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "jojo s bizarre adventure part 3 stardust crusaders",
+      "seriesName": "JoJo's Bizarre Adventure Part 3: Stardust Crusaders",
+      "mediaType": "MANGA",
+      "publishedVolumes": 16,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "jojo s bizarre adventure part 4 diamond is unbreakable",
+      "seriesName": "JoJo's Bizarre Adventure Part 4: Diamond is Unbreakable",
+      "mediaType": "MANGA",
+      "publishedVolumes": 18,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "jojo s bizarre adventure part 5 golden wind",
+      "seriesName": "JoJo's Bizarre Adventure Part 5: Golden Wind",
+      "mediaType": "MANGA",
+      "publishedVolumes": 17,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "jojo s bizarre adventure part 6 stone ocean",
+      "seriesName": "JoJo's Bizarre Adventure Part 6: Stone Ocean",
+      "mediaType": "MANGA",
+      "publishedVolumes": 17,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "jojo s bizarre adventure part 7 steel ball run",
+      "seriesName": "JoJo's Bizarre Adventure: Part 7–Steel Ball Run",
+      "mediaType": "MANGA",
+      "publishedVolumes": 24,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "jojo s bizarre adventure part 8 jojolion",
+      "seriesName": "JoJo’s Bizarre Adventure: Part 8—JoJolion",
+      "mediaType": "MANGA",
+      "publishedVolumes": 27,
       "isCompleted": true
     },
     {
@@ -116,6 +1152,139 @@
       "isCompleted": true
     },
     {
+      "seriesKey": "jujutsu kaisen 0",
+      "seriesName": "Jujutsu Kaisen 0",
+      "mediaType": "MANGA",
+      "publishedVolumes": 1,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "jujutsu kaisen 0 tokyo toritsu jujutsu koutou senmon gakkou",
+      "seriesName": "Jujutsu Kaisen 0: Tokyo Toritsu Jujutsu Koutou Senmon Gakkou",
+      "mediaType": "MANGA",
+      "publishedVolumes": 1,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "jumyou wo kaitotte moratta ichinen ni tsuki ichimanen de",
+      "seriesName": "Jumyou wo Kaitotte Moratta. Ichinen ni Tsuki, Ichimanen de.",
+      "mediaType": "MANGA",
+      "publishedVolumes": 3,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "juujika no rokunin",
+      "seriesName": "Juujika no Rokunin",
+      "mediaType": "MANGA",
+      "publishedVolumes": 24,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "kaguya sama wa kokurasetai tensaitachi no renai zunousen",
+      "seriesName": "Kaguya-sama wa Kokurasetai: Tensaitachi no Renai Zunousen",
+      "mediaType": "MANGA",
+      "publishedVolumes": 28,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "kaguya sama love is war",
+      "seriesName": "Kaguya-sama: Love is War",
+      "mediaType": "MANGA",
+      "publishedVolumes": 28,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "kaichou wa maid sama",
+      "seriesName": "Kaichou wa Maid-sama!",
+      "mediaType": "MANGA",
+      "publishedVolumes": 18,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "kaiju no 8",
+      "seriesName": "Kaiju No.8",
+      "mediaType": "MANGA",
+      "publishedVolumes": 16,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "kaijuu 8 gou",
+      "seriesName": "Kaijuu 8-gou",
+      "mediaType": "MANGA",
+      "publishedVolumes": 16,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "karakai jouzu no takagi san",
+      "seriesName": "Karakai Jouzu no Takagi-san",
+      "mediaType": "MANGA",
+      "publishedVolumes": 20,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "katekyou hitman reborn",
+      "seriesName": "Katekyou Hitman REBORN!",
+      "mediaType": "MANGA",
+      "publishedVolumes": 42,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "kawaii dake ja nai shikimori san",
+      "seriesName": "Kawaii dake ja Nai Shikimori-san",
+      "mediaType": "MANGA",
+      "publishedVolumes": 20,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "kengan ashura",
+      "seriesName": "Kengan Ashura",
+      "mediaType": "MANGA",
+      "publishedVolumes": 27,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "killing stalking",
+      "seriesName": "Killing Stalking",
+      "mediaType": "MANGA",
+      "publishedVolumes": 8,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "kimetsu no yaiba",
+      "seriesName": "Kimetsu no Yaiba",
+      "mediaType": "MANGA",
+      "publishedVolumes": 23,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "kimi ni todoke",
+      "seriesName": "Kimi ni Todoke",
+      "mediaType": "MANGA",
+      "publishedVolumes": 30,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "kimi ni todoke from me to you",
+      "seriesName": "Kimi ni Todoke: From Me to You",
+      "mediaType": "MANGA",
+      "publishedVolumes": 30,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "kimi to tsuzuru utakata",
+      "seriesName": "Kimi to Tsuzuru Utakata",
+      "mediaType": "MANGA",
+      "publishedVolumes": 6,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "kimi wa houkago insomnia",
+      "seriesName": "Kimi wa Houkago Insomnia",
+      "mediaType": "MANGA",
+      "publishedVolumes": 14,
+      "isCompleted": true
+    },
+    {
       "seriesKey": "kingdom",
       "seriesName": "Kingdom",
       "mediaType": "MANGA",
@@ -123,10 +1292,94 @@
       "isCompleted": false
     },
     {
+      "seriesKey": "kirio fanclub",
+      "seriesName": "Kirio fanclub",
+      "mediaType": "MANGA",
+      "publishedVolumes": 5,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "kiseijuu",
+      "seriesName": "Kiseijuu",
+      "mediaType": "MANGA",
+      "publishedVolumes": 10,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "kishuku gakkou no juliet",
+      "seriesName": "Kishuku Gakkou no Juliet",
+      "mediaType": "MANGA",
+      "publishedVolumes": 16,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "kitsune",
+      "seriesName": "Kitsune",
+      "mediaType": "COMICS",
+      "publishedVolumes": 2,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "koe no katachi",
+      "seriesName": "Koe no Katachi",
+      "mediaType": "MANGA",
+      "publishedVolumes": 7,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "kokou no hito",
+      "seriesName": "Kokou no Hito",
+      "mediaType": "MANGA",
+      "publishedVolumes": 17,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "komi can t communicate",
+      "seriesName": "Komi Can't Communicate",
+      "mediaType": "MANGA",
+      "publishedVolumes": 37,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "komi san wa komyushou desu",
+      "seriesName": "Komi-san wa, Komyushou desu.",
+      "mediaType": "MANGA",
+      "publishedVolumes": 37,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "kubo won t let me be invisible",
+      "seriesName": "Kubo Won't Let Me Be Invisible",
+      "mediaType": "MANGA",
+      "publishedVolumes": 12,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "kubo san wa mob wo yurusanai",
+      "seriesName": "Kubo-san wa Mob wo Yurusanai",
+      "mediaType": "MANGA",
+      "publishedVolumes": 12,
+      "isCompleted": true
+    },
+    {
       "seriesKey": "l attaque des titans",
       "seriesName": "L'Attaque des Titans",
       "mediaType": "MANGA",
       "publishedVolumes": 34,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "la cuisine du tengu",
+      "seriesName": "La cuisine du tengu",
+      "mediaType": "MANGA",
+      "publishedVolumes": 4,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "land of the lustrous",
+      "seriesName": "Land of the Lustrous",
+      "mediaType": "MANGA",
+      "publishedVolumes": 13,
       "isCompleted": true
     },
     {
@@ -151,6 +1404,62 @@
       "isCompleted": false
     },
     {
+      "seriesKey": "le ballet des coeurs",
+      "seriesName": "Le ballet des coeurs",
+      "mediaType": "MANGA",
+      "publishedVolumes": 3,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "le destin de la princesse sirene",
+      "seriesName": "Le destin de la princesse sirene",
+      "mediaType": "MANGA",
+      "publishedVolumes": 2,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "le royaume d orcsen",
+      "seriesName": "Le royaume d'orcsen",
+      "mediaType": "MANGA",
+      "publishedVolumes": 3,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "lefranc",
+      "seriesName": "Lefranc",
+      "mediaType": "BD",
+      "publishedVolumes": 37,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "leo loden",
+      "seriesName": "Leo loden",
+      "mediaType": "BD",
+      "publishedVolumes": 30,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "les chaventures de tai et mamie sue",
+      "seriesName": "Les chaventures de tai et mamie sue",
+      "mediaType": "MANGA",
+      "publishedVolumes": 6,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "les chevaliers du ciel tanguy et laverdure",
+      "seriesName": "Les chevaliers du ciel tanguy et laverdure",
+      "mediaType": "BD",
+      "publishedVolumes": 14,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "les enfants perches de la revolution",
+      "seriesName": "Les enfants perches de la revolution",
+      "mediaType": "BD",
+      "publishedVolumes": 3,
+      "isCompleted": false
+    },
+    {
       "seriesKey": "les legendaires",
       "seriesName": "Les Légendaires",
       "mediaType": "BD",
@@ -165,10 +1474,45 @@
       "isCompleted": false
     },
     {
+      "seriesKey": "les terres d arran",
+      "seriesName": "Les terres d'arran",
+      "mediaType": "BD",
+      "publishedVolumes": 34,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "les torches d arkylon",
+      "seriesName": "Les torches d'arkylon",
+      "mediaType": "BD",
+      "publishedVolumes": 4,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "les tortues ninja",
+      "seriesName": "Les tortues ninja",
+      "mediaType": "COMICS",
+      "publishedVolumes": 2,
+      "isCompleted": false
+    },
+    {
       "seriesKey": "les tuniques bleues",
       "seriesName": "Les Tuniques Bleues",
       "mediaType": "BD",
       "publishedVolumes": 68,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "liar game",
+      "seriesName": "LIAR GAME",
+      "mediaType": "MANGA",
+      "publishedVolumes": 19,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "love coach koigakubo kun",
+      "seriesName": "Love coach koigakubo-kun",
+      "mediaType": "MANGA",
+      "publishedVolumes": 9,
       "isCompleted": false
     },
     {
@@ -179,6 +1523,104 @@
       "isCompleted": false
     },
     {
+      "seriesKey": "magasin general",
+      "seriesName": "Magasin general",
+      "mediaType": "BD",
+      "publishedVolumes": 2,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "magasin general 1939",
+      "seriesName": "Magasin general 1939",
+      "mediaType": "BD",
+      "publishedVolumes": 1,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "magi",
+      "seriesName": "Magi",
+      "mediaType": "MANGA",
+      "publishedVolumes": 37,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "magi the labyrinth of magic",
+      "seriesName": "Magi: The Labyrinth of Magic",
+      "mediaType": "MANGA",
+      "publishedVolumes": 37,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "maid sama",
+      "seriesName": "Maid-sama!",
+      "mediaType": "MANGA",
+      "publishedVolumes": 18,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "masamune kun no revenge",
+      "seriesName": "Masamune-kun no Revenge",
+      "mediaType": "MANGA",
+      "publishedVolumes": 10,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "masamune kun s revenge",
+      "seriesName": "Masamune-kun’s Revenge",
+      "mediaType": "MANGA",
+      "publishedVolumes": 10,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "mashle",
+      "seriesName": "MASHLE",
+      "mediaType": "MANGA",
+      "publishedVolumes": 18,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "mashle magic and muscles",
+      "seriesName": "Mashle: Magic and Muscles",
+      "mediaType": "MANGA",
+      "publishedVolumes": 18,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "memories of emanon",
+      "seriesName": "Memories of Emanon",
+      "mediaType": "MANGA",
+      "publishedVolumes": 1,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "menage a 3",
+      "seriesName": "Menage a 3",
+      "mediaType": "COMICS",
+      "publishedVolumes": 4,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "minuscule",
+      "seriesName": "Minuscule",
+      "mediaType": "MANGA",
+      "publishedVolumes": 13,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "mob psycho 100",
+      "seriesName": "Mob Psycho 100",
+      "mediaType": "MANGA",
+      "publishedVolumes": 16,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "monster",
+      "seriesName": "Monster",
+      "mediaType": "MANGA",
+      "publishedVolumes": 18,
+      "isCompleted": true
+    },
+    {
       "seriesKey": "mortelle adele",
       "seriesName": "Mortelle Adèle",
       "mediaType": "BD",
@@ -186,10 +1628,80 @@
       "isCompleted": false
     },
     {
+      "seriesKey": "mugen no juunin",
+      "seriesName": "Mugen no Juunin",
+      "mediaType": "MANGA",
+      "publishedVolumes": 30,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "mushishi",
+      "seriesName": "Mushishi",
+      "mediaType": "MANGA",
+      "publishedVolumes": 10,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "my broken mariko",
+      "seriesName": "My Broken Mariko",
+      "mediaType": "MANGA",
+      "publishedVolumes": 1,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "my dearest self with malice aforethought",
+      "seriesName": "My Dearest Self With Malice Aforethought",
+      "mediaType": "MANGA",
+      "publishedVolumes": 11,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "my dress up darling",
+      "seriesName": "My Dress-Up Darling",
+      "mediaType": "MANGA",
+      "publishedVolumes": 15,
+      "isCompleted": true
+    },
+    {
       "seriesKey": "my hero academia",
       "seriesName": "My Hero Academia",
       "mediaType": "MANGA",
       "publishedVolumes": 42,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "my lesbian experience with loneliness",
+      "seriesName": "My Lesbian Experience With Loneliness",
+      "mediaType": "MANGA",
+      "publishedVolumes": 1,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "my little monster",
+      "seriesName": "My Little Monster",
+      "mediaType": "MANGA",
+      "publishedVolumes": 13,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "na honjaman level up",
+      "seriesName": "Na Honjaman Level Up",
+      "mediaType": "MANGA",
+      "publishedVolumes": 15,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "namaiki zakari",
+      "seriesName": "Namaiki Zakari.",
+      "mediaType": "MANGA",
+      "publishedVolumes": 23,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "nanatsu no taizai",
+      "seriesName": "Nanatsu no Taizai",
+      "mediaType": "MANGA",
+      "publishedVolumes": 41,
       "isCompleted": true
     },
     {
@@ -200,11 +1712,221 @@
       "isCompleted": true
     },
     {
+      "seriesKey": "neon genesis evangelion",
+      "seriesName": "Neon Genesis Evangelion",
+      "mediaType": "MANGA",
+      "publishedVolumes": 14,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "nisekoi",
+      "seriesName": "Nisekoi",
+      "mediaType": "MANGA",
+      "publishedVolumes": 25,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "nisekoi false love",
+      "seriesName": "Nisekoi: False Love",
+      "mediaType": "MANGA",
+      "publishedVolumes": 25,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "noragami",
+      "seriesName": "Noragami",
+      "mediaType": "MANGA",
+      "publishedVolumes": 27,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "noragami stray god",
+      "seriesName": "Noragami: Stray God",
+      "mediaType": "MANGA",
+      "publishedVolumes": 27,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "omoide emanon",
+      "seriesName": "Omoide Emanon",
+      "mediaType": "MANGA",
+      "publishedVolumes": 1,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "onani master kurosawa",
+      "seriesName": "Onani Master Kurosawa",
+      "mediaType": "MANGA",
+      "publishedVolumes": 4,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "onanie master kurosawa",
+      "seriesName": "Onanie Master Kurosawa",
+      "mediaType": "MANGA",
+      "publishedVolumes": 4,
+      "isCompleted": true
+    },
+    {
       "seriesKey": "one piece",
       "seriesName": "One Piece",
       "mediaType": "MANGA",
-      "publishedVolumes": 111,
+      "publishedVolumes": 114,
       "isCompleted": false
+    },
+    {
+      "seriesKey": "one room of happiness",
+      "seriesName": "One Room of Happiness",
+      "mediaType": "MANGA",
+      "publishedVolumes": 11,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "orange",
+      "seriesName": "orange",
+      "mediaType": "MANGA",
+      "publishedVolumes": 7,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "orients perdus",
+      "seriesName": "Orients perdus",
+      "mediaType": "BD",
+      "publishedVolumes": 1,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "our dreams at dusk shimanami tasogare",
+      "seriesName": "Our Dreams at Dusk: Shimanami Tasogare",
+      "mediaType": "MANGA",
+      "publishedVolumes": 4,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "ouran high school host club",
+      "seriesName": "Ouran High School Host Club",
+      "mediaType": "MANGA",
+      "publishedVolumes": 18,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "ouran koukou host club",
+      "seriesName": "Ouran Koukou Host Club",
+      "mediaType": "MANGA",
+      "publishedVolumes": 18,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "owari no seraph",
+      "seriesName": "Owari no Seraph",
+      "mediaType": "MANGA",
+      "publishedVolumes": 37,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "oyasumi punpun",
+      "seriesName": "Oyasumi Punpun",
+      "mediaType": "MANGA",
+      "publishedVolumes": 13,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "pandora hearts",
+      "seriesName": "Pandora Hearts",
+      "mediaType": "MANGA",
+      "publishedVolumes": 24,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "pandora seven",
+      "seriesName": "Pandora seven",
+      "mediaType": "MANGA",
+      "publishedVolumes": 5,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "parasyte",
+      "seriesName": "Parasyte",
+      "mediaType": "MANGA",
+      "publishedVolumes": 10,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "planetes",
+      "seriesName": "Planetes",
+      "mediaType": "MANGA",
+      "publishedVolumes": 4,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "plum un amour de chat",
+      "seriesName": "Plum, un amour de chat",
+      "mediaType": "MANGA",
+      "publishedVolumes": 23,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "pluto",
+      "seriesName": "Pluto",
+      "mediaType": "MANGA",
+      "publishedVolumes": 8,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "prison school",
+      "seriesName": "Prison School",
+      "mediaType": "MANGA",
+      "publishedVolumes": 28,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "racaille de bibliotheque",
+      "seriesName": "Racaille de bibliotheque",
+      "mediaType": "MANGA",
+      "publishedVolumes": 9,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "reborn",
+      "seriesName": "Reborn!",
+      "mediaType": "MANGA",
+      "publishedVolumes": 42,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "redflower",
+      "seriesName": "Redflower",
+      "mediaType": "MANGA",
+      "publishedVolumes": 2,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "relife",
+      "seriesName": "ReLIFE",
+      "mediaType": "MANGA",
+      "publishedVolumes": 15,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "resident alien",
+      "seriesName": "Resident alien",
+      "mediaType": "COMICS",
+      "publishedVolumes": 1,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "sabishisugite rezu fuzoku ni ikimashita report",
+      "seriesName": "Sabishisugite Rezu Fuzoku ni Ikimashita Report",
+      "mediaType": "MANGA",
+      "publishedVolumes": 1,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "sachi iro no one room",
+      "seriesName": "Sachi-iro no One Room",
+      "mediaType": "MANGA",
+      "publishedVolumes": 11,
+      "isCompleted": true
     },
     {
       "seriesKey": "saga",
@@ -217,15 +1939,127 @@
       "seriesKey": "sakamoto days",
       "seriesName": "Sakamoto Days",
       "mediaType": "MANGA",
-      "publishedVolumes": 20,
+      "publishedVolumes": 31,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "sambre",
+      "seriesName": "Sambre",
+      "mediaType": "BD",
+      "publishedVolumes": 8,
       "isCompleted": false
+    },
+    {
+      "seriesKey": "seraph of the end vampire reign",
+      "seriesName": "Seraph of the End: Vampire Reign",
+      "mediaType": "MANGA",
+      "publishedVolumes": 37,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "shangri la frontier",
+      "seriesName": "Shangri-la frontier",
+      "mediaType": "MANGA",
+      "publishedVolumes": 22,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "shikimori s not just a cutie",
+      "seriesName": "Shikimori's Not Just a Cutie",
+      "mediaType": "MANGA",
+      "publishedVolumes": 20,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "shimanami tasogare",
+      "seriesName": "Shimanami Tasogare",
+      "mediaType": "MANGA",
+      "publishedVolumes": 4,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "shin seiki evangelion",
+      "seriesName": "Shin Seiki Evangelion",
+      "mediaType": "MANGA",
+      "publishedVolumes": 14,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "shinai naru boku e satsui wo komete",
+      "seriesName": "Shinai naru Boku e Satsui wo Komete",
+      "mediaType": "MANGA",
+      "publishedVolumes": 11,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "shingeki no kyojin",
+      "seriesName": "Shingeki no Kyojin",
+      "mediaType": "MANGA",
+      "publishedVolumes": 34,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "shinobi undercover",
+      "seriesName": "Shinobi undercover",
+      "mediaType": "MANGA",
+      "publishedVolumes": 4,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "shokugeki no souma",
+      "seriesName": "Shokugeki no Souma",
+      "mediaType": "MANGA",
+      "publishedVolumes": 36,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "shoujo shuumatsu ryokou",
+      "seriesName": "Shoujo Shuumatsu Ryokou",
+      "mediaType": "MANGA",
+      "publishedVolumes": 6,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "shounen no abyss",
+      "seriesName": "Shounen no Abyss",
+      "mediaType": "MANGA",
+      "publishedVolumes": 18,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "slam dunk",
+      "seriesName": "Slam Dunk",
+      "mediaType": "MANGA",
+      "publishedVolumes": 31,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "solanin",
+      "seriesName": "Solanin",
+      "mediaType": "MANGA",
+      "publishedVolumes": 2,
+      "isCompleted": true
     },
     {
       "seriesKey": "solo leveling",
       "seriesName": "Solo Leveling",
       "mediaType": "MANGA",
       "publishedVolumes": 18,
-      "isCompleted": false
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "sono bisque doll wa koi wo suru",
+      "seriesName": "Sono Bisque Doll wa Koi wo Suru",
+      "mediaType": "MANGA",
+      "publishedVolumes": 15,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "soul eater",
+      "seriesName": "Soul Eater",
+      "mediaType": "MANGA",
+      "publishedVolumes": 25,
+      "isCompleted": true
     },
     {
       "seriesKey": "spirou et fantasio",
@@ -242,11 +2076,235 @@
       "isCompleted": false
     },
     {
+      "seriesKey": "stitch mission temporelle",
+      "seriesName": "Stitch : mission temporelle !",
+      "mediaType": "MANGA",
+      "publishedVolumes": 2,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "subaru",
+      "seriesName": "Subaru",
+      "mediaType": "MANGA",
+      "publishedVolumes": 3,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "suki na ko ga megane wo wasureta",
+      "seriesName": "Suki na Ko ga Megane wo Wasureta",
+      "mediaType": "MANGA",
+      "publishedVolumes": 12,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "sukima",
+      "seriesName": "Sukima",
+      "mediaType": "MANGA",
+      "publishedVolumes": 3,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "sun ken rock",
+      "seriesName": "Sun-Ken Rock",
+      "mediaType": "MANGA",
+      "publishedVolumes": 25,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "super mario manga adventures",
+      "seriesName": "Super mario manga adventures",
+      "mediaType": "MANGA",
+      "publishedVolumes": 37,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "superman warworld saga 2021",
+      "seriesName": "Superman : warworld saga (2021)",
+      "mediaType": "COMICS",
+      "publishedVolumes": 1,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "supyeongseon",
+      "seriesName": "Supyeongseon",
+      "mediaType": "MANGA",
+      "publishedVolumes": 3,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "sweat and soap",
+      "seriesName": "Sweat and Soap",
+      "mediaType": "MANGA",
+      "publishedVolumes": 11,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "sweet home",
+      "seriesName": "Sweet Home",
+      "mediaType": "MANGA",
+      "publishedVolumes": 12,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "takopi s original sin",
+      "seriesName": "Takopi's Original Sin",
+      "mediaType": "MANGA",
+      "publishedVolumes": 2,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "takopii no genzai",
+      "seriesName": "Takopii no Genzai",
+      "mediaType": "MANGA",
+      "publishedVolumes": 2,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "tani suzuki",
+      "seriesName": "Tani & suzuki",
+      "mediaType": "MANGA",
+      "publishedVolumes": 6,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "teacher killer",
+      "seriesName": "Teacher killer",
+      "mediaType": "MANGA",
+      "publishedVolumes": 7,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "teasing master takagi san",
+      "seriesName": "Teasing Master Takagi-san",
+      "mediaType": "MANGA",
+      "publishedVolumes": 20,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "the boxer",
+      "seriesName": "The Boxer",
+      "mediaType": "MANGA",
+      "publishedVolumes": 13,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "the breaker",
+      "seriesName": "THE BREAKER",
+      "mediaType": "MANGA",
+      "publishedVolumes": 10,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "the climber",
+      "seriesName": "The Climber",
+      "mediaType": "MANGA",
+      "publishedVolumes": 17,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "the dangers in my heart",
+      "seriesName": "The Dangers in My Heart",
+      "mediaType": "MANGA",
+      "publishedVolumes": 14,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "the fable",
+      "seriesName": "The Fable",
+      "mediaType": "MANGA",
+      "publishedVolumes": 22,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "the flowers of evil",
+      "seriesName": "The Flowers of Evil",
+      "mediaType": "MANGA",
+      "publishedVolumes": 11,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "the girl from the other side siuil a run",
+      "seriesName": "The Girl From the Other Side: Siúil, a Rún",
+      "mediaType": "MANGA",
+      "publishedVolumes": 11,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "the girl i like forgot her glasses",
+      "seriesName": "The Girl I Like Forgot Her Glasses",
+      "mediaType": "MANGA",
+      "publishedVolumes": 12,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "the horizon",
+      "seriesName": "The Horizon",
+      "mediaType": "MANGA",
+      "publishedVolumes": 3,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "the promised neverland",
+      "seriesName": "The Promised Neverland",
+      "mediaType": "MANGA",
+      "publishedVolumes": 20,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "the quintessential quintuplets",
+      "seriesName": "The Quintessential Quintuplets",
+      "mediaType": "MANGA",
+      "publishedVolumes": 14,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "the reason why raeliana ended up at the duke s mansion",
+      "seriesName": "The Reason Why Raeliana Ended Up at the Duke's Mansion",
+      "mediaType": "MANGA",
+      "publishedVolumes": 9,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "the return of the 8th class mage",
+      "seriesName": "The Return of the 8th Class Mage",
+      "mediaType": "MANGA",
+      "publishedVolumes": 5,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "the seven deadly sins",
+      "seriesName": "The Seven Deadly Sins",
+      "mediaType": "MANGA",
+      "publishedVolumes": 41,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "the summer hikaru died",
+      "seriesName": "The Summer Hikaru Died",
+      "mediaType": "MANGA",
+      "publishedVolumes": 10,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "the summer you were there",
+      "seriesName": "The Summer You Were There",
+      "mediaType": "MANGA",
+      "publishedVolumes": 6,
+      "isCompleted": true
+    },
+    {
       "seriesKey": "thorgal",
       "seriesName": "Thorgal",
       "mediaType": "BD",
       "publishedVolumes": 42,
       "isCompleted": false
+    },
+    {
+      "seriesKey": "three days of happiness",
+      "seriesName": "Three Days of Happiness",
+      "mediaType": "MANGA",
+      "publishedVolumes": 3,
+      "isCompleted": true
     },
     {
       "seriesKey": "tintin",
@@ -256,11 +2314,151 @@
       "isCompleted": true
     },
     {
+      "seriesKey": "to your eternity",
+      "seriesName": "To Your Eternity",
+      "mediaType": "MANGA",
+      "publishedVolumes": 25,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "tokyo ghoul",
+      "seriesName": "Tokyo Ghoul",
+      "mediaType": "MANGA",
+      "publishedVolumes": 14,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "tokyo ghoul re",
+      "seriesName": "Tokyo Ghoul:re",
+      "mediaType": "MANGA",
+      "publishedVolumes": 16,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "tokyo revengers",
+      "seriesName": "Tokyo Revengers",
+      "mediaType": "MANGA",
+      "publishedVolumes": 31,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "tomie",
+      "seriesName": "Tomie",
+      "mediaType": "MANGA",
+      "publishedVolumes": 1,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "tomo chan is a girl",
+      "seriesName": "Tomo-chan is a Girl!",
+      "mediaType": "MANGA",
+      "publishedVolumes": 8,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "tomo chan wa onnanoko",
+      "seriesName": "Tomo-chan wa Onnanoko!",
+      "mediaType": "MANGA",
+      "publishedVolumes": 8,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "tomodachi game",
+      "seriesName": "Tomodachi Game",
+      "mediaType": "MANGA",
+      "publishedVolumes": 26,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "ton toutou ou moi",
+      "seriesName": "Ton toutou ou moi !",
+      "mediaType": "MANGA",
+      "publishedVolumes": 1,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "tonari no kaibutsu kun",
+      "seriesName": "Tonari no Kaibutsu-kun",
+      "mediaType": "MANGA",
+      "publishedVolumes": 13,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "totsukuni no shoujo",
+      "seriesName": "Totsukuni no Shoujo",
+      "mediaType": "MANGA",
+      "publishedVolumes": 11,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "trillion game",
+      "seriesName": "Trillion game",
+      "mediaType": "MANGA",
+      "publishedVolumes": 11,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "tsukimichi",
+      "seriesName": "Tsukimichi",
+      "mediaType": "MANGA",
+      "publishedVolumes": 9,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "umibe no onnanoko",
+      "seriesName": "Umibe no Onnanoko",
+      "mediaType": "MANGA",
+      "publishedVolumes": 2,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "undead unluck",
+      "seriesName": "Undead Unluck",
+      "mediaType": "MANGA",
+      "publishedVolumes": 27,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "une aventure du lieutenant blueberry",
+      "seriesName": "Une aventure du lieutenant blueberry",
+      "mediaType": "BD",
+      "publishedVolumes": 2,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "unholy blood",
+      "seriesName": "Unholy Blood",
+      "mediaType": "MANGA",
+      "publishedVolumes": 8,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "usogui",
+      "seriesName": "Usogui",
+      "mediaType": "MANGA",
+      "publishedVolumes": 49,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "uzumaki",
+      "seriesName": "Uzumaki",
+      "mediaType": "MANGA",
+      "publishedVolumes": 3,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "uzumaki spiral into horror",
+      "seriesName": "Uzumaki: Spiral into Horror",
+      "mediaType": "MANGA",
+      "publishedVolumes": 3,
+      "isCompleted": true
+    },
+    {
       "seriesKey": "vinland saga",
       "seriesName": "Vinland Saga",
       "mediaType": "MANGA",
-      "publishedVolumes": 28,
-      "isCompleted": false
+      "publishedVolumes": 29,
+      "isCompleted": true
     },
     {
       "seriesKey": "walking dead",
@@ -270,12 +2468,1249 @@
       "isCompleted": true
     },
     {
+      "seriesKey": "watashitachi no shiawase na jikan",
+      "seriesName": "Watashitachi no Shiawase na Jikan",
+      "mediaType": "MANGA",
+      "publishedVolumes": 1,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "we never learn",
+      "seriesName": "We Never Learn",
+      "mediaType": "MANGA",
+      "publishedVolumes": 21,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "white blood",
+      "seriesName": "White Blood",
+      "mediaType": "MANGA",
+      "publishedVolumes": 8,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "who made me a princess",
+      "seriesName": "Who Made Me a Princess",
+      "mediaType": "MANGA",
+      "publishedVolumes": 9,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "witchblade",
+      "seriesName": "Witchblade",
+      "mediaType": "COMICS",
+      "publishedVolumes": 1,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "wotakoi love is hard for otaku",
+      "seriesName": "Wotakoi: Love is Hard for Otaku",
+      "mediaType": "MANGA",
+      "publishedVolumes": 11,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "wotaku ni koi wa muzukashii",
+      "seriesName": "Wotaku ni Koi wa Muzukashii",
+      "mediaType": "MANGA",
+      "publishedVolumes": 11,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "x men elsewhen",
+      "seriesName": "X-men elsewhen",
+      "mediaType": "COMICS",
+      "publishedVolumes": 1,
+      "isCompleted": false
+    },
+    {
       "seriesKey": "xiii",
       "seriesName": "XIII",
       "mediaType": "BD",
       "publishedVolumes": 29,
       "isCompleted": false
+    },
+    {
+      "seriesKey": "yagate kimi ni naru",
+      "seriesName": "Yagate Kimi ni Naru",
+      "mediaType": "MANGA",
+      "publishedVolumes": 8,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "yaiba",
+      "seriesName": "Yaiba",
+      "mediaType": "MANGA",
+      "publishedVolumes": 6,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "yakusoku no neverland",
+      "seriesName": "Yakusoku no Neverland",
+      "mediaType": "MANGA",
+      "publishedVolumes": 20,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "yamada kun and the seven witches",
+      "seriesName": "Yamada-kun and the Seven Witches",
+      "mediaType": "MANGA",
+      "publishedVolumes": 28,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "yamada kun to 7 nin no majo",
+      "seriesName": "Yamada-kun to 7-nin no Majo",
+      "mediaType": "MANGA",
+      "publishedVolumes": 28,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "yofukashi no uta",
+      "seriesName": "Yofukashi no Uta",
+      "mediaType": "MANGA",
+      "publishedVolumes": 20,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "yokohama kaidashi kikou",
+      "seriesName": "Yokohama Kaidashi Kikou",
+      "mediaType": "MANGA",
+      "publishedVolumes": 14,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "yona of the dawn",
+      "seriesName": "Yona of the Dawn",
+      "mediaType": "MANGA",
+      "publishedVolumes": 48,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "yu yu hakusho",
+      "seriesName": "Yu Yu Hakusho",
+      "mediaType": "MANGA",
+      "publishedVolumes": 19,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "yuu yuu hakusho",
+      "seriesName": "Yuu☆Yuu☆Hakusho",
+      "mediaType": "MANGA",
+      "publishedVolumes": 19,
+      "isCompleted": true
     }
   ],
-  "upcoming": []
+  "upcoming": [
+    {
+      "seriesKey": "alix origines 6 les vents d armorique",
+      "seriesName": "Alix origines -6- les vents d'armorique",
+      "volumeNumber": 6,
+      "title": "Alix origines -6- les vents d'armorique",
+      "authors": "Martin/weinberg/bour",
+      "publisher": "Casterman",
+      "mediaType": "BD",
+      "releaseDate": "2027-01-01",
+      "isbn": "9782203257146",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782203257146",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782203257146/alix-origines-6-les-vents-darmorique"
+    },
+    {
+      "seriesKey": "le champollion",
+      "seriesName": "Le champollion",
+      "volumeNumber": null,
+      "title": "Le champollion",
+      "authors": "Zeina Abirached",
+      "publisher": "Casterman",
+      "mediaType": "BD",
+      "releaseDate": "2027-01-01",
+      "isbn": "9782203212688",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782203212688",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782203212688/le-champollion"
+    },
+    {
+      "seriesKey": "penda",
+      "seriesName": "Penda",
+      "volumeNumber": null,
+      "title": "Penda",
+      "authors": "Chloe Wary",
+      "publisher": "Casterman",
+      "mediaType": "BD",
+      "releaseDate": "2027-01-01",
+      "isbn": "9782203255173",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782203255173",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782203255173/penda"
+    },
+    {
+      "seriesKey": "pont dragon",
+      "seriesName": "Pont-dragon",
+      "volumeNumber": 1,
+      "title": "Pont-dragon T1",
+      "authors": "Fabien Grolleau / Et",
+      "publisher": "Casterman",
+      "mediaType": "BD",
+      "releaseDate": "2027-01-01",
+      "isbn": "9782203237797",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782203237797",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782203237797/pontdragon-t1"
+    },
+    {
+      "seriesKey": "le destin de la princesse sirene",
+      "seriesName": "Le destin de la princesse sirene",
+      "volumeNumber": 3,
+      "title": "Le destin de la princesse sirene T03",
+      "authors": "Miya Tashiro",
+      "publisher": "Nobi Nobi",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-01-06",
+      "isbn": "9782384961511",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782384961511",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782384961511/le-destin-de-la-princesse-sirene-t03"
+    },
+    {
+      "seriesKey": "les enfants perches de la revolution",
+      "seriesName": "Les enfants perches de la revolution",
+      "volumeNumber": 4,
+      "title": "Les enfants perches de la revolution - T04 - Retrouvailles",
+      "authors": "Bordas",
+      "publisher": "Casterman",
+      "mediaType": "BD",
+      "releaseDate": "2027-01-06",
+      "isbn": "9782203297906",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782203297906",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782203297906/les-enfants-perches-de-la-revolution-t04-retrouvailles"
+    },
+    {
+      "seriesKey": "orients perdus",
+      "seriesName": "Orients perdus",
+      "volumeNumber": 2,
+      "title": "Orients perdus - Tome 2 - Syrie, mesopotamie, arabie",
+      "authors": "Ferrandez Jacques",
+      "publisher": "Daniel Maghen",
+      "mediaType": "BD",
+      "releaseDate": "2027-01-06",
+      "isbn": "9782356742186",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782356742186",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782356742186/orients-perdus-tome-2-syrie-mesopotamie-arabie"
+    },
+    {
+      "seriesKey": "racaille de bibliotheque",
+      "seriesName": "Racaille de bibliotheque",
+      "volumeNumber": 10,
+      "title": "Racaille de bibliotheque T10",
+      "authors": "Keiyama/zuino",
+      "publisher": "Nobi Nobi",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-01-06",
+      "isbn": "9782384967704",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782384967704",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782384967704/racaille-de-bibliotheque-t10"
+    },
+    {
+      "seriesKey": "tani suzuki",
+      "seriesName": "Tani & suzuki",
+      "volumeNumber": 7,
+      "title": "Tani & suzuki - You and i are polar opposites T07",
+      "authors": "Agasawa Kocha",
+      "publisher": "Nobi Nobi",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-01-06",
+      "isbn": "9782384966080",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782384966080",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782384966080/tani-et-suzuki-you-and-i-are-polar-opposites-t07"
+    },
+    {
+      "seriesKey": "les chaventures de tai et mamie sue",
+      "seriesName": "Les chaventures de tai et mamie sue",
+      "volumeNumber": 7,
+      "title": "Les chaventures de tai et mamie sue T07",
+      "authors": "Kanata Konami",
+      "publisher": "Nobi Nobi",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-01-13",
+      "isbn": "9782384966363",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782384966363",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782384966363/les-chaventures-de-tai-et-mamie-sue-t07"
+    },
+    {
+      "seriesKey": "army of darkness vs the monsters",
+      "seriesName": "Army of darkness vs the monsters",
+      "volumeNumber": null,
+      "title": "Army of darkness vs the monsters",
+      "authors": "Sharpe/kuhoric",
+      "publisher": "Reflexions",
+      "mediaType": "COMICS",
+      "releaseDate": "2027-01-14",
+      "isbn": "9782493258502",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782493258502",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782493258502/army-of-darkness-vs-the-monsters"
+    },
+    {
+      "seriesKey": "menage a 3",
+      "seriesName": "Menage a 3",
+      "volumeNumber": 5,
+      "title": "Menage a 3 - Vol05",
+      "authors": "Lagace Gisele",
+      "publisher": "Komics Initiati",
+      "mediaType": "COMICS",
+      "releaseDate": "2027-01-14",
+      "isbn": "9782386030901",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782386030901",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782386030901/menage-a-3-vol05"
+    },
+    {
+      "seriesKey": "resident alien",
+      "seriesName": "Resident alien",
+      "volumeNumber": 2,
+      "title": "Resident alien vol. 2",
+      "authors": "Hogan/parkhouse",
+      "publisher": "Delirium 77",
+      "mediaType": "COMICS",
+      "releaseDate": "2027-01-15",
+      "isbn": "9782493428820",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782493428820",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782493428820/resident-alien-vol-2"
+    },
+    {
+      "seriesKey": "beryl de paysan a maitre d armes",
+      "seriesName": "Beryl : de paysan a maitre d'armes",
+      "volumeNumber": 7,
+      "title": "Beryl : de paysan a maitre d'armes T07",
+      "authors": "Sagazaki/sato",
+      "publisher": "Nobi Nobi",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-01-20",
+      "isbn": "9782384967865",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782384967865",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782384967865/beryl-de-paysan-a-maitre-darmes-t07"
+    },
+    {
+      "seriesKey": "eizoken pas touche a nos animes",
+      "seriesName": "Eizoken !! pas touche a nos animes !",
+      "volumeNumber": 9,
+      "title": "Eizoken !! pas touche a nos animes ! T09",
+      "authors": "Owara Sumito",
+      "publisher": "Nobi Nobi",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-01-20",
+      "isbn": "9782384967841",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782384967841",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782384967841/eizoken-pas-touche-a-nos-animes-t09"
+    },
+    {
+      "seriesKey": "redflower",
+      "seriesName": "Redflower",
+      "volumeNumber": 3,
+      "title": "Redflower - Tome 03",
+      "authors": "Loui",
+      "publisher": "Glenat",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-01-20",
+      "isbn": "9782344053508",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782344053508",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782344053508/redflower-tome-03"
+    },
+    {
+      "seriesKey": "stitch mission temporelle",
+      "seriesName": "Stitch : mission temporelle !",
+      "volumeNumber": 3,
+      "title": "Stitch : mission temporelle ! T03",
+      "authors": "Tsukirino Yumi",
+      "publisher": "Nobi Nobi",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-01-20",
+      "isbn": "9782384969104",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782384969104",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782384969104/stitch-mission-temporelle-t03"
+    },
+    {
+      "seriesKey": "waterlogged dreams",
+      "seriesName": "Waterlogged dreams",
+      "volumeNumber": null,
+      "title": "Waterlogged dreams",
+      "authors": "Iku",
+      "publisher": "Lezard Noir",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-01-20",
+      "isbn": "9782353484829",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782353484829",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782353484829/waterlogged-dreams"
+    },
+    {
+      "seriesKey": "tsukimichi",
+      "seriesName": "Tsukimichi",
+      "volumeNumber": 10,
+      "title": "Tsukimichi - Moonlit fantasy - Tome 10",
+      "authors": "Kino Kotora",
+      "publisher": "Meian",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-01-22",
+      "isbn": "9782385031763",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782385031763",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782385031763/tsukimichi-moonlit-fantasy-tome-10"
+    },
+    {
+      "seriesKey": "les torches d arkylon",
+      "seriesName": "Les torches d'arkylon",
+      "volumeNumber": 1,
+      "title": "Les torches d'arkylon - Tome 1",
+      "authors": "Almodovar Michael",
+      "publisher": "Oxymore",
+      "mediaType": "BD",
+      "releaseDate": "2027-01-27",
+      "isbn": "9782385613006",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782385613006",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782385613006/les-torches-darkylon-tome-1"
+    },
+    {
+      "seriesKey": "les torches d arkylon",
+      "seriesName": "Les torches d'arkylon",
+      "volumeNumber": 2,
+      "title": "Les torches d'arkylon - Tome 2",
+      "authors": "Almodovar Michael",
+      "publisher": "Oxymore",
+      "mediaType": "BD",
+      "releaseDate": "2027-01-27",
+      "isbn": "9782385613013",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782385613013",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782385613013/les-torches-darkylon-tome-2"
+    },
+    {
+      "seriesKey": "les torches d arkylon",
+      "seriesName": "Les torches d'arkylon",
+      "volumeNumber": 3,
+      "title": "Les torches d'arkylon - Tome 3",
+      "authors": "Almodovar Michael",
+      "publisher": "Oxymore",
+      "mediaType": "BD",
+      "releaseDate": "2027-01-27",
+      "isbn": "9782385613020",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782385613020",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782385613020/les-torches-darkylon-tome-3"
+    },
+    {
+      "seriesKey": "les torches d arkylon",
+      "seriesName": "Les torches d'arkylon",
+      "volumeNumber": 4,
+      "title": "Les torches d'arkylon - Tome 4",
+      "authors": "Almodovar Michael",
+      "publisher": "Oxymore",
+      "mediaType": "BD",
+      "releaseDate": "2027-01-27",
+      "isbn": "9782385613037",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782385613037",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782385613037/les-torches-darkylon-tome-4"
+    },
+    {
+      "seriesKey": "les torches d arkylon",
+      "seriesName": "Les torches d'arkylon",
+      "volumeNumber": 5,
+      "title": "Les torches d'arkylon - Tome 5",
+      "authors": "Almodovar Michael",
+      "publisher": "Oxymore",
+      "mediaType": "BD",
+      "releaseDate": "2027-01-27",
+      "isbn": "9782385613044",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782385613044",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782385613044/les-torches-darkylon-tome-5"
+    },
+    {
+      "seriesKey": "sambre",
+      "seriesName": "Sambre",
+      "volumeNumber": 9,
+      "title": "Sambre - Tome 09 - Premier acte - La ou migrent les sphynx...",
+      "authors": "Hislaire Bernard",
+      "publisher": "Glenat",
+      "mediaType": "BD",
+      "releaseDate": "2027-01-27",
+      "isbn": "9782344036044",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782344036044",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782344036044/sambre-tome-09-premier-acte-la-ou-migrent-les-sphynx"
+    },
+    {
+      "seriesKey": "subaru",
+      "seriesName": "Subaru",
+      "volumeNumber": 4,
+      "title": "Subaru - Tome 04",
+      "authors": "Soda Masahito",
+      "publisher": "Naban",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-01-29",
+      "isbn": "9782380601503",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782380601503",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782380601503/subaru-tome-04"
+    },
+    {
+      "seriesKey": "je suis kazuo umezz",
+      "seriesName": "Je suis kazuo umezz",
+      "volumeNumber": null,
+      "title": "Je suis kazuo umezz",
+      "authors": "Umezz Kazuo",
+      "publisher": "Lezard Noir",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-03",
+      "isbn": "9782353484584",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782353484584",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782353484584/je-suis-kazuo-umezz"
+    },
+    {
+      "seriesKey": "kirio fanclub",
+      "seriesName": "Kirio fanclub",
+      "volumeNumber": 6,
+      "title": "Kirio fanclub - T06 - Kirio fanclub vol.6",
+      "authors": "Ponchan C N O.",
+      "publisher": "Lezard Noir",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-03",
+      "isbn": "9782353484553",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782353484553",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782353484553/kirio-fanclub-t06-kirio-fanclub-vol6"
+    },
+    {
+      "seriesKey": "la cuisine du tengu",
+      "seriesName": "La cuisine du tengu",
+      "volumeNumber": 5,
+      "title": "La cuisine du tengu - T05 - La cuisine du tengu vol.5",
+      "authors": "Tanaka Ai",
+      "publisher": "Lezard Noir",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-03",
+      "isbn": "9782353484560",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782353484560",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782353484560/la-cuisine-du-tengu-t05-la-cuisine-du-tengu-vol5"
+    },
+    {
+      "seriesKey": "machiya",
+      "seriesName": "Machiya",
+      "volumeNumber": null,
+      "title": "Machiya - L'architecture des maisons de ville a kyoto",
+      "authors": "Jacquet Benoit",
+      "publisher": "Lezard Noir",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-03",
+      "isbn": "9782353484331",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782353484331",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782353484331/machiya-larchitecture-des-maisons-de-ville-a-kyoto"
+    },
+    {
+      "seriesKey": "mishka et le diable des mers",
+      "seriesName": "Mishka et le diable des mers",
+      "volumeNumber": 1,
+      "title": "Mishka et le diable des mers - T01 - Mishka et le diable des mers",
+      "authors": "Pamfil Xenia",
+      "publisher": "Aventuriers Ail",
+      "mediaType": "BD",
+      "releaseDate": "2027-02-03",
+      "isbn": "9782386041167",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782386041167",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782386041167/mishka-et-le-diable-des-mers-t01-mishka-et-le-diable-des-mers"
+    },
+    {
+      "seriesKey": "zoku shingo",
+      "seriesName": "Zoku shingo",
+      "volumeNumber": null,
+      "title": "Zoku shingo",
+      "authors": "Umezz Kazuo",
+      "publisher": "Lezard Noir",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-03",
+      "isbn": "9782353484942",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782353484942",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782353484942/zoku-shingo"
+    },
+    {
+      "seriesKey": "love me to death",
+      "seriesName": "Love me to death",
+      "volumeNumber": 1,
+      "title": "Love me to death - Tome 1 - Vol01",
+      "authors": "Toonimated",
+      "publisher": "Bliss",
+      "mediaType": "COMICS",
+      "releaseDate": "2027-02-04",
+      "isbn": "9782375783924",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782375783924",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782375783924/love-me-to-death-tome-1-vol01"
+    },
+    {
+      "seriesKey": "sleep",
+      "seriesName": "Sleep",
+      "volumeNumber": null,
+      "title": "Sleep",
+      "authors": "Cannon",
+      "publisher": "Bliss",
+      "mediaType": "COMICS",
+      "releaseDate": "2027-02-04",
+      "isbn": "9782375783917",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782375783917",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782375783917/sleep"
+    },
+    {
+      "seriesKey": "animal crossing new horizons",
+      "seriesName": "Animal crossing : new horizons",
+      "volumeNumber": 13,
+      "title": "Animal crossing : new horizons - Le journal de l'ile T13",
+      "authors": "Xxx",
+      "publisher": "Soleil",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-18",
+      "isbn": "9782302108783",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782302108783",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782302108783/animal-crossing-new-horizons-le-journal-de-lile-t13"
+    },
+    {
+      "seriesKey": "leo loden",
+      "seriesName": "Leo loden",
+      "volumeNumber": 31,
+      "title": "Leo loden T31 - Panisses aux petards",
+      "authors": "Carrere/nicoloff",
+      "publisher": "Soleil",
+      "mediaType": "BD",
+      "releaseDate": "2027-02-18",
+      "isbn": "9782302107953",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782302107953",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782302107953/leo-loden-t31-panisses-aux-petards"
+    },
+    {
+      "seriesKey": "megalith",
+      "seriesName": "Megalith",
+      "volumeNumber": null,
+      "title": "Megalith",
+      "authors": "Larosa/kindt/martin",
+      "publisher": "Bliss",
+      "mediaType": "COMICS",
+      "releaseDate": "2027-02-18",
+      "isbn": "9782375783931",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782375783931",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782375783931/megalith"
+    },
+    {
+      "seriesKey": "elle n est rien qu a moi",
+      "seriesName": "Elle n'est rien qu'a moi !",
+      "volumeNumber": 9,
+      "title": "Elle n'est rien qu'a moi ! T09",
+      "authors": "Amazato Sugar",
+      "publisher": "Soleil",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-25",
+      "isbn": "9782302108837",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782302108837",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782302108837/elle-nest-rien-qua-moi-t09"
+    },
+    {
+      "seriesKey": "le ballet des coeurs",
+      "seriesName": "Le ballet des coeurs",
+      "volumeNumber": 4,
+      "title": "Le ballet des coeurs - Musashino rondo - Tome 04",
+      "authors": "Kawachi Haruka",
+      "publisher": "Naban",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-26",
+      "isbn": "9782380601879",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782380601879",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782380601879/le-ballet-des-coeurs-musashino-rondo-tome-04"
+    },
+    {
+      "seriesKey": "a la belle etoile",
+      "seriesName": "A la belle etoile",
+      "volumeNumber": null,
+      "title": "A la belle etoile",
+      "authors": "Bonsoir Lune",
+      "publisher": "Cambourakis",
+      "mediaType": "BD",
+      "releaseDate": "2027-03-03",
+      "isbn": "9782386692260",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782386692260",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782386692260/a-la-belle-etoile"
+    },
+    {
+      "seriesKey": "la plus breve histoire de la russie",
+      "seriesName": "La plus breve histoire de la russie",
+      "volumeNumber": null,
+      "title": "La plus breve histoire de la russie",
+      "authors": "Milhazes/garcia",
+      "publisher": "Petit A Petit",
+      "mediaType": "BD",
+      "releaseDate": "2027-03-03",
+      "isbn": "9782380463323",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782380463323",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782380463323/la-plus-breve-histoire-de-la-russie"
+    },
+    {
+      "seriesKey": "les disparues de perpignan",
+      "seriesName": "Les disparues de perpignan",
+      "volumeNumber": null,
+      "title": "Les disparues de perpignan",
+      "authors": "Merdrignac/riccio",
+      "publisher": "Petit A Petit",
+      "mediaType": "BD",
+      "releaseDate": "2027-03-03",
+      "isbn": "9782380463378",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782380463378",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782380463378/les-disparues-de-perpignan"
+    },
+    {
+      "seriesKey": "fleurs et dragons",
+      "seriesName": "Fleurs et dragons",
+      "volumeNumber": 4,
+      "title": "Fleurs et dragons T04",
+      "authors": "Machidori/agewo",
+      "publisher": "Komikku Edts",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-04",
+      "isbn": "9782372879927",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782372879927",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782372879927/fleurs-et-dragons-t04"
+    },
+    {
+      "seriesKey": "le royaume d orcsen",
+      "seriesName": "Le royaume d'orcsen",
+      "volumeNumber": 4,
+      "title": "Le royaume d'orcsen T04",
+      "authors": "Nogami/tarumi",
+      "publisher": "Komikku Edts",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-04",
+      "isbn": "9782372879774",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782372879774",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782372879774/le-royaume-dorcsen-t04"
+    },
+    {
+      "seriesKey": "les terres d arran",
+      "seriesName": "Les terres d'arran",
+      "volumeNumber": 35,
+      "title": "Les terres d'arran - Orcs et gobelins - Orcs et gobelins T35 - Mohork",
+      "authors": "Peru/crety/brakko",
+      "publisher": "Soleil",
+      "mediaType": "BD",
+      "releaseDate": "2027-03-04",
+      "isbn": "9782302107458",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782302107458",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782302107458/les-terres-darran-orcs-et-gobelins-orcs-et-gobelins-t35-mohork"
+    },
+    {
+      "seriesKey": "minuscule",
+      "seriesName": "Minuscule",
+      "volumeNumber": 14,
+      "title": "Minuscule T14",
+      "authors": "Kashiki Takuto",
+      "publisher": "Komikku Edts",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-04",
+      "isbn": "9782372879910",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782372879910",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782372879910/minuscule-t14"
+    },
+    {
+      "seriesKey": "dahliya artisane magicienne",
+      "seriesName": "Dahliya, artisane magicienne",
+      "volumeNumber": 9,
+      "title": "Dahliya, artisane magicienne T09",
+      "authors": "Amagishi/sumikawa",
+      "publisher": "Komikku Edts",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-11",
+      "isbn": "9782372875813",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782372875813",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782372875813/dahliya-artisane-magicienne-t09"
+    },
+    {
+      "seriesKey": "godefroy de bouillon le chevalier de jerusalem",
+      "seriesName": "Godefroy de bouillon, le chevalier de jerusalem",
+      "volumeNumber": null,
+      "title": "Godefroy de bouillon, le chevalier de jerusalem - Grandes figures de l'histoire de france",
+      "authors": "Delayance Victoire",
+      "publisher": "Plein Vent",
+      "mediaType": "BD",
+      "releaseDate": "2027-03-17",
+      "isbn": "9782384881789",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782384881789",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782384881789/godefroy-de-bouillon-le-chevalier-de-jerusalem-grandes-figures-de-lhistoire-de-france"
+    }
+  ],
+  "videoReviews": [
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 105,
+      "timestampLabel": "01:45",
+      "isbn": "9782413094128",
+      "seriesKey": "alim le tanneur",
+      "bookTitle": "Alim le tanneur",
+      "context": "Coup de cœur Hugo"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 246,
+      "timestampLabel": "04:06",
+      "isbn": "9782203296602",
+      "seriesKey": "l ete de berenice",
+      "bookTitle": "L'Été de Bérénice",
+      "context": "Coup de cœur Hugo"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 314,
+      "timestampLabel": "05:14",
+      "isbn": "9782352121596",
+      "seriesKey": "et si l amour c etait aimer",
+      "bookTitle": "Et si l'amour c'était aimer ?",
+      "context": "Coup de cœur Hugo"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 370,
+      "timestampLabel": "06:10",
+      "isbn": "9782205215250",
+      "seriesKey": "mauviette",
+      "bookTitle": "Mauviette",
+      "context": "Coup de cœur Hugo"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 509,
+      "timestampLabel": "08:29",
+      "isbn": "9791033504337",
+      "seriesKey": "un homme de gout",
+      "bookTitle": "Un homme de goût",
+      "context": "Coup de cœur Thomas"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 617,
+      "timestampLabel": "10:17",
+      "isbn": "",
+      "seriesKey": "les enfants perdus",
+      "bookTitle": "Les Enfants perdus",
+      "context": "Top 5 de l'année 2026"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 684,
+      "timestampLabel": "11:24",
+      "isbn": "",
+      "seriesKey": "sunday",
+      "bookTitle": "Sunday",
+      "context": "Top 5 de l'année 2026"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 727,
+      "timestampLabel": "12:07",
+      "isbn": "",
+      "seriesKey": "les dissidents",
+      "bookTitle": "Les Dissidents",
+      "context": "Top 5 de l'année 2026"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 757,
+      "timestampLabel": "12:37",
+      "isbn": "",
+      "seriesKey": "la seconde vie de sander",
+      "bookTitle": "La Seconde Vie de Sander",
+      "context": "Top 1 de l'année 2026"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 783,
+      "timestampLabel": "13:03",
+      "isbn": "",
+      "seriesKey": "rivage lointain",
+      "bookTitle": "Rivage lointain",
+      "context": "Top 5 de l'année 2026"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 809,
+      "timestampLabel": "13:29",
+      "isbn": "",
+      "seriesKey": "frankenstein",
+      "bookTitle": "Frankenstein (David Sala)",
+      "context": "Top 5 de l'année 2026"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 827,
+      "timestampLabel": "13:47",
+      "isbn": "",
+      "seriesKey": "dead train",
+      "bookTitle": "Dead Train",
+      "context": "Top 5 de l'année 2026"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 858,
+      "timestampLabel": "14:18",
+      "isbn": "",
+      "seriesKey": "terre ou lune",
+      "bookTitle": "Terre ou Lune",
+      "context": "Top 1 de l'année 2026"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 994,
+      "timestampLabel": "16:34",
+      "isbn": "",
+      "seriesKey": "pour seul cortege",
+      "bookTitle": "Pour seul cortège",
+      "context": "Top 5 de l'année 2026"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 1169,
+      "timestampLabel": "19:29",
+      "isbn": "",
+      "seriesKey": "la langue des viperes",
+      "bookTitle": "La Langue des vipères",
+      "context": "Chronique ambassadeur"
+    },
+    {
+      "videoId": "xPecnSLH0lY",
+      "videoTitle": "Quelles sont les meilleures BD de 2026 ? Nos TOP 5 !",
+      "videoDate": "2026-12-19",
+      "timestampSeconds": 1612,
+      "timestampLabel": "26:52",
+      "isbn": "",
+      "seriesKey": "fool night",
+      "bookTitle": "Fool Night",
+      "context": "Chronique Manga (Communauté)"
+    },
+    {
+      "videoId": "cX3aTYZf3eo",
+      "videoTitle": "Une dernière claque avant la fin de l'année !",
+      "videoDate": "2026-12-12",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9791039149587",
+      "seriesKey": "20th century men",
+      "bookTitle": "20th Century Men",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "cX3aTYZf3eo",
+      "videoTitle": "Une dernière claque avant la fin de l'année !",
+      "videoDate": "2026-12-12",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782849613443",
+      "seriesKey": "pinocchio",
+      "bookTitle": "Pinocchio",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "cX3aTYZf3eo",
+      "videoTitle": "Une dernière claque avant la fin de l'année !",
+      "videoDate": "2026-12-12",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782386030918",
+      "seriesKey": "satsuma",
+      "bookTitle": "Satsuma T01",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "cX3aTYZf3eo",
+      "videoTitle": "Une dernière claque avant la fin de l'année !",
+      "videoDate": "2026-12-12",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782754847841",
+      "seriesKey": "lisa du modele a l icone une histoire de la joconde",
+      "bookTitle": "Lisa, du modèle à l'icône, une histoire de la Joconde",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "cX3aTYZf3eo",
+      "videoTitle": "Une dernière claque avant la fin de l'année !",
+      "videoDate": "2026-12-12",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782380463972",
+      "seriesKey": "dead train",
+      "bookTitle": "Dead Train",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "cX3aTYZf3eo",
+      "videoTitle": "Une dernière claque avant la fin de l'année !",
+      "videoDate": "2026-12-12",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782413090502",
+      "seriesKey": "bienvenue a l hotel inhabituel",
+      "bookTitle": "Bienvenue à l'Hôtel inhabituel",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "cX3aTYZf3eo",
+      "videoTitle": "Une dernière claque avant la fin de l'année !",
+      "videoDate": "2026-12-12",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782302104907",
+      "seriesKey": "sol",
+      "bookTitle": "Sol T01",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "cX3aTYZf3eo",
+      "videoTitle": "Une dernière claque avant la fin de l'année !",
+      "videoDate": "2026-12-12",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782205084733",
+      "seriesKey": "une aventure du ltn blueberry",
+      "bookTitle": "Une aventure du Ltn Blueberry T02",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "cX3aTYZf3eo",
+      "videoTitle": "Une dernière claque avant la fin de l'année !",
+      "videoDate": "2026-12-12",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782344070383",
+      "seriesKey": "islander",
+      "bookTitle": "Islander T02",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "cX3aTYZf3eo",
+      "videoTitle": "Une dernière claque avant la fin de l'année !",
+      "videoDate": "2026-12-12",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782808211260",
+      "seriesKey": "lonesome dove",
+      "bookTitle": "Lonesome Dove T01",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "cX3aTYZf3eo",
+      "videoTitle": "Une dernière claque avant la fin de l'année !",
+      "videoDate": "2026-12-12",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782413096634",
+      "seriesKey": "daydream notes miyazaki",
+      "bookTitle": "Daydream Notes (Miyazaki)",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "cX3aTYZf3eo",
+      "videoTitle": "Une dernière claque avant la fin de l'année !",
+      "videoDate": "2026-12-12",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782505132912",
+      "seriesKey": "kagubarachi",
+      "bookTitle": "Kagubarachi T01",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "cX3aTYZf3eo",
+      "videoTitle": "Une dernière claque avant la fin de l'année !",
+      "videoDate": "2026-12-12",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782344074282",
+      "seriesKey": "bleach deluxe edition",
+      "bookTitle": "Bleach Deluxe édition T01",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "cX3aTYZf3eo",
+      "videoTitle": "Une dernière claque avant la fin de l'année !",
+      "videoDate": "2026-12-12",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782203302655",
+      "seriesKey": "sukima",
+      "bookTitle": "Sukima T01",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "cX3aTYZf3eo",
+      "videoTitle": "Une dernière claque avant la fin de l'année !",
+      "videoDate": "2026-12-12",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9791098005916",
+      "seriesKey": "le conseil des grenouilles",
+      "bookTitle": "Le Conseil des grenouilles",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "cX3aTYZf3eo",
+      "videoTitle": "Une dernière claque avant la fin de l'année !",
+      "videoDate": "2026-12-12",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782413089926",
+      "seriesKey": "les affames du crepuscule",
+      "bookTitle": "Les Affamés du crépuscule T02",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "cX3aTYZf3eo",
+      "videoTitle": "Une dernière claque avant la fin de l'année !",
+      "videoDate": "2026-12-12",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782369904762",
+      "seriesKey": "les dissidents",
+      "bookTitle": "Les Dissidents",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "cX3aTYZf3eo",
+      "videoTitle": "Une dernière claque avant la fin de l'année !",
+      "videoDate": "2026-12-12",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782493428455",
+      "seriesKey": "l executeur",
+      "bookTitle": "L'Exécuteur",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "WrUu7v5SCZg",
+      "videoTitle": "10 comics et mangas INDISPENSABLES à offrir à Noël !",
+      "videoDate": "2026-12-09",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9791026828280",
+      "seriesKey": "un long halloween",
+      "bookTitle": "Un long Halloween",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "WrUu7v5SCZg",
+      "videoTitle": "10 comics et mangas INDISPENSABLES à offrir à Noël !",
+      "videoDate": "2026-12-09",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782344072578",
+      "seriesKey": "la grande histoire de picsou",
+      "bookTitle": "La Grande Histoire de Picsou T01",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "WrUu7v5SCZg",
+      "videoTitle": "10 comics et mangas INDISPENSABLES à offrir à Noël !",
+      "videoDate": "2026-12-09",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782365770095",
+      "seriesKey": "watchmen",
+      "bookTitle": "Watchmen",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "WrUu7v5SCZg",
+      "videoTitle": "10 comics et mangas INDISPENSABLES à offrir à Noël !",
+      "videoDate": "2026-12-09",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782355847813",
+      "seriesKey": "l accident de chasse",
+      "bookTitle": "L'Accident de chasse",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "WrUu7v5SCZg",
+      "videoTitle": "10 comics et mangas INDISPENSABLES à offrir à Noël !",
+      "videoDate": "2026-12-09",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782081278028",
+      "seriesKey": "maus",
+      "bookTitle": "Maus",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "WrUu7v5SCZg",
+      "videoTitle": "10 comics et mangas INDISPENSABLES à offrir à Noël !",
+      "videoDate": "2026-12-09",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782723468343",
+      "seriesKey": "nausicaa",
+      "bookTitle": "Nausicaä T01",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "WrUu7v5SCZg",
+      "videoTitle": "10 comics et mangas INDISPENSABLES à offrir à Noël !",
+      "videoDate": "2026-12-09",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782413005056",
+      "seriesKey": "l histoire des 3 adolf",
+      "bookTitle": "L'Histoire des 3 Adolf T01",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "WrUu7v5SCZg",
+      "videoTitle": "10 comics et mangas INDISPENSABLES à offrir à Noël !",
+      "videoDate": "2026-12-09",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782344012406",
+      "seriesKey": "akira",
+      "bookTitle": "Akira T01",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "WrUu7v5SCZg",
+      "videoTitle": "10 comics et mangas INDISPENSABLES à offrir à Noël !",
+      "videoDate": "2026-12-09",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782809487572",
+      "seriesKey": "20th century boys",
+      "bookTitle": "20th Century Boys T01",
+      "context": "Chronique Librairie BD 16"
+    },
+    {
+      "videoId": "WrUu7v5SCZg",
+      "videoTitle": "10 comics et mangas INDISPENSABLES à offrir à Noël !",
+      "videoDate": "2026-12-09",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782203396449",
+      "seriesKey": "quartier lointain",
+      "bookTitle": "Quartier lointain",
+      "context": "Chronique Librairie BD 16"
+    }
+  ]
 }
