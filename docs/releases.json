@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-21T19:30:17Z",
+  "sourceLabel": "Catalogue communautaire Ma Bédéthèque (Librairie BD 16)",
+  "series": [
+    {
+      "seriesKey": "asterix",
+      "seriesName": "Astérix",
+      "mediaType": "BD",
+      "publishedVolumes": 41,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "berserk",
+      "seriesName": "Berserk",
+      "mediaType": "MANGA",
+      "publishedVolumes": 42,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "blacksad",
+      "seriesName": "Blacksad",
+      "mediaType": "BD",
+      "publishedVolumes": 7,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "blake et mortimer",
+      "seriesName": "Blake et Mortimer",
+      "mediaType": "BD",
+      "publishedVolumes": 30,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "blue lock",
+      "seriesName": "Blue Lock",
+      "mediaType": "MANGA",
+      "publishedVolumes": 31,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "chainsaw man",
+      "seriesName": "Chainsaw Man",
+      "mediaType": "MANGA",
+      "publishedVolumes": 20,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "dandadan",
+      "seriesName": "Dandadan",
+      "mediaType": "MANGA",
+      "publishedVolumes": 18,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "death note",
+      "seriesName": "Death Note",
+      "mediaType": "MANGA",
+      "publishedVolumes": 12,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "demon slayer",
+      "seriesName": "Demon Slayer",
+      "mediaType": "MANGA",
+      "publishedVolumes": 23,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "dragon ball",
+      "seriesName": "Dragon Ball",
+      "mediaType": "MANGA",
+      "publishedVolumes": 42,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "frieren",
+      "seriesName": "Frieren",
+      "mediaType": "MANGA",
+      "publishedVolumes": 14,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "fullmetal alchemist",
+      "seriesName": "Fullmetal Alchemist",
+      "mediaType": "MANGA",
+      "publishedVolumes": 27,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "gaston",
+      "seriesName": "Gaston",
+      "mediaType": "BD",
+      "publishedVolumes": 22,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "hunter x hunter",
+      "seriesName": "Hunter x Hunter",
+      "mediaType": "MANGA",
+      "publishedVolumes": 38,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "invincible",
+      "seriesName": "Invincible",
+      "mediaType": "COMICS",
+      "publishedVolumes": 25,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "jujutsu kaisen",
+      "seriesName": "Jujutsu Kaisen",
+      "mediaType": "MANGA",
+      "publishedVolumes": 30,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "kingdom",
+      "seriesName": "Kingdom",
+      "mediaType": "MANGA",
+      "publishedVolumes": 74,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "l attaque des titans",
+      "seriesName": "L'Attaque des Titans",
+      "mediaType": "MANGA",
+      "publishedVolumes": 34,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "lanfeust de troy",
+      "seriesName": "Lanfeust de Troy",
+      "mediaType": "BD",
+      "publishedVolumes": 8,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "lanfeust des etoiles",
+      "seriesName": "Lanfeust des Étoiles",
+      "mediaType": "BD",
+      "publishedVolumes": 8,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "largo winch",
+      "seriesName": "Largo Winch",
+      "mediaType": "BD",
+      "publishedVolumes": 25,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "les legendaires",
+      "seriesName": "Les Légendaires",
+      "mediaType": "BD",
+      "publishedVolumes": 23,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "les schtroumpfs",
+      "seriesName": "Les Schtroumpfs",
+      "mediaType": "BD",
+      "publishedVolumes": 42,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "les tuniques bleues",
+      "seriesName": "Les Tuniques Bleues",
+      "mediaType": "BD",
+      "publishedVolumes": 68,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "lucky luke",
+      "seriesName": "Lucky Luke",
+      "mediaType": "BD",
+      "publishedVolumes": 83,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "mortelle adele",
+      "seriesName": "Mortelle Adèle",
+      "mediaType": "BD",
+      "publishedVolumes": 21,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "my hero academia",
+      "seriesName": "My Hero Academia",
+      "mediaType": "MANGA",
+      "publishedVolumes": 42,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "naruto",
+      "seriesName": "Naruto",
+      "mediaType": "MANGA",
+      "publishedVolumes": 72,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "one piece",
+      "seriesName": "One Piece",
+      "mediaType": "MANGA",
+      "publishedVolumes": 111,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "saga",
+      "seriesName": "Saga",
+      "mediaType": "COMICS",
+      "publishedVolumes": 12,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "sakamoto days",
+      "seriesName": "Sakamoto Days",
+      "mediaType": "MANGA",
+      "publishedVolumes": 20,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "solo leveling",
+      "seriesName": "Solo Leveling",
+      "mediaType": "MANGA",
+      "publishedVolumes": 18,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "spirou et fantasio",
+      "seriesName": "Spirou et Fantasio",
+      "mediaType": "BD",
+      "publishedVolumes": 57,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "spy x family",
+      "seriesName": "Spy x Family",
+      "mediaType": "MANGA",
+      "publishedVolumes": 15,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "thorgal",
+      "seriesName": "Thorgal",
+      "mediaType": "BD",
+      "publishedVolumes": 42,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "tintin",
+      "seriesName": "Tintin",
+      "mediaType": "BD",
+      "publishedVolumes": 24,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "vinland saga",
+      "seriesName": "Vinland Saga",
+      "mediaType": "MANGA",
+      "publishedVolumes": 28,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "walking dead",
+      "seriesName": "Walking Dead",
+      "mediaType": "COMICS",
+      "publishedVolumes": 32,
+      "isCompleted": true
+    },
+    {
+      "seriesKey": "xiii",
+      "seriesName": "XIII",
+      "mediaType": "BD",
+      "publishedVolumes": 29,
+      "isCompleted": false
+    }
+  ],
+  "upcoming": []
+}
