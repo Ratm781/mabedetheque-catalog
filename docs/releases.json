@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T00:37:41Z",
+  "generatedAt": "2026-12-22T01:17:20Z",
   "sourceLabel": "Catalogue auto Ma Bédéthèque FR (BD 16 + YouTube)",
   "series": [
     {
@@ -247,6 +247,13 @@
       "mediaType": "MANGA",
       "publishedVolumes": 18,
       "isCompleted": true
+    },
+    {
+      "seriesKey": "alice in borderland perfect edition",
+      "seriesName": "Alice in borderland - Perfect Edition",
+      "mediaType": "BD",
+      "publishedVolumes": 2,
+      "isCompleted": false
     },
     {
       "seriesKey": "alix origines",
@@ -695,6 +702,13 @@
       "mediaType": "MANGA",
       "publishedVolumes": 74,
       "isCompleted": true
+    },
+    {
+      "seriesKey": "bleach deluxe",
+      "seriesName": "Bleach - Deluxe",
+      "mediaType": "MANGA",
+      "publishedVolumes": 2,
+      "isCompleted": false
     },
     {
       "seriesKey": "block out",
@@ -1285,6 +1299,13 @@
       "isCompleted": true
     },
     {
+      "seriesKey": "dragon ball freezer full color",
+      "seriesName": "Dragon ball - Freezer - Full Color",
+      "mediaType": "MANGA",
+      "publishedVolumes": 3,
+      "isCompleted": false
+    },
+    {
       "seriesKey": "dragon quest the adventure of dai",
       "seriesName": "Dragon Quest - The Adventure of Dai",
       "mediaType": "MANGA",
@@ -1409,6 +1430,13 @@
       "mediaType": "MANGA",
       "publishedVolumes": 34,
       "isCompleted": true
+    },
+    {
+      "seriesKey": "enfer et paradis perfect edition",
+      "seriesName": "Enfer et paradis - Perfect Edition",
+      "mediaType": "COMICS",
+      "publishedVolumes": 1,
+      "isCompleted": false
     },
     {
       "seriesKey": "erased",
@@ -1822,6 +1850,13 @@
       "mediaType": "MANGA",
       "publishedVolumes": 45,
       "isCompleted": true
+    },
+    {
+      "seriesKey": "hanma baki hanma baki perfect edition",
+      "seriesName": "Hanma baki - Hanma baki - Perfect Edition",
+      "mediaType": "MANGA",
+      "publishedVolumes": 19,
+      "isCompleted": false
     },
     {
       "seriesKey": "happiness",
@@ -2517,6 +2552,13 @@
       "isCompleted": false
     },
     {
+      "seriesKey": "kingdom edition deluxe",
+      "seriesName": "Kingdom edition - Deluxe",
+      "mediaType": "MANGA",
+      "publishedVolumes": 10,
+      "isCompleted": false
+    },
+    {
       "seriesKey": "kirio fanclub",
       "seriesName": "Kirio fanclub",
       "mediaType": "MANGA",
@@ -2633,6 +2675,13 @@
       "seriesName": "L'ecole des pouvoirs secrets",
       "mediaType": "BD",
       "publishedVolumes": 4,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "l habitant de l infini nouvelle edition",
+      "seriesName": "L'Habitant de l'Infini - Nouvelle Édition",
+      "mediaType": "MANGA",
+      "publishedVolumes": 14,
       "isCompleted": false
     },
     {
@@ -2906,6 +2955,20 @@
       "seriesName": "Les 7 chevaliers du royaume des marronniers",
       "mediaType": "MANGA",
       "publishedVolumes": 7,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "les affames du crepuscule",
+      "seriesName": "Les affames du crepuscule",
+      "mediaType": "BD",
+      "publishedVolumes": 2,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "les affames du crepuscule affames du crepuscule fourreau",
+      "seriesName": "Les affames du crepuscule - Affames du crepuscule - Fourreau",
+      "mediaType": "BD",
+      "publishedVolumes": 1,
       "isCompleted": false
     },
     {
@@ -4435,6 +4498,13 @@
       "isCompleted": false
     },
     {
+      "seriesKey": "satsuma",
+      "seriesName": "Satsuma",
+      "mediaType": "MANGA",
+      "publishedVolumes": 1,
+      "isCompleted": false
+    },
+    {
       "seriesKey": "school live",
       "seriesName": "School-Live!",
       "mediaType": "MANGA",
@@ -4659,6 +4729,13 @@
       "isCompleted": true
     },
     {
+      "seriesKey": "slam dunk deluxe",
+      "seriesName": "Slam dunk - Deluxe",
+      "mediaType": "MANGA",
+      "publishedVolumes": 17,
+      "isCompleted": false
+    },
+    {
       "seriesKey": "smile",
       "seriesName": "Smile!",
       "mediaType": "MANGA",
@@ -4677,6 +4754,13 @@
       "seriesName": "Snoopy & les peanuts",
       "mediaType": "BD",
       "publishedVolumes": 2,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "sol",
+      "seriesName": "Sol",
+      "mediaType": "BD",
+      "publishedVolumes": 1,
       "isCompleted": false
     },
     {
@@ -4734,6 +4818,13 @@
       "mediaType": "MANGA",
       "publishedVolumes": 25,
       "isCompleted": true
+    },
+    {
+      "seriesKey": "soul eater perfect edition",
+      "seriesName": "Soul eater - Perfect Edition",
+      "mediaType": "MANGA",
+      "publishedVolumes": 16,
+      "isCompleted": false
     },
     {
       "seriesKey": "sounds of vinyl",
@@ -5387,6 +5478,13 @@
       "isCompleted": false
     },
     {
+      "seriesKey": "trigun maximum perfect edition",
+      "seriesName": "Trigun maximum - Perfect Edition",
+      "mediaType": "BD",
+      "publishedVolumes": 4,
+      "isCompleted": false
+    },
+    {
       "seriesKey": "trillion game",
       "seriesName": "Trillion game",
       "mediaType": "MANGA",
@@ -5755,6 +5853,13 @@
       "seriesName": "Wunderwaffen",
       "mediaType": "BD",
       "publishedVolumes": 28,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "wynd nouvelle edition",
+      "seriesName": "Wynd - Nouvelle Édition",
+      "mediaType": "COMICS",
+      "publishedVolumes": 2,
       "isCompleted": false
     },
     {
@@ -6160,6 +6265,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782344065754/deux-soeurs-et-un-fusil"
     },
     {
+      "seriesKey": "dragon ball freezer full color",
+      "seriesName": "Dragon ball - Freezer - Full Color",
+      "volumeNumber": 4,
+      "title": "Dragon ball - Full color - Freezer - Tome 04",
+      "authors": "Toriyama Akira",
+      "publisher": "Glenat",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-01-06",
+      "isbn": "9782344076637",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782344076637",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782344076637/dragon-ball-full-color-freezer-tome-04"
+    },
+    {
       "seriesKey": "elsie rentre a la maison",
       "seriesName": "Elsie rentre a la maison",
       "volumeNumber": null,
@@ -6262,6 +6380,19 @@
       "isbn": "9782203312388",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782203312388",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782203312388/lecole-des-pouvoirs-secrets-vol05-le-labyrinthe-magique"
+    },
+    {
+      "seriesKey": "l habitant de l infini nouvelle edition",
+      "seriesName": "L'habitant de l'infini - Nouvelle Édition",
+      "volumeNumber": 15,
+      "title": "L'habitant de l'infini - Vol15 - Nouvelle edition",
+      "authors": "Samura",
+      "publisher": "Casterman",
+      "mediaType": "BD",
+      "releaseDate": "2027-01-06",
+      "isbn": "9782203273429",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782203273429",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782203273429/lhabitant-de-linfini-vol15-nouvelle-edition"
     },
     {
       "seriesKey": "la voix des cimes",
@@ -8279,6 +8410,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791032411889/petits-bonheurs-cosy-crime"
     },
     {
+      "seriesKey": "soul eater perfect edition",
+      "seriesName": "Soul eater - Perfect Edition",
+      "volumeNumber": 17,
+      "title": "Soul eater perfect edition - Tome 17",
+      "authors": "Ohkubo Atsushi",
+      "publisher": "Kurokawa",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-01-14",
+      "isbn": "9782380716177",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782380716177",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782380716177/soul-eater-perfect-edition-tome-17"
+    },
+    {
       "seriesKey": "strand",
       "seriesName": "Strand",
       "volumeNumber": 3,
@@ -8394,6 +8538,19 @@
       "isbn": "9782808516273",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782808516273",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782808516273/lile-de-minuit-tome-3-ceux-du-phare"
+    },
+    {
+      "seriesKey": "la rose la plus rouge s epanouit nouvelle edition",
+      "seriesName": "La rose la plus rouge s'epanouit - Nouvelle Édition",
+      "volumeNumber": null,
+      "title": "La rose la plus rouge s'epanouit - Nouvelle edition",
+      "authors": "Stromquist Liv",
+      "publisher": "Rackham",
+      "mediaType": "COMICS",
+      "releaseDate": "2027-01-15",
+      "isbn": "9782878272635",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782878272635",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782878272635/la-rose-la-plus-rouge-sepanouit-nouvelle-edition"
     },
     {
       "seriesKey": "mobile suit z gundam define",
@@ -8576,6 +8733,19 @@
       "isbn": "9782203312463",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782203312463",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782203312463/elvis-a-la-maisonblanche"
+    },
+    {
+      "seriesKey": "enfer et paradis perfect edition",
+      "seriesName": "Enfer et paradis - Perfect Edition",
+      "volumeNumber": 2,
+      "title": "Enfer et paradis perfect edition T02",
+      "authors": "Oh! Great",
+      "publisher": "Panini",
+      "mediaType": "COMICS",
+      "releaseDate": "2027-01-20",
+      "isbn": "9791070250365",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791070250365",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791070250365/enfer-et-paradis-perfect-edition-t02"
     },
     {
       "seriesKey": "hawkeye by fraction aja",
@@ -8797,6 +8967,32 @@
       "isbn": "9782344079072",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782344079072",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782344079072/rien-ne-va-plus-chez-les-cigognes"
+    },
+    {
+      "seriesKey": "secret wars la fin des temps couverture fatalis nouvelle edition",
+      "seriesName": "Secret wars : la fin des temps ( ) - Couverture fatalis - Nouvelle Édition",
+      "volumeNumber": null,
+      "title": "Secret wars : la fin des temps (nouvelle edition) - Couverture fatalis",
+      "authors": "Hickman/ribic",
+      "publisher": "Panini",
+      "mediaType": "COMICS",
+      "releaseDate": "2027-01-20",
+      "isbn": "9791070260166",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791070260166",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791070260166/secret-wars-la-fin-des-temps-nouvelle-edition-couverture-fatalis"
+    },
+    {
+      "seriesKey": "secret wars la fin des temps nouvelle edition",
+      "seriesName": "Secret wars : la fin des temps ( ) - Nouvelle Édition",
+      "volumeNumber": null,
+      "title": "Secret wars : la fin des temps (nouvelle edition)",
+      "authors": "Hickman/ribic",
+      "publisher": "Panini",
+      "mediaType": "COMICS",
+      "releaseDate": "2027-01-20",
+      "isbn": "9791039141697",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791039141697",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791039141697/secret-wars-la-fin-des-temps-nouvelle-edition"
     },
     {
       "seriesKey": "star wars thrawn codif provisoire",
@@ -9306,6 +9502,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782808702997/le-bouquiniste-tome-2"
     },
     {
+      "seriesKey": "le maitre d armes nouvelle edition",
+      "seriesName": "Le maitre d'armes - Nouvelle Édition",
+      "volumeNumber": null,
+      "title": "Le maitre d'armes - Nouvelle edition",
+      "authors": "Parnotte/dorison",
+      "publisher": "Dargaud",
+      "mediaType": "BD",
+      "releaseDate": "2027-01-22",
+      "isbn": "9782505144922",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782505144922",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782505144922/le-maitre-darmes-nouvelle-edition"
+    },
+    {
       "seriesKey": "le proces laramie",
       "seriesName": "Le proces laramie",
       "volumeNumber": null,
@@ -9356,6 +9565,19 @@
       "isbn": "9782505197089",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782505197089",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782505197089/real-tome-17"
+    },
+    {
+      "seriesKey": "slam dunk deluxe",
+      "seriesName": "Slam dunk - Deluxe",
+      "volumeNumber": 18,
+      "title": "Slam dunk deluxe - Tome 18",
+      "authors": "Takehiko Inoue",
+      "publisher": "Kana",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-01-22",
+      "isbn": "9782505143321",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782505143321",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782505143321/slam-dunk-deluxe-tome-18"
     },
     {
       "seriesKey": "tanis",
@@ -9473,6 +9695,19 @@
       "isbn": "9791070262436",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791070262436",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791070262436/alien-vs-captain-america-larme-parfaite"
+    },
+    {
+      "seriesKey": "angel heart perfect edition",
+      "seriesName": "Angel heart - Perfect Edition",
+      "volumeNumber": 1,
+      "title": "Angel heart perfect edition T01",
+      "authors": "Hojo Tsukasa",
+      "publisher": "Panini",
+      "mediaType": "COMICS",
+      "releaseDate": "2027-01-27",
+      "isbn": "9791070250761",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791070250761",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791070250761/angel-heart-perfect-edition-t01"
     },
     {
       "seriesKey": "blue period",
@@ -10474,6 +10709,19 @@
       "isbn": "9782344077948",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782344077948",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782344077948/black-sheep-paranormal-intelligence-unit-tome-01"
+    },
+    {
+      "seriesKey": "bleach deluxe",
+      "seriesName": "Bleach - Deluxe",
+      "volumeNumber": 3,
+      "title": "Bleach deluxe - Tome 03",
+      "authors": "Kubo Tite",
+      "publisher": "Glenat",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-03",
+      "isbn": "9782344074305",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782344074305",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782344074305/bleach-deluxe-tome-03"
     },
     {
       "seriesKey": "c etait mon projet 2017 2027 dix ans de dessins de presse",
@@ -11724,6 +11972,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782413082873/tomozakikun-est-un-loser-t06-bottomtier-character-tomozaki"
     },
     {
+      "seriesKey": "trigun maximum perfect edition",
+      "seriesName": "Trigun maximum - Perfect Edition",
+      "volumeNumber": 5,
+      "title": "Trigun maximum perfect edition T05",
+      "authors": "Nightow Yasuhiro",
+      "publisher": "Delcourt",
+      "mediaType": "BD",
+      "releaseDate": "2027-02-04",
+      "isbn": "9782413083993",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782413083993",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782413083993/trigun-maximum-perfect-edition-t05"
+    },
+    {
       "seriesKey": "wallflower",
       "seriesName": "Wallflower",
       "volumeNumber": null,
@@ -11971,6 +12232,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782808221283/winters-bone"
     },
     {
+      "seriesKey": "wynd nouvelle edition",
+      "seriesName": "Wynd - Nouvelle Édition",
+      "volumeNumber": 3,
+      "title": "Wynd - Nouvelle edition T3 - Le pouvoir du sang",
+      "authors": "Tynion Iv/dialynas",
+      "publisher": "Urban Comics",
+      "mediaType": "COMICS",
+      "releaseDate": "2027-02-05",
+      "isbn": "9791026823759",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791026823759",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791026823759/wynd-nouvelle-edition-t3-le-pouvoir-du-sang"
+    },
+    {
       "seriesKey": "young ladies don t play fighting games",
       "seriesName": "Young ladies don't play fighting games",
       "volumeNumber": 9,
@@ -11982,6 +12256,32 @@
       "isbn": "9782808701181",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782808701181",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782808701181/young-ladies-dont-play-fighting-games-tome-9"
+    },
+    {
+      "seriesKey": "kingdom edition deluxe",
+      "seriesName": "Kingdom edition - Deluxe",
+      "volumeNumber": 11,
+      "title": "Kingdom - Deluxe edition - Tome 11",
+      "authors": "Hara Yasuhisa",
+      "publisher": "Meian",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-09",
+      "isbn": "9782385037147",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782385037147",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782385037147/kingdom-deluxe-edition-tome-11"
+    },
+    {
+      "seriesKey": "kingdom edition deluxe",
+      "seriesName": "Kingdom edition - Deluxe",
+      "volumeNumber": 12,
+      "title": "Kingdom - Deluxe edition - Tome 12",
+      "authors": "Hara Yasuhisa",
+      "publisher": "Meian",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-09",
+      "isbn": "9782385037154",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782385037154",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782385037154/kingdom-deluxe-edition-tome-12"
     },
     {
       "seriesKey": "le 9 aout tu me devoreras",
@@ -13297,6 +13597,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791070262672/daredevil-lhomme-sans-peur"
     },
     {
+      "seriesKey": "enfer et paradis perfect edition",
+      "seriesName": "Enfer et paradis - Perfect Edition",
+      "volumeNumber": 3,
+      "title": "Enfer et paradis perfect edition T03",
+      "authors": "Oh! Great",
+      "publisher": "Panini",
+      "mediaType": "COMICS",
+      "releaseDate": "2027-02-24",
+      "isbn": "9791070250631",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791070250631",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791070250631/enfer-et-paradis-perfect-edition-t03"
+    },
+    {
       "seriesKey": "fleaux les filles de borr",
       "seriesName": "Fleaux - Les filles de borr",
       "volumeNumber": 1,
@@ -13477,6 +13790,19 @@
       "isbn": "9791070262719",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791070262719",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791070262719/star-wars-galaxys-edge-echoes-of-the-empire"
+    },
+    {
+      "seriesKey": "star wars episode iv un nouvel espoir nouvelle edition",
+      "seriesName": "Star wars episode iv : un nouvel espoir ( ) - Nouvelle Édition",
+      "volumeNumber": null,
+      "title": "Star wars episode iv : un nouvel espoir (nouvelle edition)",
+      "authors": "Thomas/chaykin",
+      "publisher": "Panini",
+      "mediaType": "COMICS",
+      "releaseDate": "2027-02-24",
+      "isbn": "9791070264140",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791070264140",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791070264140/star-wars-episode-iv-un-nouvel-espoir-nouvelle-edition"
     },
     {
       "seriesKey": "star wars legendes la nouvelle republique",
@@ -13737,6 +14063,19 @@
       "isbn": "9791037516121",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791037516121",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791037516121/trouver-sa-voie"
+    },
+    {
+      "seriesKey": "unico la petite licorne unico perfect edition",
+      "seriesName": "Unico, la petite licorne - Unico - Perfect Edition",
+      "volumeNumber": null,
+      "title": "Unico, la petite licorne - Unico - Perfect edition",
+      "authors": "Tezuka Osamu",
+      "publisher": "Soleil",
+      "mediaType": "BD",
+      "releaseDate": "2027-02-25",
+      "isbn": "9782302108899",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782302108899",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782302108899/unico-la-petite-licorne-unico-perfect-edition"
     },
     {
       "seriesKey": "white sky",
@@ -14998,6 +15337,19 @@
       "isbn": "9782808512497",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782808512497",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782808512497/parker-t02-parker-la-captive"
+    },
+    {
+      "seriesKey": "snapdragon nouvelle edition",
+      "seriesName": "Snapdragon - Nouvelle Édition",
+      "volumeNumber": null,
+      "title": "Snapdragon - Nouvelle edition",
+      "authors": "Leyh",
+      "publisher": "Ankama",
+      "mediaType": "BD",
+      "releaseDate": "2027-03-12",
+      "isbn": "9791033556275",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791033556275",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791033556275/snapdragon-nouvelle-edition"
     },
     {
       "seriesKey": "space cats",
