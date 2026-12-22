@@ -168,17 +168,19 @@ def merge_series_entry(
 
 def fetch_anilist_popular_mangas(ssl_ctx: ssl.SSLContext, pages: int = 6) -> list[dict]:
     """
-    Fetches top popular manga series from AniList (free GraphQL API, no key)
-    that have an official volume count (`volumes > 0`).
-    6 pages * 50 items = up to 300 manga series automatically populated!
+    Fetches classic COMPLETED manga series from AniList (ended >= 3 years ago in Japan so French
+    editions have caught up!) to avoid polluting French catalogs with ahead-of-France Japanese counts
+    like Sakamoto Days (31 JP vs 23 FR) or Ao Ashi (40 JP vs 37 FR).
     """
+    cutoff_year = dt.date.today().year - 3
     query = """
     query ($page: Int) {
       Page(page: $page, perPage: 50) {
-        media(type: MANGA, sort: POPULARITY_DESC, format: MANGA) {
+        media(type: MANGA, sort: POPULARITY_DESC, format: MANGA, status: FINISHED) {
           title { romaji english }
           volumes
           status
+          endDate { year }
         }
       }
     }
@@ -202,7 +204,10 @@ def fetch_anilist_popular_mangas(ssl_ctx: ssl.SSLContext, pages: int = 6) -> lis
             media_list = data.get("data", {}).get("Page", {}).get("media", [])
             for m in media_list:
                 volumes = m.get("volumes")
+                end_year = (m.get("endDate") or {}).get("year")
                 if not volumes or not isinstance(volumes, int) or volumes <= 0:
+                    continue
+                if not end_year or int(end_year) > cutoff_year:
                     continue
                 titles = m.get("title") or {}
                 english = (titles.get("english") or "").strip()
@@ -219,7 +224,7 @@ def fetch_anilist_popular_mangas(ssl_ctx: ssl.SSLContext, pages: int = 6) -> lis
         except Exception as exc:
             print(f"[WARN] AniList page {page}: {exc}")
             break
-    print(f"[AniList] {len(discovered)} entrées manga avec nombre de tomes récupérées.")
+    print(f"[AniList] {len(discovered)} entrées manga classiques terminées (<= {cutoff_year}) récupérées.")
     return discovered
 
 
@@ -660,6 +665,20 @@ def main() -> None:
             )
 
     enriched_upcoming.sort(key=lambda x: (x["releaseDate"], x["seriesName"].lower()))
+
+    # Enforce French publication truth: if volume N (N > 1) is upcoming in France on BD 16,
+    # cap publishedVolumes to N - 1 and mark ongoing (fixes any cached Japanese ahead-of-France count!)
+    min_upcoming_by_key: dict[str, int] = {}
+    for item in enriched_upcoming:
+        key = item.get("seriesKey") or ""
+        vol = item.get("volumeNumber")
+        if key and isinstance(vol, int) and vol > 1:
+            if key not in min_upcoming_by_key or vol < min_upcoming_by_key[key]:
+                min_upcoming_by_key[key] = vol
+    for key, min_vol in min_upcoming_by_key.items():
+        if key in series_map and series_map[key]["publishedVolumes"] >= min_vol:
+            series_map[key]["publishedVolumes"] = min_vol - 1
+            series_map[key]["isCompleted"] = False
 
     # 5. Extract new video reviews from Librairie BD 16 YouTube RSS feed
     rss_reviews = fetch_youtube_description_reviews(ssl_ctx)
