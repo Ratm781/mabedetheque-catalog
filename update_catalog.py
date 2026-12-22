@@ -97,20 +97,44 @@ def extract_volume_number(title: str) -> int | None:
     return None
 
 
+DISTINCT_EDITION_TAGS = [
+    (re.compile(r"(?i)\b(?:perfect\s+(?:[eé]dition|[eé]d\.?)|[eé]dition\s+perfect)\b"), "Perfect Edition"),
+    (re.compile(r"(?i)\b(?:[eé]dition\s+)?deluxe\b"), "Deluxe"),
+    (re.compile(r"(?i)\bkanzenban\b"), "Kanzenban"),
+    (re.compile(r"(?i)\bbunko\b"), "Bunko"),
+    (re.compile(r"(?i)\bstar\s+[eé]dition\b"), "Star Edition"),
+    (re.compile(r"(?i)\bfull\s+color\b"), "Full Color"),
+    (re.compile(r"(?i)\b[eé]dition\s+prestige\b"), "Édition Prestige"),
+    (re.compile(r"(?i)\b(?:[eé]dition\s+double|double\s+tome|2\s+en\s+1|3\s+en\s+1)\b"), "Édition Double"),
+]
+
+
+def extract_edition_tag(title: str) -> str | None:
+    for rx, label in DISTINCT_EDITION_TAGS:
+        if rx.search(title):
+            return label
+    return None
+
+
 def extract_series_name(title: str) -> str:
+    edition_tag = extract_edition_tag(title)
     cleaned = title.strip()
     cleaned = re.sub(r"(?i)\s*[-–]\s*occasion\b.*$", "", cleaned)
+    cleaned = re.sub(r"(?i)\s*\([^)]*(?:prix\s+d[eé]couverte|collector|limit[eé]e?|sp[eé]ciale?)[^)]*\)", "", cleaned)
+    cleaned = re.sub(r"(?i)\s*[-–]\s*[eé]dition\s+\d+\s+ans\b.*$", "", cleaned)
+    if edition_tag:
+        for rx, _ in DISTINCT_EDITION_TAGS:
+            cleaned = re.sub(r"(?i)\s*[-–:]?\s*" + rx.pattern.replace("(?i)", ""), " ", cleaned)
     for pat in (
         r"(?i)\s*[-–:]\s*(?:tome|vol(?:ume)?\.?|t\.?)\s*\d+.*$",
         r"(?i)\s+(?:tome|vol(?:ume)?\.?|t\.?)\s*\d+.*$",
         r"\s*#\d+.*$",
-        r"(?i)\s*[-–]\s*(?:edition|édition)\b.*$",
+        r"\s*-\s*0*\d{1,3}\s*-.*$",
+        r"(?i)\s*[-–]\s*(?:[eé]dition|int[eé]grale|coffret)\b.*$",
     ):
         cleaned = re.sub(pat, "", cleaned)
-    left = cleaned.split(" - ")[0].split(" – ")[0].strip()
-    if len(left) >= 2:
-        cleaned = left
-    return cleaned.strip() or title.strip()
+    base = re.sub(r"\s+", " ", cleaned).strip(" -–") or title.strip()
+    return f"{base} - {edition_tag}" if edition_tag else base
 
 
 def format_title_nicely(raw: str) -> str:
@@ -354,19 +378,24 @@ def fetch_bd16_range_for_menu(
 
     if total_pages > 1 and "/product/search/" in search_base_url:
         for page_num in range(2, total_pages + 1):
-            try:
-                time.sleep(0.35)
-                page_url = f"{search_base_url}/{page_num}"
-                req_page = urllib.request.Request(page_url, headers={"User-Agent": USER_AGENT})
-                with opener.open(req_page, timeout=20) as resp:
-                    page_html = resp.read().decode("utf-8", errors="replace")
-                page_items = parse_bd16_listing_page(page_html, media_type)
-                if not page_items:
+            page_html = ""
+            for attempt in range(2):
+                try:
+                    time.sleep(0.35 if attempt == 0 else 1.5)
+                    page_url = f"{search_base_url}/{page_num}"
+                    req_page = urllib.request.Request(page_url, headers={"User-Agent": USER_AGENT})
+                    with opener.open(req_page, timeout=25) as resp:
+                        page_html = resp.read().decode("utf-8", errors="replace")
                     break
-                all_items.extend(page_items)
-            except Exception as exc:
-                print(f"[WARN] Page {page_num}/{total_pages} menu {menu_id}: {exc}")
+                except Exception as exc:
+                    if attempt == 1:
+                        print(f"[WARN] Page {page_num}/{total_pages} menu {menu_id}: {exc}")
+            if not page_html:
+                continue
+            if '<div class="single-products">' not in page_html:
                 break
+            page_items = parse_bd16_listing_page(page_html, media_type)
+            all_items.extend(page_items)
 
     print(f"[BD16] Menu {menu_id} ({media_type}) {start_fr}->{end_fr}: {total_pages} page(s), {len(all_items)} titres")
     return all_items
@@ -532,20 +561,26 @@ def main() -> None:
     series_map: dict[str, dict] = {}
     existing_reviews: list[dict] = []
 
-    # 1. Preserve all previously auto-discovered series & video reviews from existing docs/releases.json
+    # 1. Preserve video reviews and French-verified series (schemaVersion >= 2) from existing docs/releases.json.
+    #    When upgrading from schemaVersion 1, rebuild series cleanly so old ahead-of-France Japanese AniList counts
+    #    (e.g. Sakamoto Days 31) and truncated sub-series names (e.g. "Dragon quest") are wiped out!
     if out_path.exists():
         try:
             prev = json.loads(out_path.read_text(encoding="utf-8"))
             existing_reviews = prev.get("videoReviews", [])
-            for entry in prev.get("series", []):
-                merge_series_entry(
-                    series_map,
-                    series_name=entry.get("seriesName", ""),
-                    media_type=entry.get("mediaType", "BD"),
-                    published_volumes=int(entry.get("publishedVolumes", 0)),
-                    is_completed=bool(entry.get("isCompleted", False)),
-                )
-            print(f"[Cache] {len(series_map)} séries et {len(existing_reviews)} chroniques conservées.")
+            prev_schema = int(prev.get("schemaVersion", 1))
+            if prev_schema >= 2:
+                for entry in prev.get("series", []):
+                    merge_series_entry(
+                        series_map,
+                        series_name=entry.get("seriesName", ""),
+                        media_type=entry.get("mediaType", "BD"),
+                        published_volumes=int(entry.get("publishedVolumes", 0)),
+                        is_completed=bool(entry.get("isCompleted", False)),
+                    )
+                print(f"[Cache v{prev_schema}] {len(series_map)} séries françaises et {len(existing_reviews)} chroniques conservées.")
+            else:
+                print(f"[Migration v1 -> v2] Nettoyage des anciens compteurs japonais ; {len(existing_reviews)} chroniques YouTube conservées.")
         except Exception as exc:
             print(f"[WARN] Impossible de lire l'historique existant: {exc}")
 
@@ -685,9 +720,9 @@ def main() -> None:
     all_reviews = merge_video_reviews(existing_reviews, rss_reviews)
 
     payload = {
-        "schemaVersion": 1,
+        "schemaVersion": 2,
         "generatedAt": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "sourceLabel": "Catalogue auto Ma Bédéthèque (BD 16 + AniList + YouTube)",
+        "sourceLabel": "Catalogue auto Ma Bédéthèque FR (BD 16 + YouTube)",
         "series": sorted(series_map.values(), key=lambda x: x["seriesName"].lower()),
         "upcoming": enriched_upcoming,
         "videoReviews": all_reviews,
