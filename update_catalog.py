@@ -53,16 +53,15 @@ BD16_MENUS = [
 REEDITION_PATTERNS = [
     re.compile(r"\breedition\b"),
     re.compile(r"\breed\.?\b"),
-    re.compile(r"\bnouvelle\s+edition\b"),
-    re.compile(r"\bedition\s+(?:collector|speciale|limitee|luxe|prestige|anniversaire|deluxe|augmentee|definitive|ultime)\b"),
-    re.compile(r"\b(?:collector|perfect\s+edition|kanzenban|bunko|full\s+color|deluxe|omnibus)\b"),
+    re.compile(r"\bedition\s+(?:collector|speciale|limitee|luxe|anniversaire|augmentee|definitive|ultime|\d+\s+ans)\b"),
+    re.compile(r"\b(?:collector|prix\s+decouverte|omnibus)\b"),
     re.compile(r"\b(?:tirage\s+de\s+tete|tirage\s+limite|tirage\s+special)\b"),
     re.compile(r"\bfac[\s-]?simile\b"),
     re.compile(r"\b(?:integrale|coffret|pack|box|compilation|anthologie)\b"),
     re.compile(r"\boccasion\b"),
     re.compile(r"\b(?:hors[\s-]?serie|h\.?s\.?)\b"),
     re.compile(r"\b(?:noir\s+et\s+blanc|n\s*&\s*b|n&b|netb)\b"),
-    re.compile(r"\b(?:artbook|databook|guide\s+officiel|calendrier|agenda|poster|ex[\s-]?libris|figurine|coloriage|quizz?|magazine)\b"),
+    re.compile(r"\b(?:artbook|databook|fanbook|guide\s+officiel|calendrier|agenda|poster|ex[\s-]?libris|figurine|coloriage|quizz?|magazine)\b"),
 ]
 
 
@@ -78,6 +77,8 @@ def normalize_series_key(text: str) -> str:
 
 def is_reedition(title: str, publisher: str = "") -> bool:
     norm = strip_accents_lower(f"{title} {publisher}")
+    # Ignore bookstore gift bonus note like "(EX-LIBRIS BD16 OFFERT !)" on regular volumes
+    norm = re.sub(r"\([^)]*ex[\s-]?libris[^)]*offert[^)]*\)", " ", norm)
     return any(p.search(norm) for p in REEDITION_PATTERNS)
 
 
@@ -106,6 +107,8 @@ DISTINCT_EDITION_TAGS = [
     (re.compile(r"(?i)\bfull\s+color\b"), "Full Color"),
     (re.compile(r"(?i)\b[eé]dition\s+prestige\b"), "Édition Prestige"),
     (re.compile(r"(?i)\b(?:[eé]dition\s+double|double\s+tome|2\s+en\s+1|3\s+en\s+1)\b"), "Édition Double"),
+    (re.compile(r"(?i)\b(?:nouvelle\s+[eé]dition|nouv\.?\s*[eé]d\.?)\b"), "Nouvelle Édition"),
+    (re.compile(r"(?i)\bancienne\s+[eé]dition\b"), "Ancienne Édition"),
 ]
 
 
@@ -120,7 +123,7 @@ def extract_series_name(title: str) -> str:
     edition_tag = extract_edition_tag(title)
     cleaned = title.strip()
     cleaned = re.sub(r"(?i)\s*[-–]\s*occasion\b.*$", "", cleaned)
-    cleaned = re.sub(r"(?i)\s*\([^)]*(?:prix\s+d[eé]couverte|collector|limit[eé]e?|sp[eé]ciale?)[^)]*\)", "", cleaned)
+    cleaned = re.sub(r"(?i)\s*\([^)]*(?:prix\s+d[eé]couverte|ex[\s-]?libris|offert|collector|limit[eé]e?|sp[eé]ciale?)[^)]*\)", "", cleaned)
     cleaned = re.sub(r"(?i)\s*[-–]\s*[eé]dition\s+\d+\s+ans\b.*$", "", cleaned)
     if edition_tag:
         for rx, _ in DISTINCT_EDITION_TAGS:
