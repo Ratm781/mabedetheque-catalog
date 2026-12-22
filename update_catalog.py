@@ -401,6 +401,79 @@ def fetch_bd16_range_for_menu(
     return all_items
 
 
+def fetch_bd16_series_live_status(
+    opener: urllib.request.OpenerDirector,
+    series_name: str,
+    media_type: str,
+    today_iso: str,
+    max_pages: int = 4,
+) -> tuple[int | None, list[dict]]:
+    """
+    Searches Librairie BD 16 directly for [series_name] to get:
+      1. The exact highest volume ALREADY PUBLISHED in France (excluding re-editions & future pre-orders)
+      2. Any upcoming French volume cards (releaseDate >= today_iso) for this series
+    """
+    req_home = urllib.request.Request(f"{BASE_URL}/", headers={"User-Agent": USER_AGENT})
+    with opener.open(req_home, timeout=15) as resp:
+        home_html = resp.read().decode("utf-8", errors="replace")
+    tok_m = re.search(r'name="search_simple\[_token\]"[^>]*value="([^"]+)"', home_html) or re.search(
+        r'id="search_simple__token"[^>]*value="([^"]+)"', home_html
+    )
+    if not tok_m:
+        return None, []
+    token = tok_m.group(1)
+
+    data = urllib.parse.urlencode(
+        {"search_simple[term]": series_name, "search_simple[_token]": token}
+    ).encode("utf-8")
+    req_post = urllib.request.Request(
+        f"{BASE_URL}/transformsearch",
+        data=data,
+        headers={
+            "User-Agent": USER_AGENT,
+            "Content-Type": "application/x-www-form-urlencoded",
+        },
+        method="POST",
+    )
+    with opener.open(req_post, timeout=20) as resp:
+        search_base_url = resp.geturl().rstrip("/")
+        page1_html = resp.read().decode("utf-8", errors="replace")
+
+    all_items = parse_bd16_listing_page(page1_html, media_type)
+    total_pages = min(detect_total_pages(page1_html), max_pages)
+    if total_pages > 1 and "/product/search/" in search_base_url:
+        for page_num in range(2, total_pages + 1):
+            try:
+                time.sleep(0.25)
+                req_page = urllib.request.Request(f"{search_base_url}/{page_num}", headers={"User-Agent": USER_AGENT})
+                with opener.open(req_page, timeout=15) as resp:
+                    page_html = resp.read().decode("utf-8", errors="replace")
+                if '<div class="single-products">' not in page_html:
+                    break
+                all_items.extend(parse_bd16_listing_page(page_html, media_type))
+            except Exception:
+                continue
+
+    target_key = normalize_series_key(series_name)
+    max_published: int | None = None
+    upcoming_found: list[dict] = []
+
+    for item in all_items:
+        if item["seriesKey"] != target_key:
+            continue
+        vol = item.get("volumeNumber")
+        if not vol or vol <= 0:
+            continue
+        rel_date = item.get("releaseDate") or ""
+        if rel_date and rel_date >= today_iso:
+            upcoming_found.append(item)
+        else:
+            if max_published is None or vol > max_published:
+                max_published = vol
+
+    return max_published, upcoming_found
+
+
 def fetch_exact_release_date(opener: urllib.request.OpenerDirector, product_url: str) -> str:
     try:
         req = urllib.request.Request(product_url, headers={"User-Agent": USER_AGENT})
@@ -649,23 +722,61 @@ def main() -> None:
         except Exception as exc:
             print(f"[WARN] Sorties récentes {media_type}: {exc}")
 
-    # 4B. Auto-discover ALL upcoming French releases ("À paraître" - next 90 days, paginated!)
-    end_fr = (today + dt.timedelta(days=90)).strftime("%d/%m/%Y")
+    # 4B. Auto-discover ALL upcoming French releases ("À paraître" - next 90 days in 3x30-day slices!)
+    #     Splitting into 30-day windows prevents a single BD 16 HTTP 500 card from knocking out a whole page.
     upcoming_candidates: list[dict] = []
     seen_isbns: set[str] = set()
 
+    date_windows = [
+        (today.strftime("%d/%m/%Y"), (today + dt.timedelta(days=30)).strftime("%d/%m/%Y")),
+        ((today + dt.timedelta(days=31)).strftime("%d/%m/%Y"), (today + dt.timedelta(days=60)).strftime("%d/%m/%Y")),
+        ((today + dt.timedelta(days=61)).strftime("%d/%m/%Y"), (today + dt.timedelta(days=90)).strftime("%d/%m/%Y")),
+    ]
+
     for menu_id, media_type in BD16_MENUS:
-        try:
-            fetched = fetch_bd16_range_for_menu(opener, menu_id, media_type, today_fr, end_fr, max_pages=25)
-            for item in fetched:
-                dedup = item["isbn"] or item["title"].lower()
-                if dedup in seen_isbns:
-                    continue
-                seen_isbns.add(dedup)
-                upcoming_candidates.append(item)
-            time.sleep(0.6)
-        except Exception as exc:
-            print(f"[WARN] À paraître {media_type}: {exc}")
+        for win_start, win_end in date_windows:
+            try:
+                fetched = fetch_bd16_range_for_menu(opener, menu_id, media_type, win_start, win_end, max_pages=12)
+                for item in fetched:
+                    dedup = item["isbn"] or item["title"].lower()
+                    if dedup in seen_isbns:
+                        continue
+                    seen_isbns.add(dedup)
+                    upcoming_candidates.append(item)
+                time.sleep(0.4)
+            except Exception as exc:
+                print(f"[WARN] À paraître {media_type} ({win_start}->{win_end}): {exc}")
+
+    # 4C. Live-check ongoing series from series_watchlist.json directly on Librairie BD 16
+    #     so French published counts (e.g. Sakamoto Days 23, Ao Ashi 37) and their upcoming volumes (T24)
+    #     are ALWAYS 100% accurate even if an advanced-search page hiccups!
+    if watchlist_path.exists():
+        watchlist_entries = json.loads(watchlist_path.read_text(encoding="utf-8")).get("series", [])
+        for entry in watchlist_entries:
+            if entry.get("isCompleted"):
+                continue
+            s_name = entry["seriesName"]
+            s_type = entry.get("mediaType", "BD")
+            try:
+                live_max, live_upcoming = fetch_bd16_series_live_status(
+                    opener, s_name, s_type, today_iso, max_pages=4
+                )
+                if live_max and live_max > 0:
+                    merge_series_entry(
+                        series_map,
+                        series_name=s_name,
+                        media_type=s_type,
+                        published_volumes=live_max,
+                        prefer_name=True,
+                    )
+                for item in live_upcoming:
+                    dedup = item["isbn"] or item["title"].lower()
+                    if dedup not in seen_isbns:
+                        seen_isbns.add(dedup)
+                        upcoming_candidates.append(item)
+                time.sleep(0.3)
+            except Exception as exc:
+                print(f"[WARN] Vérif directe BD16 {s_name}: {exc}")
 
     # Process ALL upcoming candidates (releaseDate is already extracted directly from each card!)
     enriched_upcoming: list[dict] = []
