@@ -66,7 +66,15 @@ REEDITION_PATTERNS = [
 
 
 def strip_accents_lower(text: str) -> str:
-    nfkd = unicodedata.normalize("NFKD", text.lower())
+    expanded = (
+        (text or "")
+        .replace("œ", "oe")
+        .replace("Œ", "oe")
+        .replace("æ", "ae")
+        .replace("Æ", "ae")
+        .replace("ß", "ss")
+    )
+    nfkd = unicodedata.normalize("NFKD", expanded.lower())
     return "".join(ch for ch in nfkd if not unicodedata.combining(ch))
 
 
@@ -590,9 +598,17 @@ def fetch_youtube_description_reviews(ssl_ctx: ssl.SSLContext) -> list[dict]:
 
 def merge_video_reviews(existing_list: list[dict], incoming_list: list[dict]) -> list[dict]:
     """
-    Keeps EVERY distinct video (and distinct timestamp within a video) for each album/series,
-    while avoiding duplicate generic timestamp=0 entries when a precise timestamp already exists.
+    Cleans, normalizes, enriches ISBNs, and deduplicates video reviews to 1 entry per (video, work)
+    using `clean_video_reviews.clean_reviews` so nightly syncs stay coherent and noise-free.
     """
+    try:
+        from clean_video_reviews import clean_reviews
+
+        cleaned, _stats = clean_reviews(existing_list + incoming_list)
+        return cleaned
+    except Exception:
+        pass
+
     precise_pairs: set[tuple[str, str]] = set()
     for item in existing_list + incoming_list:
         vid = (item.get("videoId") or "").strip()
@@ -607,23 +623,24 @@ def merge_video_reviews(existing_list: list[dict], incoming_list: list[dict]) ->
         ts = int(item.get("timestampSeconds", 0))
         if not vid or not ident:
             continue
-        # Skip generic t=0 entry if we already have at least one precise timestamp for (vid, ident)
         if ts == 0 and (vid, ident) in precise_pairs:
             continue
 
-        k = (vid, ident, ts)
-        by_key[k] = {
-            "channelName": (item.get("channelName") or "Librairie BD 16").strip(),
-            "videoId": vid,
-            "videoTitle": (item.get("videoTitle") or "").strip(),
-            "videoDate": (item.get("videoDate") or "").strip(),
-            "timestampSeconds": ts,
-            "timestampLabel": (item.get("timestampLabel") or "").strip(),
-            "isbn": (item.get("isbn") or "").strip(),
-            "seriesKey": (item.get("seriesKey") or normalize_series_key(item.get("bookTitle", ""))).strip(),
-            "bookTitle": (item.get("bookTitle") or "").strip(),
-            "context": (item.get("context") or "Chronique Librairie BD 16").strip(),
-        }
+        k = (vid, ident)
+        prev = by_key.get(k)
+        if prev is None or (prev["timestampSeconds"] == 0 and ts > 0):
+            by_key[k] = {
+                "channelName": (item.get("channelName") or "Librairie BD 16").strip(),
+                "videoId": vid,
+                "videoTitle": (item.get("videoTitle") or "").strip(),
+                "videoDate": (item.get("videoDate") or "").strip(),
+                "timestampSeconds": ts,
+                "timestampLabel": (item.get("timestampLabel") or "").strip(),
+                "isbn": (item.get("isbn") or "").strip(),
+                "seriesKey": (item.get("seriesKey") or normalize_series_key(item.get("bookTitle", ""))).strip(),
+                "bookTitle": (item.get("bookTitle") or "").strip(),
+                "context": (item.get("context") or "Chronique Librairie BD 16").strip(),
+            }
     return sorted(by_key.values(), key=lambda x: (x["videoDate"], x["videoId"], -x["timestampSeconds"]), reverse=True)
 
 
