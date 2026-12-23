@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T00:37:41Z",
+  "generatedAt": "2026-12-23T08:25:21Z",
   "sourceLabel": "Catalogue auto Ma Bédéthèque FR (BD 16 + YouTube)",
   "series": [
     {
@@ -249,6 +249,13 @@
       "isCompleted": true
     },
     {
+      "seriesKey": "alice in borderland perfect edition",
+      "seriesName": "Alice in borderland - Perfect Edition",
+      "mediaType": "BD",
+      "publishedVolumes": 2,
+      "isCompleted": false
+    },
+    {
       "seriesKey": "alix origines",
       "seriesName": "Alix origines",
       "mediaType": "BD",
@@ -428,6 +435,13 @@
       "seriesName": "Au grand air",
       "mediaType": "MANGA",
       "publishedVolumes": 15,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "avatar le dernier maitre de l air",
+      "seriesName": "Avatar, le dernier maitre de l'air",
+      "mediaType": "MANGA",
+      "publishedVolumes": 3,
       "isCompleted": false
     },
     {
@@ -695,6 +709,13 @@
       "mediaType": "MANGA",
       "publishedVolumes": 74,
       "isCompleted": true
+    },
+    {
+      "seriesKey": "bleach deluxe",
+      "seriesName": "Bleach - Deluxe",
+      "mediaType": "MANGA",
+      "publishedVolumes": 2,
+      "isCompleted": false
     },
     {
       "seriesKey": "block out",
@@ -1285,6 +1306,13 @@
       "isCompleted": true
     },
     {
+      "seriesKey": "dragon ball freezer full color",
+      "seriesName": "Dragon ball - Freezer - Full Color",
+      "mediaType": "MANGA",
+      "publishedVolumes": 3,
+      "isCompleted": false
+    },
+    {
       "seriesKey": "dragon quest the adventure of dai",
       "seriesName": "Dragon Quest - The Adventure of Dai",
       "mediaType": "MANGA",
@@ -1409,6 +1437,13 @@
       "mediaType": "MANGA",
       "publishedVolumes": 34,
       "isCompleted": true
+    },
+    {
+      "seriesKey": "enfer et paradis perfect edition",
+      "seriesName": "Enfer et paradis - Perfect Edition",
+      "mediaType": "COMICS",
+      "publishedVolumes": 1,
+      "isCompleted": false
     },
     {
       "seriesKey": "erased",
@@ -1822,6 +1857,13 @@
       "mediaType": "MANGA",
       "publishedVolumes": 45,
       "isCompleted": true
+    },
+    {
+      "seriesKey": "hanma baki hanma baki perfect edition",
+      "seriesName": "Hanma baki - Hanma baki - Perfect Edition",
+      "mediaType": "MANGA",
+      "publishedVolumes": 19,
+      "isCompleted": false
     },
     {
       "seriesKey": "happiness",
@@ -2335,6 +2377,13 @@
       "isCompleted": false
     },
     {
+      "seriesKey": "junjo romantica",
+      "seriesName": "Junjo romantica",
+      "mediaType": "MANGA",
+      "publishedVolumes": 29,
+      "isCompleted": false
+    },
+    {
       "seriesKey": "jupiter s legacy",
       "seriesName": "Jupiter's legacy",
       "mediaType": "COMICS",
@@ -2517,6 +2566,13 @@
       "isCompleted": false
     },
     {
+      "seriesKey": "kingdom edition deluxe",
+      "seriesName": "Kingdom edition - Deluxe",
+      "mediaType": "MANGA",
+      "publishedVolumes": 10,
+      "isCompleted": false
+    },
+    {
       "seriesKey": "kirio fanclub",
       "seriesName": "Kirio fanclub",
       "mediaType": "MANGA",
@@ -2557,6 +2613,13 @@
       "mediaType": "MANGA",
       "publishedVolumes": 17,
       "isCompleted": true
+    },
+    {
+      "seriesKey": "kore kaite shine",
+      "seriesName": "Kore kaite shine",
+      "mediaType": "MANGA",
+      "publishedVolumes": 8,
+      "isCompleted": false
     },
     {
       "seriesKey": "kubo won t let me be invisible",
@@ -2633,6 +2696,13 @@
       "seriesName": "L'ecole des pouvoirs secrets",
       "mediaType": "BD",
       "publishedVolumes": 4,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "l habitant de l infini nouvelle edition",
+      "seriesName": "L'Habitant de l'Infini - Nouvelle Édition",
+      "mediaType": "MANGA",
+      "publishedVolumes": 14,
       "isCompleted": false
     },
     {
@@ -2906,6 +2976,20 @@
       "seriesName": "Les 7 chevaliers du royaume des marronniers",
       "mediaType": "MANGA",
       "publishedVolumes": 7,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "les affames du crepuscule",
+      "seriesName": "Les affames du crepuscule",
+      "mediaType": "BD",
+      "publishedVolumes": 2,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "les affames du crepuscule affames du crepuscule fourreau",
+      "seriesName": "Les affames du crepuscule - Affames du crepuscule - Fourreau",
+      "mediaType": "BD",
+      "publishedVolumes": 1,
       "isCompleted": false
     },
     {
@@ -4435,6 +4519,13 @@
       "isCompleted": false
     },
     {
+      "seriesKey": "satsuma",
+      "seriesName": "Satsuma",
+      "mediaType": "MANGA",
+      "publishedVolumes": 1,
+      "isCompleted": false
+    },
+    {
       "seriesKey": "school live",
       "seriesName": "School-Live!",
       "mediaType": "MANGA",
@@ -4659,6 +4750,13 @@
       "isCompleted": true
     },
     {
+      "seriesKey": "slam dunk deluxe",
+      "seriesName": "Slam dunk - Deluxe",
+      "mediaType": "MANGA",
+      "publishedVolumes": 17,
+      "isCompleted": false
+    },
+    {
       "seriesKey": "smile",
       "seriesName": "Smile!",
       "mediaType": "MANGA",
@@ -4677,6 +4775,13 @@
       "seriesName": "Snoopy & les peanuts",
       "mediaType": "BD",
       "publishedVolumes": 2,
+      "isCompleted": false
+    },
+    {
+      "seriesKey": "sol",
+      "seriesName": "Sol",
+      "mediaType": "BD",
+      "publishedVolumes": 1,
       "isCompleted": false
     },
     {
@@ -4736,6 +4841,13 @@
       "isCompleted": true
     },
     {
+      "seriesKey": "soul eater perfect edition",
+      "seriesName": "Soul eater - Perfect Edition",
+      "mediaType": "MANGA",
+      "publishedVolumes": 16,
+      "isCompleted": false
+    },
+    {
       "seriesKey": "sounds of vinyl",
       "seriesName": "Sounds of vinyl",
       "mediaType": "MANGA",
@@ -4788,7 +4900,7 @@
       "seriesKey": "spy x family",
       "seriesName": "Spy x Family",
       "mediaType": "MANGA",
-      "publishedVolumes": 15,
+      "publishedVolumes": 17,
       "isCompleted": false
     },
     {
@@ -5387,6 +5499,13 @@
       "isCompleted": false
     },
     {
+      "seriesKey": "trigun maximum perfect edition",
+      "seriesName": "Trigun maximum - Perfect Edition",
+      "mediaType": "BD",
+      "publishedVolumes": 4,
+      "isCompleted": false
+    },
+    {
       "seriesKey": "trillion game",
       "seriesName": "Trillion game",
       "mediaType": "MANGA",
@@ -5758,6 +5877,13 @@
       "isCompleted": false
     },
     {
+      "seriesKey": "wynd nouvelle edition",
+      "seriesName": "Wynd - Nouvelle Édition",
+      "mediaType": "COMICS",
+      "publishedVolumes": 2,
+      "isCompleted": false
+    },
+    {
       "seriesKey": "x factor par peter david",
       "seriesName": "X-factor par peter david",
       "mediaType": "COMICS",
@@ -5991,32 +6117,6 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791040809234/alphonse-et-frannie"
     },
     {
-      "seriesKey": "ange leca",
-      "seriesName": "Ange leca",
-      "volumeNumber": 3,
-      "title": "Ange leca - T03 - Ange leca - Vol. 03 - Histoire complete - Le cercle d'oz",
-      "authors": "Lepointe/ropert",
-      "publisher": "Bamboo",
-      "mediaType": "BD",
-      "releaseDate": "2027-01-06",
-      "isbn": "9791041118465",
-      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791041118465",
-      "bd16Url": "https://www.librairiebd16.fr/product/show/9791041118465/ange-leca-t03-ange-leca-vol-03-histoire-complete-le-cercle-doz"
-    },
-    {
-      "seriesKey": "ange leca",
-      "seriesName": "Ange leca",
-      "volumeNumber": 3,
-      "title": "Ange leca - T03 - Ange leca - V03 - Editon toilee - Le cercle d'oz",
-      "authors": "Lepointe/ropert",
-      "publisher": "Bamboo",
-      "mediaType": "BD",
-      "releaseDate": "2027-01-06",
-      "isbn": "9791041123995",
-      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791041123995",
-      "bd16Url": "https://www.librairiebd16.fr/product/show/9791041123995/ange-leca-t03-ange-leca-v03-editon-toilee-le-cercle-doz"
-    },
-    {
       "seriesKey": "avengers de jonathan hickman collection",
       "seriesName": "Avengers de jonathan hickman collection",
       "volumeNumber": 4,
@@ -6160,6 +6260,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782344065754/deux-soeurs-et-un-fusil"
     },
     {
+      "seriesKey": "dragon ball freezer full color",
+      "seriesName": "Dragon ball - Freezer - Full Color",
+      "volumeNumber": 4,
+      "title": "Dragon ball - Full color - Freezer - Tome 04",
+      "authors": "Toriyama Akira",
+      "publisher": "Glenat",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-01-06",
+      "isbn": "9782344076637",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782344076637",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782344076637/dragon-ball-full-color-freezer-tome-04"
+    },
+    {
       "seriesKey": "elsie rentre a la maison",
       "seriesName": "Elsie rentre a la maison",
       "volumeNumber": null,
@@ -6262,6 +6375,19 @@
       "isbn": "9782203312388",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782203312388",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782203312388/lecole-des-pouvoirs-secrets-vol05-le-labyrinthe-magique"
+    },
+    {
+      "seriesKey": "l habitant de l infini nouvelle edition",
+      "seriesName": "L'habitant de l'infini - Nouvelle Édition",
+      "volumeNumber": 15,
+      "title": "L'habitant de l'infini - Vol15 - Nouvelle edition",
+      "authors": "Samura",
+      "publisher": "Casterman",
+      "mediaType": "BD",
+      "releaseDate": "2027-01-06",
+      "isbn": "9782203273429",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782203273429",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782203273429/lhabitant-de-linfini-vol15-nouvelle-edition"
     },
     {
       "seriesKey": "la voix des cimes",
@@ -6385,7 +6511,7 @@
       "seriesName": "Les enquetes de violette",
       "volumeNumber": 1,
       "title": "Les enquetes de violette - Tome 01 - Top humour",
-      "authors": "Laurel/neidhardt",
+      "authors": "Neidhardt/laurel",
       "publisher": "Bamboo",
       "mediaType": "BD",
       "releaseDate": "2027-01-06",
@@ -7525,6 +7651,32 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782808702638/yano-une-vie-ordinaire-tome-7"
     },
     {
+      "seriesKey": "ange leca",
+      "seriesName": "Ange leca",
+      "volumeNumber": 3,
+      "title": "Ange leca - T03 - Ange leca - Vol. 03 - Histoire complete - Le cercle d'oz",
+      "authors": "Lepointe/ropert",
+      "publisher": "Bamboo",
+      "mediaType": "BD",
+      "releaseDate": "2027-01-13",
+      "isbn": "9791041118465",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791041118465",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791041118465/ange-leca-t03-ange-leca-vol-03-histoire-complete-le-cercle-doz"
+    },
+    {
+      "seriesKey": "ange leca",
+      "seriesName": "Ange leca",
+      "volumeNumber": 3,
+      "title": "Ange leca - T03 - Ange leca - V03 - Editon toilee - Le cercle d'oz",
+      "authors": "Lepointe/ropert",
+      "publisher": "Bamboo",
+      "mediaType": "BD",
+      "releaseDate": "2027-01-13",
+      "isbn": "9791041123995",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791041123995",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791041123995/ange-leca-t03-ange-leca-v03-editon-toilee-le-cercle-doz"
+    },
+    {
       "seriesKey": "animaux marins en bd les les animaux marins en bd",
       "seriesName": "Animaux marins en bd (les) - Les animaux marins en bd",
       "volumeNumber": 9,
@@ -8279,6 +8431,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791032411889/petits-bonheurs-cosy-crime"
     },
     {
+      "seriesKey": "soul eater perfect edition",
+      "seriesName": "Soul eater - Perfect Edition",
+      "volumeNumber": 17,
+      "title": "Soul eater perfect edition - Tome 17",
+      "authors": "Ohkubo Atsushi",
+      "publisher": "Kurokawa",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-01-14",
+      "isbn": "9782380716177",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782380716177",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782380716177/soul-eater-perfect-edition-tome-17"
+    },
+    {
       "seriesKey": "strand",
       "seriesName": "Strand",
       "volumeNumber": 3,
@@ -8394,6 +8559,19 @@
       "isbn": "9782808516273",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782808516273",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782808516273/lile-de-minuit-tome-3-ceux-du-phare"
+    },
+    {
+      "seriesKey": "la rose la plus rouge s epanouit nouvelle edition",
+      "seriesName": "La rose la plus rouge s'epanouit - Nouvelle Édition",
+      "volumeNumber": null,
+      "title": "La rose la plus rouge s'epanouit - Nouvelle edition",
+      "authors": "Stromquist Liv",
+      "publisher": "Rackham",
+      "mediaType": "COMICS",
+      "releaseDate": "2027-01-15",
+      "isbn": "9782878272635",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782878272635",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782878272635/la-rose-la-plus-rouge-sepanouit-nouvelle-edition"
     },
     {
       "seriesKey": "mobile suit z gundam define",
@@ -8576,6 +8754,19 @@
       "isbn": "9782203312463",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782203312463",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782203312463/elvis-a-la-maisonblanche"
+    },
+    {
+      "seriesKey": "enfer et paradis perfect edition",
+      "seriesName": "Enfer et paradis - Perfect Edition",
+      "volumeNumber": 2,
+      "title": "Enfer et paradis perfect edition T02",
+      "authors": "Oh! Great",
+      "publisher": "Panini",
+      "mediaType": "COMICS",
+      "releaseDate": "2027-01-20",
+      "isbn": "9791070250365",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791070250365",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791070250365/enfer-et-paradis-perfect-edition-t02"
     },
     {
       "seriesKey": "hawkeye by fraction aja",
@@ -8797,6 +8988,32 @@
       "isbn": "9782344079072",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782344079072",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782344079072/rien-ne-va-plus-chez-les-cigognes"
+    },
+    {
+      "seriesKey": "secret wars la fin des temps couverture fatalis nouvelle edition",
+      "seriesName": "Secret wars : la fin des temps ( ) - Couverture fatalis - Nouvelle Édition",
+      "volumeNumber": null,
+      "title": "Secret wars : la fin des temps (nouvelle edition) - Couverture fatalis",
+      "authors": "Hickman/ribic",
+      "publisher": "Panini",
+      "mediaType": "COMICS",
+      "releaseDate": "2027-01-20",
+      "isbn": "9791070260166",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791070260166",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791070260166/secret-wars-la-fin-des-temps-nouvelle-edition-couverture-fatalis"
+    },
+    {
+      "seriesKey": "secret wars la fin des temps nouvelle edition",
+      "seriesName": "Secret wars : la fin des temps ( ) - Nouvelle Édition",
+      "volumeNumber": null,
+      "title": "Secret wars : la fin des temps (nouvelle edition)",
+      "authors": "Hickman/ribic",
+      "publisher": "Panini",
+      "mediaType": "COMICS",
+      "releaseDate": "2027-01-20",
+      "isbn": "9791039141697",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791039141697",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791039141697/secret-wars-la-fin-des-temps-nouvelle-edition"
     },
     {
       "seriesKey": "star wars thrawn codif provisoire",
@@ -9306,6 +9523,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782808702997/le-bouquiniste-tome-2"
     },
     {
+      "seriesKey": "le maitre d armes nouvelle edition",
+      "seriesName": "Le maitre d'armes - Nouvelle Édition",
+      "volumeNumber": null,
+      "title": "Le maitre d'armes - Nouvelle edition",
+      "authors": "Parnotte/dorison",
+      "publisher": "Dargaud",
+      "mediaType": "BD",
+      "releaseDate": "2027-01-22",
+      "isbn": "9782505144922",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782505144922",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782505144922/le-maitre-darmes-nouvelle-edition"
+    },
+    {
       "seriesKey": "le proces laramie",
       "seriesName": "Le proces laramie",
       "volumeNumber": null,
@@ -9356,6 +9586,19 @@
       "isbn": "9782505197089",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782505197089",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782505197089/real-tome-17"
+    },
+    {
+      "seriesKey": "slam dunk deluxe",
+      "seriesName": "Slam dunk - Deluxe",
+      "volumeNumber": 18,
+      "title": "Slam dunk deluxe - Tome 18",
+      "authors": "Takehiko Inoue",
+      "publisher": "Kana",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-01-22",
+      "isbn": "9782505143321",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782505143321",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782505143321/slam-dunk-deluxe-tome-18"
     },
     {
       "seriesKey": "tanis",
@@ -9473,6 +9716,19 @@
       "isbn": "9791070262436",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791070262436",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791070262436/alien-vs-captain-america-larme-parfaite"
+    },
+    {
+      "seriesKey": "angel heart perfect edition",
+      "seriesName": "Angel heart - Perfect Edition",
+      "volumeNumber": 1,
+      "title": "Angel heart perfect edition T01",
+      "authors": "Hojo Tsukasa",
+      "publisher": "Panini",
+      "mediaType": "COMICS",
+      "releaseDate": "2027-01-27",
+      "isbn": "9791070250761",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791070250761",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791070250761/angel-heart-perfect-edition-t01"
     },
     {
       "seriesKey": "blue period",
@@ -10474,6 +10730,19 @@
       "isbn": "9782344077948",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782344077948",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782344077948/black-sheep-paranormal-intelligence-unit-tome-01"
+    },
+    {
+      "seriesKey": "bleach deluxe",
+      "seriesName": "Bleach - Deluxe",
+      "volumeNumber": 3,
+      "title": "Bleach deluxe - Tome 03",
+      "authors": "Kubo Tite",
+      "publisher": "Glenat",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-03",
+      "isbn": "9782344074305",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782344074305",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782344074305/bleach-deluxe-tome-03"
     },
     {
       "seriesKey": "c etait mon projet 2017 2027 dix ans de dessins de presse",
@@ -11724,6 +11993,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782413082873/tomozakikun-est-un-loser-t06-bottomtier-character-tomozaki"
     },
     {
+      "seriesKey": "trigun maximum perfect edition",
+      "seriesName": "Trigun maximum - Perfect Edition",
+      "volumeNumber": 5,
+      "title": "Trigun maximum perfect edition T05",
+      "authors": "Nightow Yasuhiro",
+      "publisher": "Delcourt",
+      "mediaType": "BD",
+      "releaseDate": "2027-02-04",
+      "isbn": "9782413083993",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782413083993",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782413083993/trigun-maximum-perfect-edition-t05"
+    },
+    {
       "seriesKey": "wallflower",
       "seriesName": "Wallflower",
       "volumeNumber": null,
@@ -11971,6 +12253,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782808221283/winters-bone"
     },
     {
+      "seriesKey": "wynd nouvelle edition",
+      "seriesName": "Wynd - Nouvelle Édition",
+      "volumeNumber": 3,
+      "title": "Wynd - Nouvelle edition T3 - Le pouvoir du sang",
+      "authors": "Tynion Iv/dialynas",
+      "publisher": "Urban Comics",
+      "mediaType": "COMICS",
+      "releaseDate": "2027-02-05",
+      "isbn": "9791026823759",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791026823759",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791026823759/wynd-nouvelle-edition-t3-le-pouvoir-du-sang"
+    },
+    {
       "seriesKey": "young ladies don t play fighting games",
       "seriesName": "Young ladies don't play fighting games",
       "volumeNumber": 9,
@@ -11982,6 +12277,32 @@
       "isbn": "9782808701181",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782808701181",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782808701181/young-ladies-dont-play-fighting-games-tome-9"
+    },
+    {
+      "seriesKey": "kingdom edition deluxe",
+      "seriesName": "Kingdom edition - Deluxe",
+      "volumeNumber": 11,
+      "title": "Kingdom - Deluxe edition - Tome 11",
+      "authors": "Hara Yasuhisa",
+      "publisher": "Meian",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-09",
+      "isbn": "9782385037147",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782385037147",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782385037147/kingdom-deluxe-edition-tome-11"
+    },
+    {
+      "seriesKey": "kingdom edition deluxe",
+      "seriesName": "Kingdom edition - Deluxe",
+      "volumeNumber": 12,
+      "title": "Kingdom - Deluxe edition - Tome 12",
+      "authors": "Hara Yasuhisa",
+      "publisher": "Meian",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-09",
+      "isbn": "9782385037154",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782385037154",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782385037154/kingdom-deluxe-edition-tome-12"
     },
     {
       "seriesKey": "le 9 aout tu me devoreras",
@@ -12307,6 +12628,32 @@
       "isbn": "9791042016104",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791042016104",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791042016104/en-selle-sakamichi-tome-18"
+    },
+    {
+      "seriesKey": "helleborus",
+      "seriesName": "Helleborus",
+      "volumeNumber": null,
+      "title": "Helleborus",
+      "authors": "Fontanili Marco",
+      "publisher": "Komics Initiati",
+      "mediaType": "COMICS",
+      "releaseDate": "2027-02-11",
+      "isbn": "9782386031083",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782386031083",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782386031083/helleborus"
+    },
+    {
+      "seriesKey": "home run tentacules",
+      "seriesName": "Home run & tentacules",
+      "volumeNumber": null,
+      "title": "Home run & tentacules",
+      "authors": "Stokoe/smith",
+      "publisher": "Komics Initiati",
+      "mediaType": "COMICS",
+      "releaseDate": "2027-02-11",
+      "isbn": "9782386031069",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782386031069",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782386031069/home-run-et-tentacules"
     },
     {
       "seriesKey": "hytale le guide de jeu non officiel",
@@ -13297,6 +13644,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791070262672/daredevil-lhomme-sans-peur"
     },
     {
+      "seriesKey": "enfer et paradis perfect edition",
+      "seriesName": "Enfer et paradis - Perfect Edition",
+      "volumeNumber": 3,
+      "title": "Enfer et paradis perfect edition T03",
+      "authors": "Oh! Great",
+      "publisher": "Panini",
+      "mediaType": "COMICS",
+      "releaseDate": "2027-02-24",
+      "isbn": "9791070250631",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791070250631",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791070250631/enfer-et-paradis-perfect-edition-t03"
+    },
+    {
       "seriesKey": "fleaux les filles de borr",
       "seriesName": "Fleaux - Les filles de borr",
       "volumeNumber": 1,
@@ -13360,6 +13720,19 @@
       "isbn": "9782385613143",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782385613143",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782385613143/kleos-t1-hellas"
+    },
+    {
+      "seriesKey": "kore kaite shine",
+      "seriesName": "Kore kaite shine",
+      "volumeNumber": 9,
+      "title": "Kore kaite shine T09",
+      "authors": "Toyoda Minoru",
+      "publisher": "Panini",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-24",
+      "isbn": "9791070250686",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791070250686",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791070250686/kore-kaite-shine-t09"
     },
     {
       "seriesKey": "la folle matinee de valentin lapin",
@@ -13479,6 +13852,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791070262719/star-wars-galaxys-edge-echoes-of-the-empire"
     },
     {
+      "seriesKey": "star wars episode iv un nouvel espoir nouvelle edition",
+      "seriesName": "Star wars episode iv : un nouvel espoir ( ) - Nouvelle Édition",
+      "volumeNumber": null,
+      "title": "Star wars episode iv : un nouvel espoir (nouvelle edition)",
+      "authors": "Thomas/chaykin",
+      "publisher": "Panini",
+      "mediaType": "COMICS",
+      "releaseDate": "2027-02-24",
+      "isbn": "9791070264140",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791070264140",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791070264140/star-wars-episode-iv-un-nouvel-espoir-nouvelle-edition"
+    },
+    {
       "seriesKey": "star wars legendes la nouvelle republique",
       "seriesName": "Star wars legendes : la nouvelle republique",
       "volumeNumber": 5,
@@ -13544,6 +13930,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782822242783/bonne-nuit-demain"
     },
     {
+      "seriesKey": "elle n est rien qu a moi",
+      "seriesName": "Elle n'est rien qu'a moi !",
+      "volumeNumber": 9,
+      "title": "Elle n'est rien qu'a moi ! T09",
+      "authors": "Amazato Sugar",
+      "publisher": "Soleil",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-25",
+      "isbn": "9782302108837",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782302108837",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782302108837/elle-nest-rien-qua-moi-t09"
+    },
+    {
       "seriesKey": "gambling school",
       "seriesName": "Gambling school",
       "volumeNumber": 21,
@@ -13555,19 +13954,6 @@
       "isbn": "9782302110083",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782302110083",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782302110083/gambling-school-t21"
-    },
-    {
-      "seriesKey": "helleborus",
-      "seriesName": "Helleborus",
-      "volumeNumber": null,
-      "title": "Helleborus",
-      "authors": "Fontanili Marco",
-      "publisher": "Komics Initiati",
-      "mediaType": "COMICS",
-      "releaseDate": "2027-02-25",
-      "isbn": "9782386031083",
-      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782386031083",
-      "bd16Url": "https://www.librairiebd16.fr/product/show/9782386031083/helleborus"
     },
     {
       "seriesKey": "la melodie du sablier",
@@ -13739,6 +14125,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791037516121/trouver-sa-voie"
     },
     {
+      "seriesKey": "unico la petite licorne unico perfect edition",
+      "seriesName": "Unico, la petite licorne - Unico - Perfect Edition",
+      "volumeNumber": null,
+      "title": "Unico, la petite licorne - Unico - Perfect edition",
+      "authors": "Tezuka Osamu",
+      "publisher": "Soleil",
+      "mediaType": "BD",
+      "releaseDate": "2027-02-25",
+      "isbn": "9782302108899",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782302108899",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782302108899/unico-la-petite-licorne-unico-perfect-edition"
+    },
+    {
       "seriesKey": "white sky",
       "seriesName": "White sky",
       "volumeNumber": 1,
@@ -13752,6 +14151,45 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782413098614/white-sky-t01-vol01"
     },
     {
+      "seriesKey": "a gatherer s adventure in isekai",
+      "seriesName": "A gatherer's adventure in isekai",
+      "volumeNumber": 5,
+      "title": "A gatherer's adventure in isekai - Tome 05",
+      "authors": "Masuo/tomozo",
+      "publisher": "Meian",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-26",
+      "isbn": "9782385038960",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782385038960",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782385038960/a-gatherers-adventure-in-isekai-tome-05"
+    },
+    {
+      "seriesKey": "a gatherer s adventure in isekai",
+      "seriesName": "A gatherer's adventure in isekai",
+      "volumeNumber": 6,
+      "title": "A gatherer's adventure in isekai - Tome 06",
+      "authors": "Masuo/tomozo",
+      "publisher": "Meian",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-26",
+      "isbn": "9782385038977",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782385038977",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782385038977/a-gatherers-adventure-in-isekai-tome-06"
+    },
+    {
+      "seriesKey": "fauve l exorciste du louvre",
+      "seriesName": "Fauve, l'exorciste du louvre",
+      "volumeNumber": 3,
+      "title": "Fauve, l'exorciste du louvre - Tome 3",
+      "authors": "Andrade",
+      "publisher": "Vega Dupuis",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-26",
+      "isbn": "9782379509452",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782379509452",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782379509452/fauve-lexorciste-du-louvre-tome-3"
+    },
+    {
       "seriesKey": "la revolution belge",
       "seriesName": "La revolution belge",
       "volumeNumber": null,
@@ -13763,6 +14201,32 @@
       "isbn": "9782808217781",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782808217781",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782808217781/la-revolution-belge"
+    },
+    {
+      "seriesKey": "la traversee du temps roman",
+      "seriesName": "La traversee du temps - Roman",
+      "volumeNumber": null,
+      "title": "La traversee du temps - Roman",
+      "authors": "Mamoru Hosoda",
+      "publisher": "Vega Dupuis",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-26",
+      "isbn": "9782808707886",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782808707886",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782808707886/la-traversee-du-temps-roman"
+    },
+    {
+      "seriesKey": "le ballet des coeurs musashino rondo",
+      "seriesName": "Le ballet des coeurs - Musashino rondo",
+      "volumeNumber": 4,
+      "title": "Le ballet des coeurs - Musashino rondo - Tome 04",
+      "authors": "Kawachi Haruka",
+      "publisher": "Naban",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-26",
+      "isbn": "9782380601879",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782380601879",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782380601879/le-ballet-des-coeurs-musashino-rondo-tome-04"
     },
     {
       "seriesKey": "les carnets de daniel warren johnson chainkata",
@@ -13791,6 +14255,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782205211290/les-einstein"
     },
     {
+      "seriesKey": "phenomenon x paranormal crime files",
+      "seriesName": "Phenomenon x - Paranormal crime files",
+      "volumeNumber": 3,
+      "title": "Phenomenon x - Paranormal crime files - Tome 3",
+      "authors": "Nakaya Onsen",
+      "publisher": "Vega Dupuis",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-26",
+      "isbn": "9782808706308",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782808706308",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782808706308/phenomenon-x-paranormal-crime-files-tome-3"
+    },
+    {
       "seriesKey": "primus",
       "seriesName": "Primus",
       "volumeNumber": 1,
@@ -13804,6 +14281,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782205213355/primus-tome-1-primus"
     },
     {
+      "seriesKey": "red river",
+      "seriesName": "Red river",
+      "volumeNumber": 1,
+      "title": "Red river - Tome 1",
+      "authors": "Chie Shinohara",
+      "publisher": "Kana",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-26",
+      "isbn": "9782505129196",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782505129196",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782505129196/red-river-tome-1"
+    },
+    {
       "seriesKey": "retour a neverland",
       "seriesName": "Retour a neverland",
       "volumeNumber": 2,
@@ -13815,6 +14305,45 @@
       "isbn": "9791034768912",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791034768912",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791034768912/retour-a-neverland-tome-2-paradis-perdu"
+    },
+    {
+      "seriesKey": "smoking behind the supermarket with you",
+      "seriesName": "Smoking behind the supermarket with you",
+      "volumeNumber": 8,
+      "title": "Smoking behind the supermarket with you - Tome 8",
+      "authors": "Jinushi",
+      "publisher": "Kana",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-26",
+      "isbn": "9782505185185",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782505185185",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782505185185/smoking-behind-the-supermarket-with-you-tome-8"
+    },
+    {
+      "seriesKey": "tokyo cannabis",
+      "seriesName": "Tokyo cannabis",
+      "volumeNumber": 9,
+      "title": "Tokyo cannabis - Tome 9",
+      "authors": "Yuto Inai",
+      "publisher": "Kana",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-26",
+      "isbn": "9782505197607",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782505197607",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782505197607/tokyo-cannabis-tome-9"
+    },
+    {
+      "seriesKey": "whisper it in the night",
+      "seriesName": "Whisper it in the night",
+      "volumeNumber": 3,
+      "title": "Whisper it in the night - Tome 3",
+      "authors": "Yuri Nakagawa",
+      "publisher": "Kana",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-02-26",
+      "isbn": "9782505142843",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782505142843",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782505142843/whisper-it-in-the-night-tome-3"
     },
     {
       "seriesKey": "zero hour 1994 zero hour",
@@ -13960,6 +14489,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782387251534/charlies-disco"
     },
     {
+      "seriesKey": "d ici et d ailleurs",
+      "seriesName": "D'ici et d'ailleurs",
+      "volumeNumber": 1,
+      "title": "D'ici et d'ailleurs - Tome 01",
+      "authors": "Fujimi Yoiko",
+      "publisher": "Glenat",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-03",
+      "isbn": "9782344078716",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782344078716",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782344078716/dici-et-dailleurs-tome-01"
+    },
+    {
       "seriesKey": "dates chocs de l histoire les",
       "seriesName": "Dates chocs de l'histoire (les)",
       "volumeNumber": 1,
@@ -13971,6 +14513,19 @@
       "isbn": "9791041121786",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791041121786",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791041121786/dates-chocs-de-lhistoire-les-t01-5-mars-1940-histoire-complete-le-massacre-de-katyn"
+    },
+    {
+      "seriesKey": "dragon ball freezer full color",
+      "seriesName": "Dragon ball - Freezer - Full Color",
+      "volumeNumber": 5,
+      "title": "Dragon ball - Full color - Freezer - Tome 05",
+      "authors": "Toriyama Akira",
+      "publisher": "Glenat",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-03",
+      "isbn": "9782344076644",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782344076644",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782344076644/dragon-ball-full-color-freezer-tome-05"
     },
     {
       "seriesKey": "eminence in shadow the",
@@ -14012,6 +14567,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791040808305/fisura"
     },
     {
+      "seriesKey": "je t aime jusqu au bout du ciel",
+      "seriesName": "Je t'aime jusqu'au bout du ciel",
+      "volumeNumber": null,
+      "title": "Je t'aime jusqu'au bout du ciel",
+      "authors": "Hepworth/warnes",
+      "publisher": "Glenat Jeunesse",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-03",
+      "isbn": "9791026405627",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791026405627",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791026405627/je-taime-jusquau-bout-du-ciel"
+    },
+    {
       "seriesKey": "jete a l eau",
       "seriesName": "Jete a l'eau",
       "volumeNumber": null,
@@ -14023,6 +14591,19 @@
       "isbn": "9791040811367",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791040811367",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791040811367/jete-a-leau"
+    },
+    {
+      "seriesKey": "junjo romantica",
+      "seriesName": "Junjo romantica",
+      "volumeNumber": 30,
+      "title": "Junjo romantica T30",
+      "authors": "Nakamura Shungiku",
+      "publisher": "Crunchyroll",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-03",
+      "isbn": "9782820355973",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782820355973",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782820355973/junjo-romantica-t30"
     },
     {
       "seriesKey": "kiki 1er",
@@ -14088,6 +14669,19 @@
       "isbn": "9791038210943",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791038210943",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791038210943/langue-de-bois-et-bras-casses-la-politique-cetait-pas-mieux-avant-"
+    },
+    {
+      "seriesKey": "le guide de la randonnee creer son experience et progresser vers l autonomie en nature",
+      "seriesName": "Le guide de la randonnee - Creer son experience et progresser vers l'autonomie en nature",
+      "volumeNumber": null,
+      "title": "Le guide de la randonnee - Creer son experience et progresser vers l'autonomie en nature",
+      "authors": "Rosanvallon Herve",
+      "publisher": "Glenat",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-03",
+      "isbn": "9782344076170",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782344076170",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782344076170/le-guide-de-la-randonnee-creer-son-experience-et-progresser-vers-lautonomie-en-nature"
     },
     {
       "seriesKey": "les disparues de perpignan",
@@ -14194,6 +14788,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791041123827/make-a-girl-t02-make-a-girl-vol-02"
     },
     {
+      "seriesKey": "mao",
+      "seriesName": "Mao",
+      "volumeNumber": 25,
+      "title": "Mao - Tome 25",
+      "authors": "Takahashi Rumiko",
+      "publisher": "Glenat",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-03",
+      "isbn": "9782344077511",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782344077511",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782344077511/mao-tome-25"
+    },
+    {
       "seriesKey": "marvel first midnight universe n 01",
       "seriesName": "Marvel first - Midnight universe n 01",
       "volumeNumber": null,
@@ -14244,6 +14851,19 @@
       "isbn": "9791026405863",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791026405863",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791026405863/mo-et-ses-copains"
+    },
+    {
+      "seriesKey": "moments magiques coloriages cosy et feeriques",
+      "seriesName": "Moments magiques : coloriages cosy et feeriques",
+      "volumeNumber": null,
+      "title": "Moments magiques : coloriages cosy et feeriques",
+      "authors": "Tiny Daisy",
+      "publisher": "Panini",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-03",
+      "isbn": "9791070265710",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791070265710",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791070265710/moments-magiques-coloriages-cosy-et-feeriques"
     },
     {
       "seriesKey": "muppets noir",
@@ -14322,6 +14942,19 @@
       "isbn": "9791041121601",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791041121601",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791041121601/ptits-barbares-les-les-ptits-barbares-tome-01"
+    },
+    {
+      "seriesKey": "printemps cosy coloriages doux et mignons",
+      "seriesName": "Printemps cosy : coloriages doux et mignons",
+      "volumeNumber": null,
+      "title": "Printemps cosy : coloriages doux et mignons",
+      "authors": "Tiny Daisy",
+      "publisher": "Panini",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-03",
+      "isbn": "9791070265703",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791070265703",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791070265703/printemps-cosy-coloriages-doux-et-mignons"
     },
     {
       "seriesKey": "quartier n 13",
@@ -14467,6 +15100,45 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791041123841/yasei-no-last-boss-t11-yasei-no-last-boss-vol-11"
     },
     {
+      "seriesKey": "fleurs et dragons",
+      "seriesName": "Fleurs et dragons",
+      "volumeNumber": 4,
+      "title": "Fleurs et dragons T04",
+      "authors": "Machidori/agewo",
+      "publisher": "Komikku Edts",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-04",
+      "isbn": "9782372879927",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782372879927",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782372879927/fleurs-et-dragons-t04"
+    },
+    {
+      "seriesKey": "le diable s habille en papa",
+      "seriesName": "Le diable s'habille en papa",
+      "volumeNumber": 5,
+      "title": "Le diable s'habille en papa T05",
+      "authors": "Segawa",
+      "publisher": "Mana Books",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-04",
+      "isbn": "9791035510190",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791035510190",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791035510190/le-diable-shabille-en-papa-t05"
+    },
+    {
+      "seriesKey": "le royaume d orcsen",
+      "seriesName": "Le royaume d'orcsen",
+      "volumeNumber": 4,
+      "title": "Le royaume d'orcsen T04",
+      "authors": "Nogami/tarumi",
+      "publisher": "Komikku Edts",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-04",
+      "isbn": "9782372879774",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782372879774",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782372879774/le-royaume-dorcsen-t04"
+    },
+    {
       "seriesKey": "le son de la veine",
       "seriesName": "Le son de la veine",
       "volumeNumber": null,
@@ -14480,6 +15152,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791037516817/le-son-de-la-veine"
     },
     {
+      "seriesKey": "les carnets de l apothicaire enquetes a la cour",
+      "seriesName": "Les carnets de l'apothicaire - Enquetes a la cour",
+      "volumeNumber": 22,
+      "title": "Les carnets de l'apothicaire - Enquetes a la cour T22",
+      "authors": "Hyuuga/kurata",
+      "publisher": "Mana Books",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-04",
+      "isbn": "9791035510183",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791035510183",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791035510183/les-carnets-de-lapothicaire-enquetes-a-la-cour-t22"
+    },
+    {
       "seriesKey": "les terres d arran orcs et gobelins orcs et gobelins",
       "seriesName": "Les terres d'arran - Orcs et gobelins - Orcs et gobelins",
       "volumeNumber": 35,
@@ -14491,6 +15176,32 @@
       "isbn": "9782302107458",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782302107458",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782302107458/les-terres-darran-orcs-et-gobelins-orcs-et-gobelins-t35-mohork"
+    },
+    {
+      "seriesKey": "marchen crown",
+      "seriesName": "Marchen crown",
+      "volumeNumber": 1,
+      "title": "Marchen crown T01",
+      "authors": "Akasaka/kujira",
+      "publisher": "Mana Books",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-04",
+      "isbn": "9791035510169",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791035510169",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791035510169/marchen-crown-t01"
+    },
+    {
+      "seriesKey": "minuscule",
+      "seriesName": "Minuscule",
+      "volumeNumber": 14,
+      "title": "Minuscule T14",
+      "authors": "Kashiki Takuto",
+      "publisher": "Komikku Edts",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-04",
+      "isbn": "9782372879910",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782372879910",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782372879910/minuscule-t14"
     },
     {
       "seriesKey": "overdose",
@@ -14584,6 +15295,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782205217605/les-aventures-de-lapinot-tome-19-bienveillance"
     },
     {
+      "seriesKey": "les fiances de l ere taisho",
+      "seriesName": "Les fiances de l'ere taisho",
+      "volumeNumber": 4,
+      "title": "Les fiances de l'ere taisho - Tome 4",
+      "authors": "Kayukawa Suzu",
+      "publisher": "Vega Dupuis",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-05",
+      "isbn": "9782379503115",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782379503115",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782379503115/les-fiances-de-lere-taisho-tome-4"
+    },
+    {
       "seriesKey": "les merveilleuses",
       "seriesName": "Les merveilleuses",
       "volumeNumber": null,
@@ -14623,6 +15347,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782493428868/mazeworld-le-monde-du-labyrinthe"
     },
     {
+      "seriesKey": "mobile suit gundam the origin",
+      "seriesName": "Mobile suit gundam - The origin",
+      "volumeNumber": 11,
+      "title": "Mobile suit gundam - The origin - Tome 11",
+      "authors": "Yasuhiko",
+      "publisher": "Vega Dupuis",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-05",
+      "isbn": "9782379506529",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782379506529",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782379506529/mobile-suit-gundam-the-origin-tome-11"
+    },
+    {
       "seriesKey": "nightwing prime",
       "seriesName": "Nightwing prime",
       "volumeNumber": 1,
@@ -14634,6 +15371,45 @@
       "isbn": "9791026855996",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791026855996",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791026855996/nightwing-prime-tome-1"
+    },
+    {
+      "seriesKey": "primal gods in ancient times",
+      "seriesName": "Primal gods in ancient times",
+      "volumeNumber": 9,
+      "title": "Primal gods in ancient times - Tome 9",
+      "authors": "Tsurubuchi",
+      "publisher": "Vega Dupuis",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-05",
+      "isbn": "9782808706360",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782808706360",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782808706360/primal-gods-in-ancient-times-tome-9"
+    },
+    {
+      "seriesKey": "quatre freres pour moi",
+      "seriesName": "Quatre freres pour moi !",
+      "volumeNumber": 15,
+      "title": "Quatre freres pour moi ! - Tome 15",
+      "authors": "Akira Ozaki",
+      "publisher": "Kana",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-05",
+      "isbn": "9782505197362",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782505197362",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782505197362/quatre-freres-pour-moi-tome-15"
+    },
+    {
+      "seriesKey": "shy",
+      "seriesName": "Shy",
+      "volumeNumber": 32,
+      "title": "Shy - Tome 32",
+      "authors": "Bukimi Miki",
+      "publisher": "Kana",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-05",
+      "isbn": "9782505196990",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782505196990",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782505196990/shy-tome-32"
     },
     {
       "seriesKey": "spirou collection",
@@ -14660,6 +15436,32 @@
       "isbn": "9782808521376",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782808521376",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782808521376/spirou-collection-tome-1-la-naissance-de-spirou"
+    },
+    {
+      "seriesKey": "star next to me",
+      "seriesName": "Star next to me",
+      "volumeNumber": 1,
+      "title": "Star next to me - Tome 1",
+      "authors": "Ammitsu",
+      "publisher": "Kana",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-05",
+      "isbn": "9782505170617",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782505170617",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782505170617/star-next-to-me-tome-1"
+    },
+    {
+      "seriesKey": "vita sexualis",
+      "seriesName": "Vita sexualis",
+      "volumeNumber": null,
+      "title": "Vita sexualis",
+      "authors": "Kuniyasu",
+      "publisher": "Vega Dupuis",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-05",
+      "isbn": "9782808708043",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782808708043",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782808708043/vita-sexualis"
     },
     {
       "seriesKey": "1 2 3 noisettes un livre a compter et recompter sans compter",
@@ -14870,6 +15672,45 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782344074077/skara-chasseuse-de-monstres-tome-04-teluri"
     },
     {
+      "seriesKey": "008 apprenti espion",
+      "seriesName": "008 : apprenti espion",
+      "volumeNumber": 25,
+      "title": "008 : apprenti espion - Tome 25",
+      "authors": "Matsuena Shun",
+      "publisher": "Kurokawa",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-11",
+      "isbn": "9791042023836",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791042023836",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791042023836/008-apprenti-espion-tome-25"
+    },
+    {
+      "seriesKey": "acheve moi",
+      "seriesName": "Acheve-moi",
+      "volumeNumber": 6,
+      "title": "Acheve-moi - Tome 6",
+      "authors": "Seto Megumu",
+      "publisher": "Kurokawa",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-11",
+      "isbn": "9791042019075",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791042019075",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791042019075/achevemoi-tome-6"
+    },
+    {
+      "seriesKey": "dahliya artisane magicienne",
+      "seriesName": "Dahliya, artisane magicienne",
+      "volumeNumber": 9,
+      "title": "Dahliya, artisane magicienne T09",
+      "authors": "Amagishi/sumikawa",
+      "publisher": "Komikku Edts",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-11",
+      "isbn": "9782372875813",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782372875813",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782372875813/dahliya-artisane-magicienne-t09"
+    },
+    {
       "seriesKey": "herisson et sa maison",
       "seriesName": "Herisson et sa maison",
       "volumeNumber": null,
@@ -14907,6 +15748,45 @@
       "isbn": "9791097904227",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791097904227",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791097904227/le-concept-de-nature-chez-marx"
+    },
+    {
+      "seriesKey": "moi quand je me reincarne en slime",
+      "seriesName": "Moi, quand je me reincarne en slime",
+      "volumeNumber": 32,
+      "title": "Moi, quand je me reincarne en slime - Tome 32",
+      "authors": "Kawakami/fuse",
+      "publisher": "Kurokawa",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-11",
+      "isbn": "9791042024406",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791042024406",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791042024406/moi-quand-je-me-reincarne-en-slime-tome-32"
+    },
+    {
+      "seriesKey": "oversleeping takahashi",
+      "seriesName": "Oversleeping takahashi",
+      "volumeNumber": 4,
+      "title": "Oversleeping takahashi - Tome 4",
+      "authors": "Aguro Koki",
+      "publisher": "Kurokawa",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-11",
+      "isbn": "9791042023874",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791042023874",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791042023874/oversleeping-takahashi-tome-4"
+    },
+    {
+      "seriesKey": "tsugai daemons of the shadow realm",
+      "seriesName": "Tsugai - Daemons of the shadow realm",
+      "volumeNumber": 12,
+      "title": "Tsugai - Daemons of the shadow realm - Tome 12",
+      "authors": "Arakawa Hiromu",
+      "publisher": "Kurokawa",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-11",
+      "isbn": "9791042025007",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791042025007",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791042025007/tsugai-daemons-of-the-shadow-realm-tome-12"
     },
     {
       "seriesKey": "american caper la grande arnaque americaine",
@@ -14974,6 +15854,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782205214055/le-verdict"
     },
     {
+      "seriesKey": "my happy marriage roman",
+      "seriesName": "My happy marriage - Roman",
+      "volumeNumber": 8,
+      "title": "My happy marriage - Roman - Tome 8",
+      "authors": "Agitogi Akumi",
+      "publisher": "Vega Dupuis",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-12",
+      "isbn": "9782808701877",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782808701877",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782808701877/my-happy-marriage-roman-tome-8"
+    },
+    {
       "seriesKey": "odin",
       "seriesName": "Odin",
       "volumeNumber": 1,
@@ -14987,6 +15880,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791026858829/odin-tome-1"
     },
     {
+      "seriesKey": "otr of the flame",
+      "seriesName": "Otr of the flame",
+      "volumeNumber": 1,
+      "title": "Otr of the flame - Tome 1",
+      "authors": "Yuki Kawaguchi",
+      "publisher": "Vega Dupuis",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-12",
+      "isbn": "9782808708111",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782808708111",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782808708111/otr-of-the-flame-tome-1"
+    },
+    {
       "seriesKey": "parker",
       "seriesName": "Parker",
       "volumeNumber": 2,
@@ -14998,6 +15904,71 @@
       "isbn": "9782808512497",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782808512497",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782808512497/parker-t02-parker-la-captive"
+    },
+    {
+      "seriesKey": "rebuild the world",
+      "seriesName": "Rebuild the world",
+      "volumeNumber": 16,
+      "title": "Rebuild the world - Tome 16",
+      "authors": "Ayamura/nahuse",
+      "publisher": "Vega Dupuis",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-12",
+      "isbn": "9782808706384",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782808706384",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782808706384/rebuild-the-world-tome-16"
+    },
+    {
+      "seriesKey": "saint seiya rerise of poseidon",
+      "seriesName": "Saint seiya rerise of poseidon",
+      "volumeNumber": 3,
+      "title": "Saint seiya rerise of poseidon - Tome 3",
+      "authors": "Tsunakan Suda",
+      "publisher": "Kana",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-12",
+      "isbn": "9782505197669",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782505197669",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782505197669/saint-seiya-rerise-of-poseidon-tome-3"
+    },
+    {
+      "seriesKey": "seraph of the end",
+      "seriesName": "Seraph of the end",
+      "volumeNumber": 35,
+      "title": "Seraph of the end - Tome 35",
+      "authors": "Daisuke Furuya",
+      "publisher": "Kana",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-12",
+      "isbn": "9782505197522",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782505197522",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782505197522/seraph-of-the-end-tome-35"
+    },
+    {
+      "seriesKey": "slam dunk deluxe",
+      "seriesName": "Slam dunk - Deluxe",
+      "volumeNumber": 19,
+      "title": "Slam dunk deluxe - Tome 19",
+      "authors": "Takehiko Inoue",
+      "publisher": "Kana",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-12",
+      "isbn": "9782505197201",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782505197201",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782505197201/slam-dunk-deluxe-tome-19"
+    },
+    {
+      "seriesKey": "snapdragon nouvelle edition",
+      "seriesName": "Snapdragon - Nouvelle Édition",
+      "volumeNumber": null,
+      "title": "Snapdragon - Nouvelle edition",
+      "authors": "Leyh",
+      "publisher": "Ankama",
+      "mediaType": "BD",
+      "releaseDate": "2027-03-12",
+      "isbn": "9791033556275",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791033556275",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791033556275/snapdragon-nouvelle-edition"
     },
     {
       "seriesKey": "space cats",
@@ -15026,6 +15997,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791033556268/spoke"
     },
     {
+      "seriesKey": "the strange pictures",
+      "seriesName": "The strange pictures",
+      "volumeNumber": 4,
+      "title": "The strange pictures - Tome 4",
+      "authors": "Uketsu/kiko Aiba",
+      "publisher": "Kana",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-12",
+      "isbn": "9782505196907",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782505196907",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782505196907/the-strange-pictures-tome-4"
+    },
+    {
       "seriesKey": "thorgal saga",
       "seriesName": "Thorgal saga",
       "volumeNumber": 7,
@@ -15039,6 +16023,58 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782808221573/thorgal-saga-tome-7-le-grand-bargha-herenguel-vastra"
     },
     {
+      "seriesKey": "tu ne penses qu a ca",
+      "seriesName": "Tu ne penses qu'a ca !",
+      "volumeNumber": 3,
+      "title": "Tu ne penses qu'a ca ! - Tome 3",
+      "authors": "Mmk",
+      "publisher": "Vega Dupuis",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-12",
+      "isbn": "9782808704045",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782808704045",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782808704045/tu-ne-penses-qua-ca-tome-3"
+    },
+    {
+      "seriesKey": "apple age",
+      "seriesName": "Apple age",
+      "volumeNumber": 1,
+      "title": "Apple age - Tome 01",
+      "authors": "Arata",
+      "publisher": "Glenat",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-17",
+      "isbn": "9782344079577",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782344079577",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782344079577/apple-age-tome-01"
+    },
+    {
+      "seriesKey": "avatar le dernier maitre de l air",
+      "seriesName": "Avatar, le dernier maitre de l'air",
+      "volumeNumber": 4,
+      "title": "Avatar, le dernier maitre de l'air - T04 - Avatar, le dernier maitre de l'air - Livre 2 : la terre -",
+      "authors": "Nickelodeon",
+      "publisher": "Nobi Nobi",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-17",
+      "isbn": "9791043307454",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791043307454",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791043307454/avatar-le-dernier-maitre-de-lair-t04-avatar-le-dernier-maitre-de-lair-livre-2-la-terre-"
+    },
+    {
+      "seriesKey": "blue giant momentum",
+      "seriesName": "Blue giant momentum",
+      "volumeNumber": 5,
+      "title": "Blue giant momentum - Tome 05",
+      "authors": "Ishizuka/number 8",
+      "publisher": "Glenat",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-17",
+      "isbn": "9782344080153",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782344080153",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782344080153/blue-giant-momentum-tome-05"
+    },
+    {
       "seriesKey": "godefroy de bouillon le chevalier de jerusalem grandes figures de l histoire de france",
       "seriesName": "Godefroy de bouillon, le chevalier de jerusalem - Grandes figures de l'histoire de france",
       "volumeNumber": null,
@@ -15050,6 +16086,84 @@
       "isbn": "9782384881789",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782384881789",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782384881789/godefroy-de-bouillon-le-chevalier-de-jerusalem-grandes-figures-de-lhistoire-de-france"
+    },
+    {
+      "seriesKey": "l heritiere du dragon",
+      "seriesName": "L'heritiere du dragon",
+      "volumeNumber": 3,
+      "title": "L'heritiere du dragon - Tome 03",
+      "authors": "Ishii Asuka",
+      "publisher": "Glenat",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-17",
+      "isbn": "9782344080214",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782344080214",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782344080214/lheritiere-du-dragon-tome-03"
+    },
+    {
+      "seriesKey": "luca veterinaire draconique",
+      "seriesName": "Luca, veterinaire draconique",
+      "volumeNumber": 7,
+      "title": "Luca, veterinaire draconique - Tome 07",
+      "authors": "Hirasawa Yuna",
+      "publisher": "Glenat",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-17",
+      "isbn": "9782344080627",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782344080627",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782344080627/luca-veterinaire-draconique-tome-07"
+    },
+    {
+      "seriesKey": "tower dungeon",
+      "seriesName": "Tower dungeon",
+      "volumeNumber": 6,
+      "title": "Tower dungeon - Tome 06",
+      "authors": "Nihei Tsutomu",
+      "publisher": "Glenat",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-17",
+      "isbn": "9782344079195",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782344079195",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782344079195/tower-dungeon-tome-06"
+    },
+    {
+      "seriesKey": "dark gathering",
+      "seriesName": "Dark gathering",
+      "volumeNumber": 18,
+      "title": "Dark gathering T18",
+      "authors": "Kondo Kenichi",
+      "publisher": "Mana Books",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-18",
+      "isbn": "9791035509453",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791035509453",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791035509453/dark-gathering-t18"
+    },
+    {
+      "seriesKey": "the legendary hero is dead",
+      "seriesName": "The legendary hero is dead",
+      "volumeNumber": 15,
+      "title": "The legendary hero is dead T15",
+      "authors": "Subaruichi",
+      "publisher": "Mana Books",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-18",
+      "isbn": "9791035509224",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791035509224",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791035509224/the-legendary-hero-is-dead-t15"
+    },
+    {
+      "seriesKey": "unnamed memory",
+      "seriesName": "Unnamed memory",
+      "volumeNumber": 11,
+      "title": "Unnamed memory T11",
+      "authors": "Furumiya/koshimizu",
+      "publisher": "Mana Books",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-18",
+      "isbn": "9791035509101",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791035509101",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9791035509101/unnamed-memory-t11"
     },
     {
       "seriesKey": "absolute batman",
@@ -15076,6 +16190,19 @@
       "isbn": "9791026858065",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9791026858065",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9791026858065/absolute-wonder-woman-tome-4"
+    },
+    {
+      "seriesKey": "bonne nuit punpun deluxe",
+      "seriesName": "Bonne nuit punpun - Deluxe",
+      "volumeNumber": 1,
+      "title": "Bonne nuit punpun deluxe - Tome 1",
+      "authors": "Inio Asano",
+      "publisher": "Kana",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-19",
+      "isbn": "9782505185628",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782505185628",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782505185628/bonne-nuit-punpun-deluxe-tome-1"
     },
     {
       "seriesKey": "collection simenon les romans durs le coup de lune",
@@ -15130,6 +16257,19 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782205212334/la-croisade-des-bouchers-tome-1-tome-1"
     },
     {
+      "seriesKey": "la jeune fille a l aiguille",
+      "seriesName": "La jeune fille a l'aiguille",
+      "volumeNumber": 3,
+      "title": "La jeune fille a l'aiguille - Tome 3",
+      "authors": "Zeroki/yuni Yukimura",
+      "publisher": "Vega Dupuis",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-19",
+      "isbn": "9782808704151",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782808704151",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782808704151/la-jeune-fille-a-laiguille-tome-3"
+    },
+    {
       "seriesKey": "les freres michelin une aventure industrielle",
       "seriesName": "Les freres michelin, une aventure industrielle",
       "volumeNumber": 2,
@@ -15156,6 +16296,71 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782808511544/les-magnifiques-tome-1-la-voie-lactee"
     },
     {
+      "seriesKey": "level e",
+      "seriesName": "Level e",
+      "volumeNumber": 1,
+      "title": "Level e - Tome 1",
+      "authors": "Yoshihiro Togashi",
+      "publisher": "Kana",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-19",
+      "isbn": "9782505128458",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782505128458",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782505128458/level-e-tome-1"
+    },
+    {
+      "seriesKey": "level e",
+      "seriesName": "Level e",
+      "volumeNumber": 2,
+      "title": "Level e - Tome 2",
+      "authors": "Yoshihiro Togashi",
+      "publisher": "Kana",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-19",
+      "isbn": "9782505128465",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782505128465",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782505128465/level-e-tome-2"
+    },
+    {
+      "seriesKey": "manga issho",
+      "seriesName": "Manga issho",
+      "volumeNumber": 9,
+      "title": "Manga issho - Tome 9",
+      "authors": "Collectif",
+      "publisher": "Kana",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-19",
+      "isbn": "9782505197386",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782505197386",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782505197386/manga-issho-tome-9"
+    },
+    {
+      "seriesKey": "mujina into the deep",
+      "seriesName": "Mujina into the deep",
+      "volumeNumber": 5,
+      "title": "Mujina into the deep - Tome 5",
+      "authors": "Inio Asano",
+      "publisher": "Kana",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-19",
+      "isbn": "9782505197645",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782505197645",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782505197645/mujina-into-the-deep-tome-5"
+    },
+    {
+      "seriesKey": "ours",
+      "seriesName": "Ours !",
+      "volumeNumber": 3,
+      "title": "Ours ! - Tome 3",
+      "authors": "Noda/wakamatsu",
+      "publisher": "Vega Dupuis",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-19",
+      "isbn": "9782808703352",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782808703352",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782808703352/ours-tome-3"
+    },
+    {
       "seriesKey": "pepe",
       "seriesName": "Pepe",
       "volumeNumber": null,
@@ -15169,6 +16374,32 @@
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782205216127/pepe"
     },
     {
+      "seriesKey": "permettez que je goute votre sang",
+      "seriesName": "Permettez que je goute votre sang",
+      "volumeNumber": 4,
+      "title": "Permettez que je goute votre sang - Tome 4",
+      "authors": "Amidamuku",
+      "publisher": "Vega Dupuis",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-19",
+      "isbn": "9782808700542",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782808700542",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782808700542/permettez-que-je-goute-votre-sang-tome-4"
+    },
+    {
+      "seriesKey": "pet remastered edition",
+      "seriesName": "Pet - Remastered edition",
+      "volumeNumber": 4,
+      "title": "Pet - Remastered edition - Tome 4",
+      "authors": "Miyake Ranjyo",
+      "publisher": "Vega Dupuis",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-19",
+      "isbn": "9782808703970",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782808703970",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782808703970/pet-remastered-edition-tome-4"
+    },
+    {
       "seriesKey": "pia ti amo",
       "seriesName": "Pia ti amo",
       "volumeNumber": null,
@@ -15180,6 +16411,19 @@
       "isbn": "9782808218771",
       "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782808218771",
       "bd16Url": "https://www.librairiebd16.fr/product/show/9782808218771/pia-ti-amo"
+    },
+    {
+      "seriesKey": "pole star",
+      "seriesName": "Pole star",
+      "volumeNumber": 1,
+      "title": "Pole star - Tome 1",
+      "authors": "Non",
+      "publisher": "Vega Dupuis",
+      "mediaType": "MANGA",
+      "releaseDate": "2027-03-19",
+      "isbn": "9782808707701",
+      "coverUrl": "https://www.librairiebd16.fr/media/cache/my_small_thumb/9782808707701",
+      "bd16Url": "https://www.librairiebd16.fr/product/show/9782808707701/pole-star-tome-1"
     },
     {
       "seriesKey": "retiens toi pia",
