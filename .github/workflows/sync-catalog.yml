@@ -4,11 +4,24 @@ on:
   schedule:
     # Tous les jours à 04h00 UTC (05h/06h heure de Paris)
     - cron: '0 4 * * *'
+  # Déclenche automatiquement la mise à jour dès qu'on pousse les chroniques ou scripts
+  push:
+    branches:
+      - main
+    paths:
+      - 'video_reviews_seed.json'
+      - 'series_watchlist.json'
+      - 'update_catalog.py'
+      - 'clean_video_reviews.py'
   # Permet aussi de lancer la mise à jour à la main en 1 clic depuis l'onglet Actions
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: catalog-sync
+  cancel-in-progress: false
 
 jobs:
   sync-catalog:
@@ -34,5 +47,6 @@ jobs:
             echo "Aucun changement aujourd'hui."
           else
             git commit -m "chore: mise à jour automatique du catalogue et des sorties à paraître"
+            git pull --rebase -X theirs origin main
             git push
           fi

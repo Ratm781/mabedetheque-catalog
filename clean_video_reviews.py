@@ -59,10 +59,17 @@ GENERIC_SERIES_KEYS = {
 
 SUBSTANTIVE_REVIEW_CTX_PAT = re.compile(
     r"(?:coup\s+de\s+c[oœ]ur|coups\s+de\s+c[oœ]ur|chronique|conseil|avis|claque|"
-    r"top\s*\d|meilleur|gagnant|s[eé]lection|focus|coup\s+de\s+projecteur|"
+    r"top\s*[1-5]\b|meilleur\s+album|meilleure\s+bd|meilleur\s+sc[eé]nario|meilleur\s+dessin|"
+    r"gagnant|s[eé]lection|focus|coup\s+de\s+projecteur|"
     r"lecture\s+de|d[eé]couverte|p[eé]pite|incontournable|indispensable|"
     r"recommandation|pr[eé]f[eé]r[eé]|d[eé]ception|bilan|palmar[eè]s|"
-    r"prix\s+|nomm[eé]|meilleures?\s+ventes|top\s+ventes|top\s+des\s+ventes)",
+    r"prix\s+|nomm[eé]|attente\s+rentr[eé]e|interview|pr[eé]sentation\s+de\s+l['’]?auteur)",
+    re.I,
+)
+
+SALES_LIST_CTX_PAT = re.compile(
+    r"(?:top\s*(?:10\s*)?(?:des\s*)?ventes|meilleures?\s+ventes|ventes\s+du\s+samedi|"
+    r"classement\s+des\s+ventes|chiffres?\s+de\s+ventes)",
     re.I,
 )
 
@@ -185,6 +192,9 @@ def classify_rejection_reason(item: dict) -> str | None:
         if is_just_mentioned_cdc or not has_real_review:
             return "fleeting_mention"
 
+    if SALES_LIST_CTX_PAT.search(ctx) and not has_real_review:
+        return "sales_list_only"
+
     if CONTEST_CTX_PAT.search(ctx) and not has_real_review:
         return "contest_only"
 
@@ -255,6 +265,8 @@ def clean_reviews(reviews: list[dict]) -> tuple[list[dict], dict]:
         "series_keys_unified": 0,
         "isbns_propagated": 0,
         "same_video_merged": 0,
+        "clustered_timestamps_cleared": 0,
+        "clustered_videos_count": 0,
         "merged_samples": [],
     }
 
@@ -425,6 +437,23 @@ def clean_reviews(reviews: list[dict]) -> tuple[list[dict], dict]:
                     f"[{vid}] {merged_item['bookTitle']} : {len(g_items)} passages -> {format_mmss(merged_item['timestampSeconds'])} ({merged_item['context']})"
                 )
 
+    # Pass 5: Clear misleading chapter-level clustered timestamps (>=3 distinct books stuck on exact same second)
+    by_vid_ts: dict[tuple[str, int], list[dict]] = collections.defaultdict(list)
+    for item in deduped:
+        ts = int(item.get("timestampSeconds") or 0)
+        if ts > 0:
+            by_vid_ts[(item["videoId"], ts)].append(item)
+
+    clustered_vids: set[str] = set()
+    for (vid, _ts), cluster_items in by_vid_ts.items():
+        if len(cluster_items) >= 3:
+            clustered_vids.add(vid)
+            for ci in cluster_items:
+                ci["timestampSeconds"] = 0
+                ci["timestampLabel"] = ""
+                stats["clustered_timestamps_cleared"] += 1
+    stats["clustered_videos_count"] = len(clustered_vids)
+
     deduped.sort(
         key=lambda x: (x.get("videoDate", ""), x.get("videoId", ""), -int(x.get("timestampSeconds", 0))),
         reverse=True,
@@ -460,6 +489,10 @@ def main() -> None:
     print(f"seriesKey unifiés (cohérence / ligatures œ-æ)     : {stats['series_keys_unified']}")
     print(f"ISBN-13 propagés vers entrées sans ISBN           : {stats['isbns_propagated']}")
     print(f"Doublons fusionnés dans une même vidéo            : {stats['same_video_merged']}")
+    print(
+        f"Faux timecodes de chapitre remis à 0 (>=3 livres) : {stats['clustered_timestamps_cleared']} "
+        f"(sur {stats['clustered_videos_count']} vidéos)"
+    )
     for sample in stats["merged_samples"]:
         print(f"  ex: {sample}")
 
