@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T18:12:34Z",
+  "generatedAt": "2027-01-01T18:17:10Z",
   "sourceLabel": "Catalogue auto Ma Bédéthèque FR (BD 16 + YouTube)",
   "series": [
     {
@@ -15602,7 +15602,7 @@
       "isbn": "9782205067460",
       "seriesKey": "atar gull",
       "bookTitle": "Atar Gull",
-      "context": "Chronique historique"
+      "context": "Coup de cœur Hugo"
     },
     {
       "channelName": "Librairie BD 16",
@@ -15626,7 +15626,7 @@
       "isbn": "9782413024965",
       "seriesKey": "la trilogie du bronx",
       "bookTitle": "La Trilogie du Bronx",
-      "context": "Chronique Will Eisner"
+      "context": "Coup de cœur Hugo"
     },
     {
       "channelName": "Librairie BD 16",
@@ -15636,9 +15636,9 @@
       "timestampSeconds": 1158,
       "timestampLabel": "19:18",
       "isbn": "9782505066095",
-      "seriesKey": "trilogie new yorkaise",
+      "seriesKey": "giant",
       "bookTitle": "Giant T01",
-      "context": "Chronique Mikael"
+      "context": "Coup de cœur Florian"
     },
     {
       "channelName": "Librairie BD 16",
@@ -15648,9 +15648,9 @@
       "timestampSeconds": 1341,
       "timestampLabel": "22:21",
       "isbn": "9782505072577",
-      "seriesKey": "trilogie new yorkaise",
+      "seriesKey": "bootblack",
       "bookTitle": "Bootblack T01",
-      "context": "Chronique Mikael"
+      "context": "Coup de cœur Florian"
     },
     {
       "channelName": "Librairie BD 16",
@@ -15660,9 +15660,9 @@
       "timestampSeconds": 1405,
       "timestampLabel": "23:25",
       "isbn": "9782505110804",
-      "seriesKey": "trilogie new yorkaise",
+      "seriesKey": "harlem",
       "bookTitle": "Harlem T01",
-      "context": "Chronique Mikael"
+      "context": "Coup de cœur Florian"
     },
     {
       "channelName": "Librairie BD 16",
@@ -15674,7 +15674,7 @@
       "isbn": "9782355929410",
       "seriesKey": "underwater",
       "bookTitle": "Underwater T01",
-      "context": "Chronique Manga"
+      "context": "Coup de cœur Thomas"
     },
     {
       "channelName": "Librairie BD 16",
@@ -15686,7 +15686,7 @@
       "isbn": "9782901000709",
       "seriesKey": "le grand vide",
       "bookTitle": "Le Grand vide",
-      "context": "Chronique BD Indé"
+      "context": "Coup de cœur Thomas"
     },
     {
       "channelName": "Librairie BD 16",
@@ -15698,19 +15698,19 @@
       "isbn": "9782356742131",
       "seriesKey": "les hautes herbes",
       "bookTitle": "Les Hautes herbes",
-      "context": "Coup de cœur Fantasy"
+      "context": "Coup de cœur Florian"
     },
     {
       "channelName": "Librairie BD 16",
       "videoId": "jPvGJIjnLAk",
       "videoTitle": "Ces BD vont vous faire voyager dans le temps !",
       "videoDate": "2026-03-14",
-      "timestampSeconds": 2118,
-      "timestampLabel": "35:18",
+      "timestampSeconds": 2100,
+      "timestampLabel": "35:00",
       "isbn": "9782203292710",
       "seriesKey": "frankenstein",
       "bookTitle": "Frankenstein",
-      "context": "Chronique David Sala"
+      "context": "Coup de cœur Mathilde et Thomas"
     },
     {
       "channelName": "Librairie BD 16",
@@ -15722,7 +15722,7 @@
       "isbn": "9782731683165",
       "seriesKey": "les basses oeuvres",
       "bookTitle": "Les Basses œuvres",
-      "context": "Coup de cœur Thomas"
+      "context": "Coup de cœur Hugo"
     },
     {
       "channelName": "Librairie BD 16",
@@ -15734,7 +15734,7 @@
       "isbn": "9782375783771",
       "seriesKey": "bande de barbares",
       "bookTitle": "Bande de barbares !",
-      "context": "Conseil lecture"
+      "context": "Conseil de lecture Thomas"
     },
     {
       "channelName": "Librairie BD 16",
@@ -15745,8 +15745,20 @@
       "timestampLabel": "47:21",
       "isbn": "9782353484539",
       "seriesKey": "fujii sur ton chemin",
-      "bookTitle": "Fujii sur ton chemin",
-      "context": "Chronique Manga"
+      "bookTitle": "Fujii sur ton chemin T01",
+      "context": "Coup de cœur Thomas"
+    },
+    {
+      "channelName": "Librairie BD 16",
+      "videoId": "yPCtkPeHdPo",
+      "videoTitle": "Ces mangas CULTES méritent-ils d'être (re)découverts ?",
+      "videoDate": "2026-03-07",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9791040804253",
+      "seriesKey": "god bless america",
+      "bookTitle": "God Bless America",
+      "context": "Coup de cœur Librairie BD 16 (+1 autre passage)"
     },
     {
       "channelName": "Librairie BD 16",
@@ -15782,7 +15794,7 @@
       "isbn": "9782505007647",
       "seriesKey": "undercurrent",
       "bookTitle": "Undercurrent",
-      "context": "Coup de cœur Hugo (+1 autre passage)"
+      "context": "Coup de cœur Hugo du nord (+1 autre passage)"
     },
     {
       "channelName": "Librairie BD 16",
@@ -15794,7 +15806,7 @@
       "isbn": "9782344069721",
       "seriesKey": "the junction",
       "bookTitle": "The Junction",
-      "context": "Coup de cœur Hugo (+1 autre passage)"
+      "context": "Coup de cœur Hugo du nord (+1 autre passage)"
     },
     {
       "channelName": "Librairie BD 16",
@@ -15806,7 +15818,7 @@
       "isbn": "9782369903086",
       "seriesKey": "la couleur des choses",
       "bookTitle": "La Couleur des choses",
-      "context": "Coup de cœur Flo (+1 autre passage)"
+      "context": "Coup de cœur de Flo (+1 autre passage)"
     },
     {
       "channelName": "Librairie BD 16",
@@ -15818,7 +15830,19 @@
       "isbn": "9782810203161",
       "seriesKey": "frontier",
       "bookTitle": "Frontier",
-      "context": "Coup de cœur Hugo (+1 autre passage)"
+      "context": "Coup de cœur Hugo du nord (+1 autre passage)"
+    },
+    {
+      "channelName": "Librairie BD 16",
+      "videoId": "yPCtkPeHdPo",
+      "videoTitle": "Ces mangas CULTES méritent-ils d'être (re)découverts ?",
+      "videoDate": "2026-03-07",
+      "timestampSeconds": 884,
+      "timestampLabel": "14:44",
+      "isbn": "9791041114641",
+      "seriesKey": "cats dragon",
+      "bookTitle": "Cats & Dragon",
+      "context": "Coup de cœur Mathilde (+1 autre passage)"
     },
     {
       "channelName": "Librairie BD 16",
@@ -15830,42 +15854,18 @@
       "isbn": "",
       "seriesKey": "batman et robin annee un",
       "bookTitle": "Batman et Robin : Année Un",
-      "context": "Coup de cœur Hugo"
+      "context": "Coup de cœur Hugo du nord"
     },
     {
       "channelName": "Librairie BD 16",
       "videoId": "yPCtkPeHdPo",
       "videoTitle": "Ces mangas CULTES méritent-ils d'être (re)découverts ?",
       "videoDate": "2026-03-07",
-      "timestampSeconds": 1145,
-      "timestampLabel": "19:05",
-      "isbn": "9791040804253",
-      "seriesKey": "god bless america",
-      "bookTitle": "God Bless America",
-      "context": "Coup de cœur / Tombola (+1 autre passage)"
-    },
-    {
-      "channelName": "Librairie BD 16",
-      "videoId": "yPCtkPeHdPo",
-      "videoTitle": "Ces mangas CULTES méritent-ils d'être (re)découverts ?",
-      "videoDate": "2026-03-07",
-      "timestampSeconds": 1444,
-      "timestampLabel": "24:04",
-      "isbn": "9791041114641",
-      "seriesKey": "cats dragon",
-      "bookTitle": "Cats & Dragon T01",
-      "context": "Coup de cœur Mathilde (+1 autre passage)"
-    },
-    {
-      "channelName": "Librairie BD 16",
-      "videoId": "yPCtkPeHdPo",
-      "videoTitle": "Ces mangas CULTES méritent-ils d'être (re)découverts ?",
-      "videoDate": "2026-03-07",
-      "timestampSeconds": 1905,
-      "timestampLabel": "31:45",
+      "timestampSeconds": 1895,
+      "timestampLabel": "31:35",
       "isbn": "9791026854852",
       "seriesKey": "exquisite corpses",
-      "bookTitle": "Exquisite Corpses T02",
+      "bookTitle": "Exquisite Corpses",
       "context": "Coup de cœur Flo (+1 autre passage)"
     },
     {
@@ -15909,12 +15909,12 @@
       "videoId": "yPCtkPeHdPo",
       "videoTitle": "Ces mangas CULTES méritent-ils d'être (re)découverts ?",
       "videoDate": "2026-03-07",
-      "timestampSeconds": 2814,
-      "timestampLabel": "46:54",
+      "timestampSeconds": 2804,
+      "timestampLabel": "46:44",
       "isbn": "9782505140542",
       "seriesKey": "blades of the guardians",
-      "bookTitle": "Blades of the Guardians T01",
-      "context": "Coup de cœur Hugo (+1 autre passage)"
+      "bookTitle": "Blades of the Guardians",
+      "context": "Coup de cœur Hugo du nord (+1 autre passage)"
     },
     {
       "channelName": "Librairie BD 16",
@@ -15925,20 +15925,20 @@
       "timestampLabel": "51:51",
       "isbn": "9782413039341",
       "seriesKey": "search and destroy",
-      "bookTitle": "Search and Destroy T01",
-      "context": "Coup de cœur Hugo (+1 autre passage)"
+      "bookTitle": "Search and Destroy",
+      "context": "Coup de cœur Hugo du nord (+1 autre passage)"
     },
     {
       "channelName": "Librairie BD 16",
       "videoId": "yPCtkPeHdPo",
       "videoTitle": "Ces mangas CULTES méritent-ils d'être (re)découverts ?",
       "videoDate": "2026-03-07",
-      "timestampSeconds": 3339,
-      "timestampLabel": "55:39",
+      "timestampSeconds": 3329,
+      "timestampLabel": "55:29",
       "isbn": "9782505002093",
       "seriesKey": "pluto",
-      "bookTitle": "Pluto T01",
-      "context": "Coup de cœur Hugo (+1 autre passage)"
+      "bookTitle": "Pluto",
+      "context": "Coup de cœur Hugo du nord (+1 autre passage)"
     },
     {
       "channelName": "Librairie BD 16",
@@ -25677,8 +25677,8 @@
       "videoId": "k4JIRnz-Tus",
       "videoTitle": "Ça régale : coups de cœur, top 10 et nos retours de lecture !",
       "videoDate": "2025-04-05",
-      "timestampSeconds": 56,
-      "timestampLabel": "00:56",
+      "timestampSeconds": 55,
+      "timestampLabel": "00:55",
       "isbn": "9782365770095",
       "seriesKey": "watchmen",
       "bookTitle": "Watchmen",
@@ -25701,8 +25701,8 @@
       "videoId": "k4JIRnz-Tus",
       "videoTitle": "Ça régale : coups de cœur, top 10 et nos retours de lecture !",
       "videoDate": "2025-04-05",
-      "timestampSeconds": 248,
-      "timestampLabel": "04:08",
+      "timestampSeconds": 246,
+      "timestampLabel": "04:06",
       "isbn": "9782344020630",
       "seriesKey": "la bombe",
       "bookTitle": "La Bombe",
@@ -25749,8 +25749,8 @@
       "videoId": "k4JIRnz-Tus",
       "videoTitle": "Ça régale : coups de cœur, top 10 et nos retours de lecture !",
       "videoDate": "2025-04-05",
-      "timestampSeconds": 749,
-      "timestampLabel": "12:29",
+      "timestampSeconds": 748,
+      "timestampLabel": "12:28",
       "isbn": "9791026815594",
       "seriesKey": "v pour vendetta",
       "bookTitle": "V pour Vendetta",
@@ -25773,8 +25773,8 @@
       "videoId": "k4JIRnz-Tus",
       "videoTitle": "Ça régale : coups de cœur, top 10 et nos retours de lecture !",
       "videoDate": "2025-04-05",
-      "timestampSeconds": 1109,
-      "timestampLabel": "18:29",
+      "timestampSeconds": 1108,
+      "timestampLabel": "18:28",
       "isbn": "9782344012406",
       "seriesKey": "akira",
       "bookTitle": "Akira",
@@ -25814,7 +25814,7 @@
       "isbn": "9791040804451",
       "seriesKey": "l enfer",
       "bookTitle": "L'Enfer",
-      "context": "Chronique et annonce dédicace"
+      "context": "Chronique et présentation dédicace"
     },
     {
       "channelName": "Librairie BD 16",
@@ -25826,7 +25826,7 @@
       "isbn": "9782344064849",
       "seriesKey": "electric miles",
       "bookTitle": "Electric Miles",
-      "context": "Chronique lecture commune (+1 autre passage)"
+      "context": "Lecture commune et coup de cœur (+1 autre passage)"
     },
     {
       "channelName": "Librairie BD 16",
@@ -25838,7 +25838,7 @@
       "isbn": "9782844149596",
       "seriesKey": "persepolis",
       "bookTitle": "Persepolis",
-      "context": "Chronique coup de cœur Mathilde (+1 autre passage)"
+      "context": "Coup de cœur Mathilde (+1 autre passage)"
     },
     {
       "channelName": "Librairie BD 16",
@@ -25850,7 +25850,7 @@
       "isbn": "9782731674040",
       "seriesKey": "l incal",
       "bookTitle": "L'Incal",
-      "context": "Chronique découverte David (+1 autre passage)"
+      "context": "Coup de cœur Thomas (+1 autre passage)"
     },
     {
       "channelName": "Librairie BD 16",
@@ -25862,7 +25862,7 @@
       "isbn": "9782756030067",
       "seriesKey": "garulfo",
       "bookTitle": "Garulfo",
-      "context": "Chronique découverte Thomas (+1 autre passage)"
+      "context": "Coup de cœur Thomas (+1 autre passage)"
     },
     {
       "channelName": "Librairie BD 16",
@@ -25874,43 +25874,7 @@
       "isbn": "9791040802471",
       "seriesKey": "krimi",
       "bookTitle": "Krimi",
-      "context": "Chronique Thomas et Mathilde"
-    },
-    {
-      "channelName": "Librairie BD 16",
-      "videoId": "k4JIRnz-Tus",
-      "videoTitle": "Ça régale : coups de cœur, top 10 et nos retours de lecture !",
-      "videoDate": "2025-04-05",
-      "timestampSeconds": 4154,
-      "timestampLabel": "69:14",
-      "isbn": "",
-      "seriesKey": "rune",
-      "bookTitle": "Rune",
-      "context": "Chronique jeunesse"
-    },
-    {
-      "channelName": "Librairie BD 16",
-      "videoId": "k4JIRnz-Tus",
-      "videoTitle": "Ça régale : coups de cœur, top 10 et nos retours de lecture !",
-      "videoDate": "2025-04-05",
-      "timestampSeconds": 4236,
-      "timestampLabel": "70:36",
-      "isbn": "9782487663046",
-      "seriesKey": "le pecheur et la salamandre",
-      "bookTitle": "Le pêcheur et la salamandre",
-      "context": "Chronique jeunesse"
-    },
-    {
-      "channelName": "Librairie BD 16",
-      "videoId": "k4JIRnz-Tus",
-      "videoTitle": "Ça régale : coups de cœur, top 10 et nos retours de lecture !",
-      "videoDate": "2025-04-05",
-      "timestampSeconds": 4299,
-      "timestampLabel": "71:39",
-      "isbn": "",
-      "seriesKey": "le cercle des entrepides",
-      "bookTitle": "Le cercle des entrépides",
-      "context": "Chronique jeunesse"
+      "context": "Chronique et coup de cœur"
     },
     {
       "channelName": "Librairie BD 16",
@@ -25922,7 +25886,7 @@
       "isbn": "9782413088523",
       "seriesKey": "spectregraph",
       "bookTitle": "Spectregraph",
-      "context": "Chronique comics (+1 autre passage)"
+      "context": "Chronique Comics (+1 autre passage)"
     },
     {
       "channelName": "Librairie BD 16",
@@ -26409,8 +26373,8 @@
       "videoId": "sBqpVy2BaEQ",
       "videoTitle": "On a besoin de vous !",
       "videoDate": "2025-03-15",
-      "timestampSeconds": 1471,
-      "timestampLabel": "24:31",
+      "timestampSeconds": 1431,
+      "timestampLabel": "23:51",
       "isbn": "9782205054255",
       "seriesKey": "le combat ordinaire",
       "bookTitle": "Le Combat ordinaire",
@@ -26421,8 +26385,8 @@
       "videoId": "sBqpVy2BaEQ",
       "videoTitle": "On a besoin de vous !",
       "videoDate": "2025-03-15",
-      "timestampSeconds": 1624,
-      "timestampLabel": "27:04",
+      "timestampSeconds": 1625,
+      "timestampLabel": "27:05",
       "isbn": "9782344045107",
       "seriesKey": "1629 ou l effrayante histoire des naufrages du jakarta",
       "bookTitle": "1629",
@@ -26963,7 +26927,7 @@
       "videoDate": "2025-03-01",
       "timestampSeconds": 2006,
       "timestampLabel": "33:26",
-      "isbn": "",
+      "isbn": "9782377317929",
       "seriesKey": "carcajou",
       "bookTitle": "Carcajou",
       "context": "Trésor BD 16 - Top 2024"
@@ -28773,6 +28737,54 @@
       "videoId": "S5mxSPdsFDE",
       "videoTitle": "Un NOUVEAU libraire rejoint l'équipe BD 16 !",
       "videoDate": "2024-08-31",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782205206210",
+      "seriesKey": "dali",
+      "bookTitle": "Dali T02",
+      "context": "Coup de cœur Librairie BD 16"
+    },
+    {
+      "channelName": "Librairie BD 16",
+      "videoId": "S5mxSPdsFDE",
+      "videoTitle": "Un NOUVEAU libraire rejoint l'équipe BD 16 !",
+      "videoDate": "2024-08-31",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9791023520262",
+      "seriesKey": "les 7 ours nains contre le gros mechant loup",
+      "bookTitle": "Les 7 ours nains contre le gros méchant loup",
+      "context": "Coup de cœur Librairie BD 16"
+    },
+    {
+      "channelName": "Librairie BD 16",
+      "videoId": "S5mxSPdsFDE",
+      "videoTitle": "Un NOUVEAU libraire rejoint l'équipe BD 16 !",
+      "videoDate": "2024-08-31",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782365775496",
+      "seriesKey": "batman the first knight",
+      "bookTitle": "Bat-man First Knight",
+      "context": "Coup de cœur Librairie BD 16"
+    },
+    {
+      "channelName": "Librairie BD 16",
+      "videoId": "S5mxSPdsFDE",
+      "videoTitle": "Un NOUVEAU libraire rejoint l'équipe BD 16 !",
+      "videoDate": "2024-08-31",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9782808503655",
+      "seriesKey": "les soeurs gremillet",
+      "bookTitle": "Les Sœurs Grémillet T06",
+      "context": "Coup de cœur Librairie BD 16"
+    },
+    {
+      "channelName": "Librairie BD 16",
+      "videoId": "S5mxSPdsFDE",
+      "videoTitle": "Un NOUVEAU libraire rejoint l'équipe BD 16 !",
+      "videoDate": "2024-08-31",
       "timestampSeconds": 110,
       "timestampLabel": "01:50",
       "isbn": "9782385034269",
@@ -28814,7 +28826,7 @@
       "isbn": "9782344056189",
       "seriesKey": "les yeux doux",
       "bookTitle": "Les Yeux doux",
-      "context": "Présentation et analyse graphique"
+      "context": "Présentation et intérêt graphique"
     },
     {
       "channelName": "Librairie BD 16",
@@ -28833,60 +28845,12 @@
       "videoId": "S5mxSPdsFDE",
       "videoTitle": "Un NOUVEAU libraire rejoint l'équipe BD 16 !",
       "videoDate": "2024-08-31",
-      "timestampSeconds": 1420,
-      "timestampLabel": "23:40",
-      "isbn": "9782205206210",
-      "seriesKey": "dali",
-      "bookTitle": "Dali T02",
-      "context": "Coup de cœur de la librairie"
-    },
-    {
-      "channelName": "Librairie BD 16",
-      "videoId": "S5mxSPdsFDE",
-      "videoTitle": "Un NOUVEAU libraire rejoint l'équipe BD 16 !",
-      "videoDate": "2024-08-31",
-      "timestampSeconds": 1440,
-      "timestampLabel": "24:00",
-      "isbn": "9791023520262",
-      "seriesKey": "les 7 ours nains",
-      "bookTitle": "Les 7 ours nains contre le gros méchant loup",
-      "context": "Chronique et appréciation du design"
-    },
-    {
-      "channelName": "Librairie BD 16",
-      "videoId": "S5mxSPdsFDE",
-      "videoTitle": "Un NOUVEAU libraire rejoint l'équipe BD 16 !",
-      "videoDate": "2024-08-31",
-      "timestampSeconds": 1503,
-      "timestampLabel": "25:03",
-      "isbn": "9782365775496",
-      "seriesKey": "batman the first knight",
-      "bookTitle": "Batman: First Knight",
-      "context": "Présentation et attente de lecture"
-    },
-    {
-      "channelName": "Librairie BD 16",
-      "videoId": "S5mxSPdsFDE",
-      "videoTitle": "Un NOUVEAU libraire rejoint l'équipe BD 16 !",
-      "videoDate": "2024-08-31",
-      "timestampSeconds": 1524,
-      "timestampLabel": "25:24",
-      "isbn": "9782808503655",
-      "seriesKey": "les soeurs gremillet",
-      "bookTitle": "Les Sœurs Grémillet T06",
-      "context": "Présentation d'une série à succès"
-    },
-    {
-      "channelName": "Librairie BD 16",
-      "videoId": "S5mxSPdsFDE",
-      "videoTitle": "Un NOUVEAU libraire rejoint l'équipe BD 16 !",
-      "videoDate": "2024-08-31",
-      "timestampSeconds": 1592,
-      "timestampLabel": "26:32",
+      "timestampSeconds": 1582,
+      "timestampLabel": "26:22",
       "isbn": "9782505126041",
       "seriesKey": "peter pan de kensington",
       "bookTitle": "Peter Pan de Kensington",
-      "context": "Chronique et coup de cœur"
+      "context": "Chronique et coup de cœur David"
     },
     {
       "channelName": "Librairie BD 16",
@@ -28898,7 +28862,7 @@
       "isbn": "9782356741882",
       "seriesKey": "ecoute s il pleut",
       "bookTitle": "Écoute s'il pleut",
-      "context": "Chronique détaillée par l'attachée de presse"
+      "context": "Chronique détaillée par Emmanuel Klein"
     },
     {
       "channelName": "Librairie BD 16",
@@ -28992,7 +28956,7 @@
       "timestampSeconds": 0,
       "timestampLabel": "",
       "isbn": "9782365773478",
-      "seriesKey": "killing joke",
+      "seriesKey": "batman the killing joke",
       "bookTitle": "Killing Joke",
       "context": "Coup de cœur Librairie BD 16"
     },
@@ -29042,7 +29006,7 @@
       "isbn": "9782353483136",
       "seriesKey": "la planete verte",
       "bookTitle": "La Planète verte",
-      "context": "Présentation nouveauté"
+      "context": "Chronique manga"
     },
     {
       "channelName": "Librairie BD 16",
@@ -29066,7 +29030,7 @@
       "isbn": "9782808202923",
       "seriesKey": "thorgal saga",
       "bookTitle": "Thorgal Saga T03",
-      "context": "Présentation nouveauté"
+      "context": "Chronique nouveauté"
     },
     {
       "channelName": "Librairie BD 16",
@@ -29078,7 +29042,7 @@
       "isbn": "9791034759668",
       "seriesKey": "madeleine resistante",
       "bookTitle": "Madeleine, Résistante T03",
-      "context": "Présentation nouveauté"
+      "context": "Chronique nouveauté"
     },
     {
       "channelName": "Librairie BD 16",
@@ -29114,7 +29078,7 @@
       "isbn": "9782749304168",
       "seriesKey": "sous son regard",
       "bookTitle": "Sous son regard",
-      "context": "Coup de cœur polar"
+      "context": "Relecture coup de cœur"
     },
     {
       "channelName": "Librairie BD 16",
@@ -29162,7 +29126,7 @@
       "isbn": "9782492463358",
       "seriesKey": "x or",
       "bookTitle": "X-or",
-      "context": "Coup de cœur nostalgie"
+      "context": "Chronique nostalgie"
     },
     {
       "channelName": "Librairie BD 16",
@@ -30219,6 +30183,222 @@
       "seriesKey": "la couleur des choses",
       "bookTitle": "La Couleur des choses",
       "context": "Chronique d'une œuvre au format infographique"
+    },
+    {
+      "channelName": "Librairie BD 16",
+      "videoId": "m9lfG0Usa_o",
+      "videoTitle": "5 récit ICONIQUES de l'univers de BATMAN !",
+      "videoDate": "2024-03-09",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9791026824893",
+      "seriesKey": "batman annee un version nomad",
+      "bookTitle": "Batman année un (version nomad)",
+      "context": "Coup de cœur Librairie BD 16"
+    },
+    {
+      "channelName": "Librairie BD 16",
+      "videoId": "m9lfG0Usa_o",
+      "videoTitle": "5 récit ICONIQUES de l'univers de BATMAN !",
+      "videoDate": "2024-03-09",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9791026826781",
+      "seriesKey": "un long halloween version nomad",
+      "bookTitle": "Un long Halloween (version nomad)",
+      "context": "Coup de cœur Librairie BD 16"
+    },
+    {
+      "channelName": "Librairie BD 16",
+      "videoId": "m9lfG0Usa_o",
+      "videoTitle": "5 récit ICONIQUES de l'univers de BATMAN !",
+      "videoDate": "2024-03-09",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9791026820208",
+      "seriesKey": "killing joke version nomad",
+      "bookTitle": "Killing Joke (version nomad)",
+      "context": "Coup de cœur Librairie BD 16"
+    },
+    {
+      "channelName": "Librairie BD 16",
+      "videoId": "m9lfG0Usa_o",
+      "videoTitle": "5 récit ICONIQUES de l'univers de BATMAN !",
+      "videoDate": "2024-03-09",
+      "timestampSeconds": 0,
+      "timestampLabel": "",
+      "isbn": "9791026820987",
+      "seriesKey": "batman creature de la nuit version",
+      "bookTitle": "Batman Créature de la nuit (version noir et blanc)",
+      "context": "Coup de cœur Librairie BD 16"
+    },
+    {
+      "channelName": "Librairie BD 16",
+      "videoId": "m9lfG0Usa_o",
+      "videoTitle": "5 récit ICONIQUES de l'univers de BATMAN !",
+      "videoDate": "2024-03-09",
+      "timestampSeconds": 22,
+      "timestampLabel": "00:22",
+      "isbn": "9791026817284",
+      "seriesKey": "batman annee un",
+      "bookTitle": "Batman : Année un",
+      "context": "Chronique d'un récit iconique"
+    },
+    {
+      "channelName": "Librairie BD 16",
+      "videoId": "m9lfG0Usa_o",
+      "videoTitle": "5 récit ICONIQUES de l'univers de BATMAN !",
+      "videoDate": "2024-03-09",
+      "timestampSeconds": 48,
+      "timestampLabel": "00:48",
+      "isbn": "9791026828280",
+      "seriesKey": "batman",
+      "bookTitle": "Batman : Un long Halloween",
+      "context": "Chronique d'un récit iconique"
+    },
+    {
+      "channelName": "Librairie BD 16",
+      "videoId": "m9lfG0Usa_o",
+      "videoTitle": "5 récit ICONIQUES de l'univers de BATMAN !",
+      "videoDate": "2024-03-09",
+      "timestampSeconds": 119,
+      "timestampLabel": "01:59",
+      "isbn": "9782365773478",
+      "seriesKey": "batman the killing joke",
+      "bookTitle": "Batman: The Killing Joke",
+      "context": "Chronique d'un récit iconique"
+    },
+    {
+      "channelName": "Librairie BD 16",
+      "videoId": "m9lfG0Usa_o",
+      "videoTitle": "5 récit ICONIQUES de l'univers de BATMAN !",
+      "videoDate": "2024-03-09",
+      "timestampSeconds": 151,
+      "timestampLabel": "02:31",
+      "isbn": "9782365773386",
+      "seriesKey": "batman arkham asylum",
+      "bookTitle": "Batman: Arkham Asylum",
+      "context": "Chronique d'un récit iconique"
+    },
+    {
+      "channelName": "Librairie BD 16",
+      "videoId": "m9lfG0Usa_o",
+      "videoTitle": "5 récit ICONIQUES de l'univers de BATMAN !",
+      "videoDate": "2024-03-09",
+      "timestampSeconds": 222,
+      "timestampLabel": "03:42",
+      "isbn": "9791026817178",
+      "seriesKey": "batman creature de la nuit",
+      "bookTitle": "Batman : Créature de la nuit",
+      "context": "Chronique d'un récit iconique"
+    },
+    {
+      "channelName": "Librairie BD 16",
+      "videoId": "5pB9KMAW5i4",
+      "videoTitle": "La POP CULTURE à l'honneur dans nos lectures de la semaine | VLOG",
+      "videoDate": "2024-03-02",
+      "timestampSeconds": 32,
+      "timestampLabel": "00:32",
+      "isbn": "9782849534830",
+      "seriesKey": "the velvet underground",
+      "bookTitle": "The Velvet Underground",
+      "context": "Coup de cœur Thomas"
+    },
+    {
+      "channelName": "Librairie BD 16",
+      "videoId": "5pB9KMAW5i4",
+      "videoTitle": "La POP CULTURE à l'honneur dans nos lectures de la semaine | VLOG",
+      "videoDate": "2024-03-02",
+      "timestampSeconds": 326,
+      "timestampLabel": "05:26",
+      "isbn": "9782360810086",
+      "seriesKey": "une vie dans les marges",
+      "bookTitle": "Une vie dans les marges",
+      "context": "Coup de cœur David"
+    },
+    {
+      "channelName": "Librairie BD 16",
+      "videoId": "5pB9KMAW5i4",
+      "videoTitle": "La POP CULTURE à l'honneur dans nos lectures de la semaine | VLOG",
+      "videoDate": "2024-03-02",
+      "timestampSeconds": 514,
+      "timestampLabel": "08:34",
+      "isbn": "9782505076384",
+      "seriesKey": "ma vie en 24 images par seconde",
+      "bookTitle": "Ma vie en 24 images par seconde",
+      "context": "Coup de cœur David"
+    },
+    {
+      "channelName": "Librairie BD 16",
+      "videoId": "5pB9KMAW5i4",
+      "videoTitle": "La POP CULTURE à l'honneur dans nos lectures de la semaine | VLOG",
+      "videoDate": "2024-03-02",
+      "timestampSeconds": 649,
+      "timestampLabel": "10:49",
+      "isbn": "9782380461916",
+      "seriesKey": "bukowski de liqueur et d encre",
+      "bookTitle": "Bukowski, de liqueur et d'encre",
+      "context": "Coup de cœur David"
+    },
+    {
+      "channelName": "Librairie BD 16",
+      "videoId": "5pB9KMAW5i4",
+      "videoTitle": "La POP CULTURE à l'honneur dans nos lectures de la semaine | VLOG",
+      "videoDate": "2024-03-02",
+      "timestampSeconds": 741,
+      "timestampLabel": "12:21",
+      "isbn": "9782756004709",
+      "seriesKey": "trois ombres",
+      "bookTitle": "Trois ombres",
+      "context": "Coup de cœur Mathilde"
+    },
+    {
+      "channelName": "Librairie BD 16",
+      "videoId": "5pB9KMAW5i4",
+      "videoTitle": "La POP CULTURE à l'honneur dans nos lectures de la semaine | VLOG",
+      "videoDate": "2024-03-02",
+      "timestampSeconds": 833,
+      "timestampLabel": "13:53",
+      "isbn": "9782491042387",
+      "seriesKey": "la fille de rokubei",
+      "bookTitle": "La Fille de Rokubei",
+      "context": "Coup de cœur Mathilde"
+    },
+    {
+      "channelName": "Librairie BD 16",
+      "videoId": "5pB9KMAW5i4",
+      "videoTitle": "La POP CULTURE à l'honneur dans nos lectures de la semaine | VLOG",
+      "videoDate": "2024-03-02",
+      "timestampSeconds": 1026,
+      "timestampLabel": "17:06",
+      "isbn": "9782800170916",
+      "seriesKey": "sangdragon",
+      "bookTitle": "Sangdragon",
+      "context": "Coup de cœur David et Thomas"
+    },
+    {
+      "channelName": "Librairie BD 16",
+      "videoId": "5pB9KMAW5i4",
+      "videoTitle": "La POP CULTURE à l'honneur dans nos lectures de la semaine | VLOG",
+      "videoDate": "2024-03-02",
+      "timestampSeconds": 1119,
+      "timestampLabel": "18:39",
+      "isbn": "9782493184993",
+      "seriesKey": "les guerres de lucas",
+      "bookTitle": "Les Guerres de Lucas",
+      "context": "Coup de cœur Mathilde"
+    },
+    {
+      "channelName": "Librairie BD 16",
+      "videoId": "5pB9KMAW5i4",
+      "videoTitle": "La POP CULTURE à l'honneur dans nos lectures de la semaine | VLOG",
+      "videoDate": "2024-03-02",
+      "timestampSeconds": 1211,
+      "timestampLabel": "20:11",
+      "isbn": "9782377317929",
+      "seriesKey": "carcajou",
+      "bookTitle": "Carcajou",
+      "context": "Coup de cœur Mathilde"
     }
   ]
 }
